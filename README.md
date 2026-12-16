@@ -8,7 +8,7 @@
 [![Streamlit](https://img.shields.io/badge/built%20with-Streamlit-ff4b4b.svg)](https://streamlit.io/)
 [![Tests](https://img.shields.io/badge/tests-38%20passing-brightgreen.svg)](#running-the-tests)
 
-[Live App](https://your-app-name.streamlit.app) · [Demo Video](https://link-to-video)
+[Live App](https://frames-travel-insights.streamlit.app) · [Demo Video](https://link-to-video)
 
 <img src="docs/screenshot-dashboard.png" alt="Dashboard screenshot" width="800">
 
