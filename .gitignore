@@ -1,0 +1,18 @@
+# secrets: never upload
+.streamlit/secrets.toml
+.env
+
+# the database is rebuilt from DATA/dialogues.csv
+*.db
+
+# the raw Frames data set: the Microsoft licence does not allow sharing it
+DATA/frames.json
+DATA/frames.json.gz
+
+# Python clutter
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
