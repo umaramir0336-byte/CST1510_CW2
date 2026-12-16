@@ -1,0 +1,1341 @@
+dialogue_id,origin,destination,start_date,budget,n_adults,n_turns,n_frames,n_offers,n_no_result,booked,last_offer_price,duration_min,user_rating,task_success
+e2c0fc6c-2134-4891-8353-ef16d8412c9a,Caprica,Atlantis,August 13,1700.0,8,7,3,0,3,0,,24.0,4.0,1
+4a3bfa39-2c22-42c8-8694-32b4e34415e9,Gotham City,Mos Eisley,August 17,2100.0,,20,9,0,5,1,2747.8,35.9,3.0,1
+6e67ed28-e94c-4fab-96b6-68569a92682f,Neverland,Gotham City,August 17,2200.0,5,21,7,2,2,0,,17.2,2.0,0
+5ae76e50-5b48-4166-9f6d-67aaabd7bcaa,Busan,Caprica,August 21,,2,13,6,1,1,1,8445.37,18.3,5.0,1
+24603086-bb53-431e-a0d8-1dcc63518ba9,Kochi,Denver,August 27,,2,9,3,2,0,1,12824.84,12.3,5.0,1
+bbd17a54-bc6c-4237-8f72-4778081fab0c,Calgary,St. Louis,August 17,,,15,4,1,0,1,1558.0,17.0,3.0,1
+660f2f7a-b660-4f2c-aae9-e5cdb28d818c,Kakariko Village,Gotham City,August 13,2400.0,3,7,4,0,2,0,,8.9,4.0,0
+84823cb8-4e01-4dc1-8d10-1f2a5ef40b80,Melbourne,Mannheim,August 27,,,13,7,2,3,0,426.16,18.8,4.0,0
+3f238ba1-c385-415a-a511-998330c03750,Fukuoka,Pittsborgh,Unknown,12600.0,1,19,2,0,2,0,,25.1,4.0,0
+45f2dfa5-d8ad-4f33-8994-68bc040e6901,Unknown,Mos Eisley,August 13,3700.0,,2,1,0,0,0,,0.8,5.0,0
+9ea51bab-2899-4255-8946-428d47d46fcf,Detroit,Mexico,August 15,3200.0,,11,4,2,3,0,,18.0,2.0,1
+d93cd27d-c76c-44dd-9cbe-980d645c9f23,"Vancouver, Jamaica",Recife,August 24,682.19,,25,11,1,1,1,3119.42,25.3,5.0,1
+3cfae81f-1da3-4345-a062-f97950b9e03a,Columbus,Vancouver,19,3700.0,,13,8,5,0,1,2393.0,16.6,5.0,1
+c70ca386-40cd-4248-8ccf-4d41e6a6e4e9,Mos Eisley,Atlantis,Unknown,3600.0,12,9,1,0,2,0,,6.2,5.0,1
+e3b2f925-f335-4415-b985-b619da0f1d68,Diagon Alley,Coruscant,Unknown,3400.0,1,11,5,0,4,0,,9.3,5.0,1
+e190222a-955b-413b-bf43-2085ec9d2413,Vitoria,Santo Domingo,19,,,13,3,1,0,1,2170.9,8.8,3.0,1
+6d2b9a3c-ab7f-429c-9ea1-5817c8752853,Godric'S Hollow,Kakariko Village,August 24,3500.0,4,15,5,1,2,1,3465.91,19.3,4.0,1
+e675ffaa-811e-4237-857b-ccdc253c2166,Kingston,Mexico City,August 18,,,13,8,4,0,0,2112.86,14.9,5.0,1
+c499115b-6563-4a21-a465-ff18bf56a152,Caprica,Hyrule,August 13,,,13,6,2,2,0,,14.9,1.0,1
+6bb53c15-d7f3-4584-bdf1-9dcb27f89ffa,Godric'S Hollow,Goiania,August 27,4300.0,1,12,4,1,1,1,3549.83,6.6,5.0,1
+8d279a70-73e8-4da4-a9ed-80fbb0c0ada4,Alexandria,"Vancouver, Canada",Unknown,,,3,2,0,0,0,,4.3,1.0,1
+93fade78-d292-4981-98ac-1b8e1b2737be,Termina,"Vancouver, Canada",13,3000.0,,11,13,0,0,0,,15.8,5.0,1
+97de8f35-8109-4530-9711-60d672a0fc28,Essen,Fortaleza,August 18,,,13,5,1,0,0,2026.51,8.9,5.0,1
+9a6f259f-c8b8-418c-bf88-6112036f53ef,Kakariko Village,Hogsmeade,August 13,,11,6,4,0,0,1,10540.39,4.8,5.0,1
+09823c13-82d9-4340-b982-c286c77ff666,Vancouver,Naples,August 13,,,19,6,0,0,1,2568.35,29.8,3.0,1
+b1466ef4-a4aa-47d6-90ef-758dbfe56874,Busan,Las Vegas,August 17,3000.0,,12,5,1,1,1,3506.84,11.0,5.0,1
+881edb88-8060-4900-8627-687e68ab1ee9,Seoul,Manaus,August 27,,,9,2,1,0,1,,13.1,5.0,1
+3c7f6377-c4de-451e-ab29-d8f4569ddb50,Pittsburgh,San Juan,August 17,6600.0,6,8,4,1,1,1,6067.58,7.1,5.0,1
+42942ee3-9889-404e-aac1-887494da8b6a,Cairo,Sendai,August 15,,1,11,4,2,0,1,,17.1,5.0,1
+dc1104b5-4c38-4585-9b52-996b406d3276,Curitiba,Hamburg,August 18,2600.0,1,17,7,2,0,1,1358.78,9.6,4.0,1
+222bed80-72d8-4655-ad66-36c62cc5d4e0,San Diego,Sacramento,Aug 19,4200.0,1,15,3,1,0,1,3064.23,18.7,5.0,1
+ba159f18-7549-400c-ac0f-46c69ea6fdb3,Gotham City,Hogsmead,Unknown,,9,4,2,0,1,0,,6.3,5.0,1
+12a5fe96-1951-46ff-b29d-952712c1b74c,Theed,Mexico City,1,,,29,15,9,2,1,1168.35,68.6,5.0,1
+86f76330-1680-4ed9-b65f-6ddb88718875,Munich,Toronto,August 15,2800.0,3,11,11,9,0,0,2715.6,10.6,5.0,1
+33394d2e-e544-4b09-858f-d062bd1880df,Punta Cana,Fukuoka,August 15,,1,35,15,7,1,1,3073.16,63.4,5.0,1
+40551217-d25f-43f8-99d6-35d08e03815a,Maceio,Philadelphia,During August,,,32,15,3,1,0,5777.48,39.7,5.0,1
+31d5e476-750f-4b0f-8fba-08a7c126dc96,Mannheim,New York,August 17,3100.0,2,23,8,1,0,1,5348.87,17.2,5.0,1
+0a248f2c-fdc7-4412-97fd-7dae129062f0,Porto Alegre,Mannheim,August 17,3000.0,1,17,12,3,2,1,2326.54,48.8,5.0,1
+c873a5bb-431e-4b63-956c-c354763ba122,Tijuana,St. Louis,August 27,,1,23,22,12,1,1,4249.0,51.1,5.0,1
+ac1ab461-7f3e-47db-a8f5-9ec37eab90bd,Diagon Alley,Hogsmeade,August 13,,7,32,7,2,3,0,1651.4,21.6,5.0,1
+4780be7b-295c-4089-89d5-7a661f44a615,Busan,Mexico City,August 19,,1,41,10,2,0,1,2732.81,24.9,5.0,1
+615c24dc-5701-4eb6-9469-8088203080b8,Dallas,"Vancouver, Canada",August 18,200.0,3,23,17,8,0,0,8666.2,43.1,5.0,0
+5b50c7dd-000a-405c-ab2d-887a9ea7bc24,Unknown,Caprica,Unknown,,,3,1,0,1,0,,3.4,5.0,1
+a072ed66-540f-4cb9-945a-7742d412f7b4,Mos Eisley,Boston,August 15,3700.0,6,23,10,7,3,0,20067.46,17.8,5.0,1
+ae5678d4-8dd1-46a9-9b9f-e7ecaba2a333,Tampa,Dallas,August 15,,7,13,7,6,0,1,4219.0,15.7,3.0,1
+9a47484f-0508-4df1-bbc6-bf3a8d2e514a,Leon,Milan,August 18,,,17,11,8,0,0,987.81,28.1,5.0,1
+1253430b-66c3-4daa-a0c5-034e45b90823,Miami,Manaus,August 19,,2,23,4,2,0,1,1735.5,12.3,5.0,1
+16b8d56b-da8d-44a4-bc49-f171c104b212,Indianapolis,Tampa,20,,1,9,6,0,1,0,3515.84,15.6,5.0,0
+c4b75900-4ad1-4c99-a8b8-c430f1a8026d,Belem,Seattle,August 27,,,23,9,4,1,1,3171.58,11.1,5.0,1
+b19312a3-ee0e-4048-91fc-d2ef550f157e,Cleveland,Milan,August 17,5400.0,2,21,6,4,1,1,5203.45,15.9,5.0,1
+7ddb49c3-a1a3-4eeb-a0b3-a3a8391caebf,Mexico City,"Punta Cana, Dominican Republic",August 27,,,9,5,1,1,1,219.58,19.2,5.0,1
+25a7887d-b7a8-44ec-ac71-aaf2dcfa2475,Santa Cruz,Atlanta,August 27,34300.0,5,21,10,4,1,1,9647.3,29.4,4.0,1
+4228e422-217a-4db6-a302-51d75c92e82f,Calgary,Rome,August 27,,1,31,8,5,0,1,3164.38,17.8,5.0,1
+8defb979-6698-444a-8626-b76611aa125c,London,Denver,August 15,,,21,23,8,0,1,795.22,56.3,3.0,1
+0fb62f85-71d5-43e6-8f8e-9e77a11ec92d,Lima,Valencia,August 27,,,21,14,5,0,1,4851.24,36.4,5.0,1
+45c6f3ed-df29-47bc-94cd-36148ae65df7,Paris,Mannheim,September 1,,,17,4,2,1,1,4898.49,14.8,5.0,1
+00184a67-f49c-4030-8ce7-04bf9c1ab4ff,Paris,Long Beach,August 25,,,24,4,1,1,1,2191.55,13.3,2.0,1
+4c2394b7-cfc4-4f07-9a51-bcfa3802cca0,Campinas,Vancouver,August 25,,,39,15,5,1,1,2320.7,29.6,5.0,1
+471e4ade-8676-4426-bf4e-0d5fe4a7cca8,San Jose,Montreal,August 27,2700.0,1,11,2,1,0,1,1156.55,30.7,5.0,0
+5e9db93d-4af2-40cd-8099-a86d435d44a8,North Vancouver,San Juan,August 15,,1,11,15,1,1,0,569.14,24.0,3.0,0
+cb71067a-46b2-453e-a4c7-c1a4bbb5d23c,Kobe,Sapporo,August 27,4600.0,,13,3,2,0,0,2045.99,8.7,5.0,1
+e6d04b23-127d-4a83-8010-a92a52161386,Miami,Paris,August 17,27500.0,5,15,13,12,0,1,21809.7,30.2,1.0,1
+ea6e03de-82be-4890-b329-58d504fb5353,Unknown,Fukuoka,Unknown,,,1,1,0,0,0,,,1.0,0
+9329380c-9b3e-4ff6-ab70-751f44418392,Rome,Toronto,August 18,,2,43,12,2,2,1,3201.93,20.6,5.0,1
+461ff182-496b-4481-8fa1-81518b65e0a0,Godric'S Hollow,San Juan,16,,3,18,5,0,3,0,,25.1,1.0,1
+e13cd917-8f16-43b5-8138-a7f9ca8de14a,Kingston,Toronto,August 19,25600.0,1,15,4,1,0,1,9416.57,8.4,1.0,1
+baf81ea3-ffab-4a33-924b-71b2aed971d6,Santos,Fortaleza,August 17,,,19,10,8,1,1,877.94,12.6,5.0,1
+470c6de5-bba4-4c7c-97e3-50f941104c54,Goiania,Rosario,August 28,,3,7,3,0,1,0,,15.4,5.0,0
+06c609c7-b903-4914-a143-408251348865,Montreal,Calgary,19,4700.0,3,15,8,1,0,1,5651.86,22.9,5.0,1
+b5d8ee66-86c8-428f-bda6-586704fcf09e,Birmingham,Paris,August 26,,7,17,4,2,0,1,15570.5,8.9,5.0,1
+a414cc87-04ce-49ed-b435-92e01e8ec2cf,Mannheim,Kyoto,August 19,,2,5,6,4,1,0,,24.4,5.0,0
+f942a1b1-dd0a-4afb-8787-9ae4dd962053,Coruscant,Atlantis,Unknown,,,6,2,0,2,0,,13.3,1.0,1
+2522acae-3f59-4162-bdf5-46d1ae391b72,Punta Cana,Mannheim,17,,1,17,12,6,1,1,3033.22,53.5,3.0,1
+9630659c-9361-4ef0-ac6c-b86be33f1b6c,Houston,Calgary,August 17,,,14,6,2,0,1,259.65,8.9,4.0,1
+e712f104-52ed-4787-b7e2-af6da53aa8c2,Toronto,Cairo,August 17,,,21,14,2,3,1,1415.48,27.3,5.0,1
+2aab899f-b3b9-4054-8f16-2eb1db3f6699,Queenstown,Sao Paulo,August 17,,,16,6,3,0,0,2289.59,9.0,5.0,1
+5eb0d3b9-199b-41cc-b5b9-40527ff8e631,Campinnas,Burlington,August 17,,6,11,3,2,0,1,12376.71,5.5,5.0,1
+e1ca77a8-36f1-456d-b21b-f7e197bb14c6,Kakariko Village,Caprica,Unknown,,,5,3,0,2,0,,3.1,1.0,1
+0ba36320-b23a-491a-88b7-b598d88fd335,Madrid,Naples,August 17,,2,7,4,3,0,1,1975.62,18.4,5.0,1
+4fe47dec-a35b-4523-8eb7-fe466724d966,San Diego,Rome,Unknown,3900.0,,19,6,3,0,1,3663.85,14.2,5.0,1
+34baabdf-3820-4ad1-b826-86fc1f95a5b7,Houston,San Antonio,August 25,,1,11,4,2,0,1,1148.31,22.3,4.0,0
+3f6d577b-6508-4e5f-81b0-5b12fd46c300,Los Angeles,Punta Cana,Unknown,,,22,12,9,1,1,2308.43,18.9,5.0,1
+05e6487c-bf9d-4163-864f-200906d6aee1,Portland,Paris,August 17,,1,18,6,0,1,1,3091.3,33.4,5.0,1
+658bb896-cd0a-4e92-808a-2db5e40ea780,Nagoya,Busan,August 26,,1,13,4,2,0,1,3052.4,16.9,2.0,0
+7ea9cc84-894a-4f24-bf15-39bdc284bc3f,Miami,Seattle,August 25,3300.0,,17,5,0,1,1,481.66,18.5,5.0,1
+bc1a01dc-e80b-46c0-b07c-ae068e59398f,Las Vegas,Baltimore,August 25,,,11,4,3,0,1,,15.4,4.0,1
+5c0e3792-602c-4420-aa37-dc56825f9e98,Godric'S Hollow,Diagon Alley,August 13,,,3,1,0,1,0,,5.1,5.0,0
+6ed26c19-5550-41a7-bfea-bccebf0ecbd6,Neverland,Neverland,August 16,3500.0,3,13,5,0,0,1,1739.33,19.8,5.0,1
+c2385b66-aa57-4f9f-aec0-538bf5d75246,Barkcelona,Santo Domingo,August 17,,1,8,3,0,2,0,,15.3,2.0,0
+be1e346a-6892-4d34-acc8-dfd0a3a935c4,Cancun,Santos,15,,,23,4,2,0,1,1075.6,14.4,5.0,1
+ec5e5dee-1d3b-410c-9298-8b04170e8503,Salvador,Manaus,August 19,3900.0,7,14,4,2,0,1,3263.6,10.2,4.0,1
+2f53007b-2e74-4cbc-8217-31e8b7f74e18,San Jose,Hamburg,August 18,,,9,2,1,0,1,2373.14,8.5,3.0,1
+1fbe4c4f-0174-4d41-8679-85c60cefafe9,Hogsmeade,Mos Eisley,August 13,2900.0,12,6,2,0,2,0,,8.1,5.0,1
+0e584964-1f8f-4a65-b640-79f9adbef42a,Salvador,Marseille,August 17,4600.0,,13,5,2,2,1,5203.99,19.2,5.0,1
+7740f0b1-03e0-4af2-925f-e494b2fad655,Termina,Kakariko Village,August 13,,5,31,19,13,3,0,15395.73,36.0,5.0,1
+ecb902da-1200-4e1e-b5b9-d0ac9ee2e447,Gotham City,Punta Cana,August 24,,3,11,4,1,2,1,656.6,14.9,5.0,1
+c7ec9470-6f19-4e1f-8f9f-6b265b444e5a,Denver,Birmingham,August 18,1000.0,,19,13,9,3,0,1000.0,39.5,5.0,1
+d7acc2d7-9c99-4988-b390-d0b7cd8fafd8,Neverland,Mos Eisley,August 17,,1,13,5,1,2,1,,19.9,5.0,0
+0b77a695-88de-4462-b59f-0659511ebf23,Brasilia,Rome,Unknown,,2,18,5,2,0,1,3775.54,30.0,5.0,1
+e1e530fe-080f-4593-994a-c624e045b6a7,Minneapolis,Porto,August 17,,,7,2,1,0,1,2362.21,9.9,1.0,1
+e82c9fef-ece2-4b43-b045-b76bd272c0d9,Sydney,Naples,August 22,6100.0,,27,7,4,0,1,5003.33,49.7,5.0,1
+c5d03d39-ab55-4a34-8888-a0a103df2fe9,Sacramento,Monterrey,August 17,,2,15,5,0,2,1,4550.28,18.3,5.0,1
+5ecbe3a9-74f6-4341-9835-45bab52bd671,Philly,Hiroshima,August 30,23500.0,2,20,5,4,0,1,21031.0,24.8,5.0,1
+9c340f79-6838-47b6-9cda-00901534dfba,Cairo,Kyoto,August 19,1700.0,,7,3,2,0,1,475.2,9.8,5.0,1
+08d578f3-baa9-4478-8006-9b8166e81ae7,Caprica,Theed,August 13,2500.0,13,9,1,0,1,0,,9.1,5.0,1
+8d644bd8-c8df-423d-ade7-37fbdc2ae972,London,Punta Cana,August 17,,,9,7,5,0,1,2282.4,24.5,5.0,1
+ac59ed37-3ff3-4655-9792-1cc4f1b457e2,Salvador,Baltimore,August 17,3500.0,3,22,5,3,1,0,10000.0,16.6,5.0,1
+c28a1203-2c4b-4c64-8623-1db7939ec357,Manaus,Fukuoka,August 15,,2,15,3,2,0,0,200.0,19.2,5.0,1
+ad71c769-0847-44b6-8b34-2423493e6f73,Mannheim,Burlington,August 17,,1,25,10,3,3,1,2740.0,18.4,5.0,1
+af9eb7b2-66e9-4f77-b64b-50b6c0782675,Belo Horizonte,San Diego,August 27,,7,7,4,2,0,1,15243.8,18.4,5.0,1
+81a956d2-7db2-4d9c-b85d-01302c2bf207,Fort Lauderdale,Porto Alegre,19,,,14,5,1,2,0,,21.6,4.0,1
+335619ce-f7ed-4516-a7cd-f9a91046619f,Toluca,Kingston,August 27,2600.0,,15,4,0,0,1,17619.17,18.3,5.0,1
+893df6ce-7e79-4548-a230-f3f04f9fdf8f,Unknown,Theed,Unknown,,,3,1,0,1,0,,2.8,5.0,0
+e2cf7091-2621-4bee-8930-1a9a0f378456,Puebla,Buenos Aires,August 27,,,7,3,1,0,1,2052.7,6.2,5.0,1
+cf3eb3e1-5f4f-4011-b9d5-acb770ea09d4,Chicago,San Diego,August 26,2300.0,3,14,2,1,0,1,2115.1,17.5,5.0,1
+b133cf50-44be-4070-9b4f-8553f0ee53cb,Gotham City,Diagon Alley,Unknown,,,7,1,0,1,0,,3.9,5.0,0
+3a6dfb54-3449-460c-9206-9e7355c5e0af,Stuttgart,Sapporo,August 26,2100.0,1,12,3,1,1,1,5315.0,28.5,5.0,1
+3a11bf77-a0b8-4ee3-b706-bc358f0d27c0,Mos Eisley,Coruscant,Unknown,2200.0,7,8,2,0,3,0,,11.9,1.0,1
+847ee38b-3b7e-455a-9552-5e00477c3e1a,Valencia,Osaka,August 26,3354.9,1,23,5,2,1,1,2802.33,18.8,5.0,1
+e6774560-0e90-4890-a2e8-b6636fe5f076,Germany,Naples,2,1800.0,,13,9,5,0,1,771.36,38.4,5.0,1
+c5e00da0-b5b3-43e4-bd92-9a244528a979,Belem,San Antonio,August 17,,1,25,9,5,1,1,2018.0,18.6,5.0,1
+2413a3bf-30cf-4f01-b597-84f212903cab,Lima,Mexico,August 25,4600.0,4,21,8,5,0,1,4609.62,26.9,5.0,1
+568df802-23e3-4575-9b9d-082c0673bca4,"Barcelona, Spain",Madrid,September 2,,1,19,5,3,1,1,684.0,23.1,5.0,1
+b9e73a67-1210-4b5a-b583-16488bbcbcac,Indianapolis,San Juan,August 24,6400.0,4,14,6,4,0,1,5236.2,43.9,3.0,1
+ecfaccb0-257e-4a3b-a8d7-029a45e4f8a3,Termina,Atlantis,Unknown,3300.0,1,7,2,0,2,0,,7.3,4.0,1
+2c0f9690-48ec-47b7-8d24-0c5488ac565f,Madrid,Essen,August 26,,7,17,3,2,0,1,7328.92,14.9,5.0,1
+a3d2922c-8838-4fa7-8713-54e718da6fbb,Unknown,Milan,August 18,,1,10,1,0,1,0,,12.2,5.0,1
+14ca0f35-76bf-4c49-bcb5-3f0118095018,Marseille,Osaka,August 17,,,19,7,4,0,1,2500.0,17.5,5.0,1
+a2f87174-4ec8-4736-a11d-70889d3e1b1c,Houston,Santo Domingo,August 26,1500.0,,11,3,1,0,1,1474.18,10.4,5.0,1
+947c843f-6ba5-4ea8-a679-394c27c24496,Fukuoka,Punta Cana,August 24,4200.0,1,18,9,6,0,1,3130.0,30.1,4.0,1
+a2a597ca-dc4c-40e5-9f0d-fd7fe87c329c,Stuttgart,Burlington,27,,2,15,8,3,0,1,1176.93,23.6,5.0,1
+e69881e8-5c6b-42cf-a0a2-b9f693f8bcac,Hamburg,Manaus,August 15,,,23,9,1,0,1,1881.1,24.3,5.0,1
+68fe0b18-aa14-4186-8c84-64f858ce95bf,San Diego,Kochi,2,28500.0,1,7,2,1,0,1,16738.99,6.4,5.0,0
+ea200c29-d7fa-43e6-84b8-722121df697c,Punta Cana,Mexico,August 25,,,5,2,1,0,1,1032.24,4.7,5.0,1
+04026829-a69c-406d-9121-3942d2381f0a,Mannheim,Fukuoka,August 27,4700.0,,13,6,4,0,1,3680.73,14.4,4.0,1
+372a5f17-7f37-4d57-9f55-9896471511ce,Guadalajara,Guadalajara,August 25,,1,16,10,1,0,1,712.0,25.5,5.0,1
+b3f39fc7-5595-49b7-887c-6d8fd014c5da,Mtl,Mexico City,August 17,,5,12,8,4,1,1,3052.39,22.6,5.0,1
+5f2955de-eaf2-4eba-abfb-6de992267993,Nagoya,Phoenix,August 15,,1,16,8,4,0,1,398.99,26.4,5.0,1
+0f7ebaea-61e2-4c80-a71d-7b7cdc39bfb8,Hogsmeade,San Francisco,27,,,9,4,2,2,0,,22.0,4.0,1
+cee6ebc9-6393-487c-a908-4bb7b0a58b74,Punta Cana,Cairo,August 26,,,17,9,6,0,0,2059.0,27.6,4.0,1
+18ecf01e-ec0d-45ab-8fc8-5272729f2cb2,Brasilia,Chicago,August 27,,,15,5,2,0,1,2183.39,14.4,5.0,1
+77837a8d-0034-4ab1-a104-0ff785ed1e40,Kyoto,Melbourne,August 15,,15,15,12,5,3,1,640.85,21.4,5.0,1
+431a1d50-d2a7-4d23-ae1e-9432e72f914e,Hiroshima,Phoenix,August 27,,1,15,6,3,0,1,4586.75,18.5,5.0,1
+d2b3feb8-1dc7-4de5-88d2-402ba361ca2d,Diagon Alley,Las Vegas,August 1,3600.0,4,12,9,3,2,1,1250.0,28.0,5.0,0
+c8058311-57bf-4e09-946a-9f4f4bacb123,Brasilia,Kobe,August 27,,,11,4,2,0,1,4220.1,9.1,5.0,1
+60331d35-2894-42cd-8e4c-7a0cb4e03cea,Mos Eisley,Kyoto,August 27,,,8,3,1,1,1,,6.9,5.0,0
+1f47eacf-c780-4ae2-ab2d-7b2e1386617f,Montreal,Hiroshima,August 19,16600.0,4,9,4,2,0,0,12496.0,9.1,5.0,1
+7f940d0a-ac14-4c38-a3ec-a9918bcef985,Diagon Alley,Naples,Unknown,,,6,2,0,2,0,,3.2,4.0,1
+230f320c-a2e0-47ef-aee3-5c72013c5086,Belem,Tijuana,August 25,,,22,10,6,0,1,2757.89,23.9,5.0,1
+c9eefefb-9bc3-4f2c-ade9-25f7551e5ff0,Seattle,Canada,August 17,2200.0,1,13,8,1,0,0,917.0,21.8,5.0,1
+fa05104c-b229-428e-85af-afb57d3fd022,Unknown,Corsucant,September 1,1800.0,9,3,1,0,1,0,,2.7,5.0,1
+da3e561c-404c-4220-aa0c-2ef256f4cfaf,Sapporo,Fortaleza,August 27,,,17,7,3,1,1,4234.65,16.7,5.0,1
+1205eebd-250c-4f4b-82c5-4ff02eaa5c28,London,Barcelona,August 27,,,15,6,3,0,1,3410.6,18.8,5.0,1
+2bbb1315-3518-4d31-bb20-8b523f736aad,Queenstown,Manaus,August 18,3000.0,1,10,5,3,1,0,2625.0,16.3,5.0,1
+d554fab4-9ded-4942-817d-fac0006d5f2d,Detroit,Mexico City,24,1500.0,2,13,5,3,1,1,1123.51,12.5,5.0,1
+461a51d0-e5ae-4c74-aed7-c1da4ee0ea41,Toluca,Paris,August 25,,,13,8,4,0,0,1081.42,11.7,5.0,1
+87195572-8214-4172-a642-06f75a34d98c,Termina,Gotham City,Unknown,3200.0,5,9,3,0,4,0,,15.2,3.0,1
+a822271e-ffb4-4928-85e1-03e7a29a2984,Baltimore,Las Vegas,Aug 27,2900.0,3,27,7,4,0,1,3727.11,21.9,5.0,1
+cf56d37b-4ad0-4bab-aab0-7da0504b224f,Columbus,Curitiba,August 18,,1,16,3,0,2,0,,15.5,5.0,1
+bc85f845-d51f-4794-a45a-3901f8d68c45,London,Atlanta,August 25,,,9,4,3,0,0,,20.1,4.0,1
+1f61b874-6f2c-4bc6-843e-247dbeade1b2,Chicago,Lima,August 27,3000.0,2,21,7,3,0,1,1899.78,38.6,5.0,1
+88fbdf7b-a5af-4024-8c2b-9aee4708c4e6,Naples,Paris,August 27,,1,21,5,3,0,1,1291.31,16.5,5.0,1
+e4eefaad-00ef-4ae5-ad8a-5a57ccb3452f,Hiroshima,Belem,August 26,,1,12,2,1,0,1,12873.0,17.7,5.0,1
+fd6471fc-1246-4fc7-9baa-3a411e68cda8,Hogsmeade,Toronto,August 24,2900.0,4,23,8,5,2,1,1568.64,26.4,5.0,1
+753b9a34-d099-4ef2-b9b1-b9affc45636d,Ciudad Juarez,Manaus,August 25,4500.0,,15,5,3,1,1,4178.82,15.3,5.0,1
+777dc72b-d6d8-4f2a-900e-b08e39edd8eb,Santiago,St. Louis,18,,,21,5,1,0,1,,25.4,5.0,1
+3306dfbe-6563-4de5-a3b4-aea43f1acebf,Stuttgart,Monterrey,August 27,3100.0,1,15,9,4,0,0,3240.72,31.4,5.0,1
+72b8e77d-6c07-466a-a110-b1baede838ee,Cancun,Naples,August 24,1200.0,,8,6,3,0,1,3067.55,14.2,4.0,1
+fd784580-9d5d-489a-92f7-c26ad0ccb127,San Antonio,Kyoto,August 18,,,19,7,3,3,1,5440.99,21.2,5.0,1
+4cfbd8ed-7178-43cb-8a64-9e722b163e13,Leon,Ulsan,August 27,20167.57,6,13,6,3,0,1,26733.34,10.5,5.0,1
+55fae699-6f07-451c-8066-9168ef93d077,Lima,Ulsan,August 27,43500.0,7,19,5,2,1,1,37321.0,22.2,5.0,1
+13bf512c-e88a-4cd8-b455-b3d47a9a1010,Diagon Alley,Toluca,Unknown,2300.0,1,16,4,0,3,0,4331.2,11.9,5.0,1
+5e3bca04-beb5-4d0d-9479-f4e2fe90a071,Kobe,Toronto,August 24,,,10,3,2,0,1,12553.0,9.6,5.0,1
+0a4d35cb-d77e-4bdf-afb7-ba86b6a05089,Chicago,Hamburg,Unknown,31500.0,5,10,1,0,1,0,,5.4,4.0,1
+aed36dc9-7feb-485a-8bd5-f74aeb3466df,Ciudad Juarez,Tokyo,August 24,,,18,6,3,1,1,882.52,47.9,4.0,1
+0564735d-a8f5-4dbb-9331-01e8a4e21218,Ciudad Juarez,Houston,August 17,2800.0,1,13,2,0,2,0,,10.6,5.0,1
+02687be3-8f56-474b-b5d3-0e555c8b20d8,Santos,Kyoto,August 27,,1,17,9,4,2,1,787.76,22.4,5.0,1
+dbe6fd0c-8a00-4f9c-9126-0d95f26df463,Pho,Miami,August 27,,,13,2,1,0,1,1105.0,13.8,5.0,1
+1fe95666-d51b-4e64-b99b-d3fe459f3967,Salvador,Burlington,August 19,1400.0,1,12,4,1,0,1,2000.0,15.0,5.0,1
+6e8d9a3e-cbb4-49fb-bc13-4f3ce7209ff3,North Vancouver,Atlanta,August 30,2700.0,,19,6,2,1,1,930.0,13.0,5.0,1
+880fdfe6-798b-44a5-b24f-6915f54e4532,Barcelona,San Antonio,August 26,17400.0,6,17,4,2,0,1,12758.22,25.7,5.0,1
+85bd860d-ad4d-47aa-b1a9-02d9892ed10e,Stuttgart,Valencia,August 15,8300.0,2,17,5,4,1,1,6347.76,18.8,5.0,1
+8d3c562b-b174-45a4-9a2f-5fa2718f483f,Vitoria,San Juan,Aug 27,,3,25,12,8,0,1,12556.0,30.6,5.0,1
+c1301640-a74e-4375-a2d1-777e4288d7fc,Ulsan,Calgary,Aug 27,,,23,16,11,0,1,2767.38,33.9,5.0,1
+765f26f7-d482-4801-9048-c41dce9783fa,Cairo,Phoenix,Unknown,,,13,5,2,1,0,1767.71,16.0,5.0,1
+a46268de-1069-473f-a6d5-f73f797cec7a,Santiago,Kingston,August 25,3100.0,,25,5,1,1,1,1911.41,22.1,3.0,1
+ade05a07-562f-4356-81ad-ccfb55d4d798,Fortaleza,Rio De Janeiro,August 26,,5,17,5,2,0,1,15754.14,21.0,5.0,1
+9e7ed173-db16-4d7c-9a8a-0ef580f3fc31,Sydney,Coruscant,Unknown,,,3,1,0,1,0,,2.1,4.0,0
+7d784c56-fc4c-454c-8a46-02a115702b8c,St. Petersburg,"Calgary, Canada",August 17,3900.0,,11,3,2,0,1,332.48,20.9,5.0,1
+83d4e855-ad71-4aa6-82fc-f3c4fa1a3043,The Veg,Fukuoka,August 19,35200.0,7,26,7,4,0,1,17903.0,28.6,5.0,1
+d99c3abb-9d14-4029-a4c9-e58a9bb8867f,Philadelphia,Mexico City,August 24,,,10,3,2,0,1,655.32,13.3,5.0,1
+aacb6670-325d-4ec8-9722-04801ad1be46,Los Angeles,London,August 17,3500.0,1,10,5,3,1,0,,11.6,5.0,0
+48c4a69c-227f-4a81-9053-16b0480901b4,Marseille,Hamburg,August 18,,,19,8,4,0,1,1991.87,38.6,5.0,1
+ee206558-c2be-471c-9469-c6b38d50bb49,Calgary,Hiroshima,August 26,,,17,12,9,0,1,4719.75,34.5,5.0,1
+9338beae-f26d-4235-8182-9060bca0bc61,Denver,Philadelphia,August 18,18600.0,4,13,4,2,0,1,17127.0,30.5,5.0,1
+b3b22550-9377-4820-ba24-7713f931ebd8,Santa Cruz,Rome,August 28,3800.0,2,19,3,1,0,1,2885.88,16.4,5.0,1
+b202fe54-e2cc-40a1-92df-c5c035045d18,Sydney,North Vancouver,August 25,,,21,10,6,0,1,3119.46,24.3,5.0,1
+9d24ed1d-5246-49e6-8d0b-f074708f939b,Alexandria,Kobe,Unknown,,,7,3,0,3,0,,8.2,5.0,1
+113dffd1-2ee7-4dc6-b13f-0d94094fe097,Mexico City,Fortaleza,August 25,1600.0,3,13,7,3,1,1,4414.71,18.3,5.0,1
+522fedc0-1f25-42e4-89de-9761216484b6,Milan,Santo Domingo,August 24,3700.0,1,17,3,1,0,1,1930.0,20.8,5.0,1
+3253b153-e721-4390-8144-5901f26f3afc,Leon,Santos,August 18,,1,13,4,3,0,1,3709.22,21.5,5.0,0
+e338a641-06c5-4bb9-a32d-a03c1d2ce80a,Monterrey,Kobe,August 27,5200.0,,9,5,2,1,1,2813.2,16.9,5.0,1
+18fac7b7-2f81-417a-9192-80e492a4be44,Baltimore,San Juan,August 17,3500.0,1,12,8,3,0,1,1234.45,19.3,5.0,1
+1494e3d4-1df6-4d2f-b18a-8e67476841a1,Dallas,Mannheim,August 26,,,14,5,2,0,0,2000.0,26.7,,0
+ea1cee29-6ff1-4f03-884a-75d9a120a09d,Essen,Hiroshima,Unknown,,,13,3,1,2,1,1065.96,22.4,5.0,1
+abf02673-64c1-4ac2-a569-e9a8ae9a0fdf,Barcelona,Busan,September 1,,,13,5,3,0,1,3107.49,19.2,5.0,1
+d936f11f-f485-4115-8d63-fb7d3b272fd3,Phoenix,Sacramento,September 1,1900.0,1,23,6,3,0,1,1572.27,24.0,5.0,1
+f825fad5-b1c0-4175-a9b1-9db0abfc3c6d,Dublin,Pittsburgh,August 17,,,8,6,5,0,1,,18.0,5.0,0
+e812b481-3c4e-4b6a-aa15-8674b31ab99c,Kyoto,Diagon Alley,Unknown,3500.0,10,9,1,0,2,0,,10.1,5.0,1
+de021318-69f1-4835-bf03-989422f88d00,Belem,Goiania,August 30,,1,21,9,5,0,1,909.8,26.1,5.0,1
+0ee176c9-186d-4f6f-9db3-06edd35b1770,London,Fukuoka,August 27,,1,13,10,6,0,0,1313.14,17.8,5.0,1
+335285f5-446a-44e2-8546-0bae051dcfeb,Fort Lauderdale,Calgary,August 26,15300.0,3,14,3,2,0,1,3731.0,14.5,5.0,1
+fae10c2f-a1fd-4bf9-85b0-51bc26210b94,Porto,Sao Paulo,August 25,1400.0,1,10,2,0,1,0,,11.9,5.0,1
+0ff1681d-3e0f-4a86-8787-a238628a2543,Seattle,Porto Alegre,September 1,3600.0,,15,8,4,1,1,881.63,29.3,5.0,1
+b6b2e0f3-df5c-45c5-9457-11d328d69197,Birmingham,Tijuana,August 24,,,14,7,4,1,1,1555.55,22.5,5.0,1
+c6de4892-f044-425b-ac37-9822fd7dffdd,Baltimore,New York,August 26,4000.0,,23,7,2,1,1,2793.63,23.8,5.0,1
+c4ddb9bd-8743-411e-9ad1-658c0193dfaa,Baltimore,Indianapolis,August 25,,1,23,7,3,2,1,2720.0,29.4,5.0,0
+812ff869-5d25-4e48-908a-7f89450e96a4,Goiania,Ulsan,August 17,5000.0,1,11,2,1,0,1,4266.89,12.9,5.0,1
+9c8399a6-6e45-4190-945d-8dcfcabf597a,Puebla,Buenos Aires,19,,,7,6,3,0,0,2954.73,16.5,5.0,1
+2172deab-c484-4b1a-a1eb-a1be9709f9f6,Birmingham,Punta Cana,Unknown,,,3,1,0,0,0,,3.0,5.0,1
+329765f7-2937-40e4-9356-7afe32688586,St. Louis,Sapporo,August 27,,,22,7,4,0,1,3155.22,28.6,5.0,1
+2e28ecff-d81d-4094-b1d7-ad3457e8fe9f,Toronto,Kyoto,August 25,3300.0,1,13,8,5,0,1,2754.13,36.3,5.0,1
+150c5331-b0b3-4b69-ad8f-bba7b038af30,Ulsan,Calgary,August 27,3800.0,,19,8,7,0,1,3238.76,31.0,5.0,1
+c58cec2b-2286-4562-a444-113091948419,Buenos Aires,Rome,August 17,,1,23,6,4,1,1,2487.49,29.0,5.0,1
+841bfc3f-e2d3-4e3d-ae4a-17a9c7e8cddb,Columbus,"Monterrey, Mexico",25,3400.0,,14,2,1,0,1,1057.88,12.9,5.0,1
+66ce56a5-3359-4b71-acb8-b469b14d8594,Naples,Hamburg,August 27,9500.0,,28,16,4,1,0,2961.5,34.6,4.0,1
+d28ba585-39da-49d7-a387-541969ef374e,St. Petersburg,Kingston,September 1,,1,21,9,6,0,1,6362.72,25.1,5.0,1
+4fe471a8-edff-4b7a-940c-cc217ad1e51b,Portland,Naples,August 24,4100.0,,17,5,3,0,1,4119.96,23.7,5.0,1
+2b8c776f-2856-4b47-a991-98cb3f24b744,Phoenix,Kobe,18,,,10,4,2,0,1,2934.51,24.5,4.0,0
+4fd7bb83-77db-40c3-bebc-ff18e67a789f,Cleveland,Mexico City,September 2,2100.0,1,13,4,2,0,1,765.13,19.4,5.0,1
+67154f72-fcd8-40c6-adc1-0680a3fc3744,Tjiuana,Mexico,August 30,6200.0,5,19,9,6,0,1,3032.45,21.6,5.0,1
+cc4795c0-bc79-4da4-8f9d-6bc4250aa30b,Busan,Rome,27,3900.0,,20,6,3,1,0,,33.4,4.0,1
+9096cb43-1ee7-461f-b656-f15612ba23a6,Mos Eisley,Seattle,August 15,,,12,6,3,1,0,228.28,18.7,5.0,0
+4dbd5df6-f77f-4928-9d2f-b49e78313e1f,Recife,San Diego,August 30,,,12,6,3,0,1,3907.92,22.1,4.0,1
+75dd1284-6075-439a-95ac-97bfbb0d69f9,Punta Cana,Fortaleza,Unknown,,,14,7,4,1,1,2632.17,19.2,5.0,1
+2b50c847-782c-42e7-ae60-b3e5e1ddac02,St. Louis,Kyoto,August 18,,3,17,3,1,1,1,7818.13,16.8,5.0,1
+875fc8ea-79be-4df4-80fb-4666532f8578,Munich,Dallas,August 26,,,21,5,2,1,1,3052.85,22.0,3.0,1
+ac565208-4d6d-4fd3-aa88-d8ca4e00c376,Hauston,Ulsan,August 27,5600.0,,21,6,3,1,1,4102.24,36.8,5.0,1
+1dca84f9-a8b2-4527-9d2a-9a7e7d14358e,Kakariko Village,Kakariko Village,Unknown,,,9,4,1,2,1,110.93,15.3,5.0,1
+7acb397b-82c5-4d69-8dff-08ae08ac6481,Berlin,Columbus,August 15,,,19,4,1,2,0,2490.14,31.0,5.0,1
+5ae94e81-177f-4d0c-a1bc-575af8a6f7a9,Belem,Santo Domingo,August 24,,4,11,4,1,2,1,6159.78,30.8,4.0,0
+176709aa-2536-4d39-a87f-03e85d0c816b,Sydney,Mannheim,August 17,1164.27,1,25,9,4,0,1,20.0,26.1,4.0,1
+95b11f05-230a-4a98-9004-2012fb52cf50,Seoul,Naples,August 19,4700.0,,19,6,3,1,1,2426.22,17.3,4.0,1
+4b3ea92e-9f6c-4b9c-a56a-803c7f8d183c,Sao Paulo,Berlin,$Min,14900.0,3,15,5,2,0,1,14268.47,31.0,5.0,1
+35321d0c-8587-44d4-9d0f-5cccf3754550,Detroit,Curitiba,August 19,1140.78,,25,14,6,2,0,1140.78,26.7,4.0,1
+3fdc4c79-b91c-4bc4-bed2-f087bea855f0,Phoenix,Kyoto,Unknown,2800.0,,8,2,1,0,0,2773.26,15.6,5.0,1
+863d243f-3207-4e3c-b4e2-98f177168deb,Madrid,Frankfurt,August 27,2500.0,,11,4,2,0,1,3500.58,14.3,4.0,1
+433fd709-7a3f-4f31-90e6-73cec186da31,Kingston,Minneapolis,August 17,,,17,6,3,1,1,16843.68,37.7,5.0,1
+d0663145-a7a1-4909-8348-96eea56da9e6,San Juan,Cleveland,26,,,16,7,4,0,1,1056.5,38.8,4.0,0
+0f654eae-c01a-41ea-9b69-56d3b9b13c5f,St. Petersburg,Denver,August 26,3200.0,1,11,3,2,0,1,833.82,30.6,5.0,1
+df41a9bc-c069-4e2b-8e4c-34669d545952,Guadalajara,Melbourne,Unknown,3300.0,,15,1,0,2,0,,12.6,4.0,1
+f53487d4-a5fa-44b7-b8d0-15c47326ecc7,Nepal,Kyoto,August 19,,4,21,8,3,0,1,721.5,19.5,5.0,1
+914b9488-5e00-4158-9f37-a56594edf313,Seattle,Chicago,August 27,,,13,8,4,0,0,,18.6,5.0,1
+18065588-3c2e-4934-a311-baf054bd62bd,Tokyo,San Diego,August 25,4800.0,1,10,4,2,0,0,3031.3,13.3,5.0,1
+3ca00ccc-c43a-4a58-b49a-11ff2e8f4651,San Diego,Queenstown,Unknown,,,9,3,1,0,1,3372.83,10.9,4.0,1
+e8e7179e-0731-465d-8bc8-f60bbb67e83f,Gotham City,San Juan,September 6,,14,25,7,3,1,1,8308.86,25.0,3.0,1
+5d3ca466-2fc3-4964-9bc3-928d29a95e37,Maceio,Sl,27,,3,15,7,6,1,1,24162.23,24.0,1.0,1
+3d15ea21-dfb1-4253-aae7-187641669fb6,Munich,North Vancouver,August 27,,5,18,9,5,0,1,15883.79,13.0,4.0,1
+26e194e0-7dbd-43d5-bf5e-c1f92b290808,Termina,Theed,Unknown,,,12,1,0,2,0,,10.6,3.0,1
+4d0b0e92-6596-4f77-9050-be57768b0fd2,Alexandria,Dallas,Aug 19,3200.0,3,14,4,2,0,1,3025.26,12.9,5.0,1
+28fea5ef-82ef-4960-b1b4-502092760cb2,Milan,Queenstown,September 2,4700.0,,9,8,4,0,0,1271.88,9.6,4.0,1
+34b6206b-23af-4da8-9bda-179fe0cf640d,Cancun,Monterrey,4,,1,21,6,1,2,1,703.21,15.3,4.0,1
+6c68519c-7229-4e2f-ae21-f1a31410fc43,Philadelphia,Punto Cana,30,,,17,7,5,0,1,3015.97,30.0,4.0,1
+2e676393-1825-4436-83e1-c46182dbe40a,Cleveland,Porto,24,5100.0,2,9,4,2,1,0,,14.5,4.0,1
+204473af-aa24-480e-91ef-6c21c17ecf04,Fortaleza,Houston,17,,,5,1,0,1,0,,6.1,3.0,1
+e064a384-1868-40ff-b163-da6fc0a128fe,London,Osaka,August 15,,1,29,13,10,1,1,2403.44,35.9,3.0,1
+bfca7472-ac06-4359-90a2-f880fdc4e081,Chicago,Kingston,August 19,,,17,19,15,0,0,3988.83,26.3,5.0,1
+c67aefd6-f2bf-43a6-98c0-9c214f8e26e0,Dallas,La Paz,August 19,,,14,5,3,0,1,921.1,24.9,5.0,1
+540dbece-b715-425b-aea7-495bc9aa34f3,Vancouver,Cancun,August 27,,2,15,7,4,0,1,6009.18,18.0,4.0,1
+25e94fe5-15cf-45e1-9798-397ab1cd7a32,Ulsan,Rome,September 2,20000.0,1,21,5,3,0,1,4751.53,18.6,3.0,1
+79ea50fc-7f4c-4d22-b8cd-03169dd0a27a,Baltimore,Tijuana,August 25,2700.0,4,14,5,3,1,0,1872.15,13.8,5.0,1
+27be9bfa-774e-4197-8c72-0a9405945982,Buenos Aires,Pittsburgh,August 24,6200.0,,16,4,2,0,0,2463.27,17.8,5.0,1
+e2a72786-5f60-4c42-8e43-f84d83cc8404,Kyoto,Osaka,27,,,15,8,5,0,1,3658.48,25.1,4.0,1
+763d8fad-914f-4b5c-b86a-7ffe47bdc0f3,Melbourne,Burlington,August 26,,1,23,8,4,1,1,1319.15,22.2,3.0,1
+a1df2082-5f61-4781-be49-0ed27f4edff9,Kobe,Baltimore,August 26,3900.0,1,16,6,3,0,1,4991.2,16.3,5.0,1
+72c923a3-b493-486e-867b-83035d7b1271,Valencia,Fortaleza,Unknown,,5,6,1,0,0,1,12692.12,7.2,1.0,1
+13cabfd6-175e-49d8-a1e9-42692ec8d98d,Calgary,Barcelona,27,,,11,4,3,0,1,700.0,13.2,4.0,1
+1d1e1364-d50f-41eb-8217-372263bcee02,Unknown,Rio De Janeiro,August 27,20000.0,,9,3,2,0,0,261.99,7.6,5.0,1
+0acdc913-b231-41a7-9045-4efb45263036,Puebla,Hamburg,Unknown,1300.0,2,8,5,2,0,0,1819.63,3.7,5.0,1
+5f646ef7-09b7-4d97-bbd2-4fcca06bfe9f,Salvador,Kingston,September 2,14200.0,4,31,17,8,5,1,14057.6,53.9,5.0,1
+b2427a13-098d-4589-9172-bb2d1d9c4bb5,Puebla,Melbourne,August 21,3400.0,1,16,9,6,1,0,868.86,21.2,3.0,1
+150260f5-81f0-473b-b510-9d5e5d5f1b93,Portland,North Vancouver,$Min,20100.18,7,20,9,3,4,0,1764.88,11.6,2.0,1
+937daf4c-9bf8-4ee6-a4f4-80cd8f5df16f,Punta Cana,Dallas,August 20,23300.0,6,30,13,3,6,1,5561.28,24.4,3.0,1
+266cee26-97fd-4bd3-a31b-b4f995b3a074,Vancouver,Philadelphia,August 31,6500.0,8,23,11,6,0,1,5529.83,18.3,1.0,1
+f3e0d9a6-0855-43bb-a499-19317a1e6f0a,Rio De Janeiro,Beijing,August 21,,,11,6,2,3,1,469.25,7.7,1.0,1
+36bb7692-ee05-41dd-9d35-e6e08d11e71a,Santa Cruz,Argentina,September 2,,,15,7,4,0,1,2203.67,29.5,5.0,1
+3aab866a-1f34-40f4-9564-58956bc706d2,Fort Lauderdale,Naples,August 31,,,12,7,2,0,1,3158.9,4.1,4.0,1
+b3177a02-341d-4344-881b-b1e00b77d863,Beijing,San Juan,September 2,2100.0,1,17,8,2,2,1,3048.0,15.2,4.0,1
+49fa9188-2c1c-481e-ad47-146a0e9ce501,Belo Horizonte,Brasilia,September 2,,2,21,8,4,2,1,192.14,11.4,5.0,1
+e920fb11-74ec-44b0-8ee7-e7a42a83aff0,Brasilia,Baltimore,September 2,7500.0,1,15,5,4,0,1,5512.62,14.2,4.0,1
+d29e821b-764d-4ebf-a635-2baf1eacf2db,Beijing,Pittsburgh,Unknown,1700.0,,6,3,1,2,0,,1.2,2.0,1
+41fc42bf-b3ef-4e07-9895-71275af20132,Ciudad Juarez,La Paz,August 22,,,24,19,3,0,1,630.5,12.2,5.0,1
+fc25d1fc-03d4-4f09-9154-bcef416b4c51,Nagoya,Cancun,August 24,,7,15,5,4,0,1,36625.0,55.7,4.0,1
+32910d45-00a7-4c4f-ab9b-3ce92c0cf423,Tijuana,Curitiba,Aug 27,,,12,4,1,0,1,3724.8,6.9,5.0,1
+e52c3b5a-a870-4a76-ab0e-59d0e6cbb169,Toronto,Paris,Sept 20,,,15,12,7,0,1,3106.38,12.7,4.8,1
+46d4f3e4-60b7-416f-a19d-3a490353e80b,Houston,Denver,Sept 10,3300.0,,4,1,0,1,0,,1.9,5.0,1
+6e4314dc-8586-4f4e-b96c-7afb8a1057d4,Fortaleza,Sao Paulo,Aug 31,4400.0,2,15,3,1,0,1,1769.68,6.8,5.0,1
+fe4f3cda-809f-4a38-9d79-d1d804c26fbc,Santiago,Ulsan,August 27,3800.0,2,12,8,1,3,0,1006.85,11.6,4.0,1
+2ae1594f-b988-407a-b0b3-fa2c701f6166,Calgary,Manaus,August 25,,2,22,8,4,1,1,6988.0,36.5,4.5,1
+a59289a4-e412-44d0-99c2-eac042264b2a,Madrid,Rome,August 20,6000.0,,11,3,2,0,1,610.86,10.0,5.0,1
+2f478ba0-8679-4aca-a1b3-99c857a2d28f,San Antonio,Phoenix,September 9,,2,16,9,4,2,0,4569.98,15.1,4.0,1
+eca3f696-5d6c-4211-b8b6-d29e968911cc,Miami,Stuttgart,August 20,2900.0,,17,4,2,0,1,1191.32,13.7,4.5,1
+0ce82cd5-15fd-4fc1-8c14-f09c825685f3,Boston,Manas,September 2,,1,8,8,0,0,0,,5.4,5.0,1
+ee040962-d224-49c7-988b-6001d424a773,Santo Domingo,Punta Cana,August 22,,1,19,6,1,0,1,428.64,9.4,5.0,1
+4ae81ca9-0a1d-4914-940e-732e7df0a79c,Toronto,Porto Alegre,Unknown,3900.0,2,7,6,3,0,0,1103.38,4.4,5.0,1
+ea857e35-34a0-4dd3-99b0-01cab4bf4f36,Birmingham,Sacramento,Unknown,400.0,,16,9,6,1,1,303.45,5.1,5.0,1
+8cee4254-c662-4bdf-9716-008b926a2409,Toronto,Osaka,Sept 1,,,15,11,8,1,1,884.18,10.4,5.0,1
+c1a7fe3b-c9e8-4570-9c81-00dd5e48fdb3,Sacramento,Queenstown,$Min,19000.0,11,8,3,1,0,0,18385.34,14.5,5.0,1
+853eecdb-3bf3-4968-9adb-cf76bfa6988f,Fortaleza,Manaus,August 31,,,15,5,3,1,1,,9.1,5.0,1
+f65cff74-668e-497a-a056-ccb66db8b89f,Goiania,Montreal,Sept 10,,,2,1,0,1,0,,1.2,5.0,1
+9ab0f573-c8c2-425b-bb64-a0ad5246d34c,Recife,Calgary,September 1,3400.0,,10,4,3,0,1,2606.41,11.0,5.0,1
+41c6f9d1-18b1-4682-b717-52b1feed7d55,Sendai,Kobe,Sept 20,,,15,3,2,0,1,442.7,4.3,4.99,1
+be8f6842-66dd-45dc-8953-b58ee3016c2b,Los Angeles,St. Louis,August 27,,5,21,6,3,0,1,3463.11,38.8,5.0,1
+d1008b3d-2f6c-4d5e-ae10-1575a32c4dc8,Santiago,Porto,September 5,,,27,12,5,1,1,667.0,12.9,4.0,1
+49f668f9-c8b7-4d55-9b0e-c84805ccdac9,Pittsburgh,"Tokyo, Japan",August 20,,,11,4,2,0,1,3931.83,6.1,5.0,1
+a1f0d5da-52a8-405f-aa96-d66e7adb149c,Seattle,Toluca,August 27,4800.0,,25,11,8,1,0,4783.39,18.3,4.0,1
+0b2fe2ac-6757-4fa6-9a6d-3e6573071118,Toronto,Kabul,August 28,3300.0,2,9,3,1,1,1,3036.3,7.0,5.0,1
+6ee46cd1-354a-451e-a7fd-03be3ace9eb1,New York,Burlington,August 27,10800.0,4,21,9,6,0,1,7559.38,30.1,5.0,0
+c59021f3-6098-4e3b-81ec-a845a9965b5f,Ulsan,Lima,August 27,,1,16,4,2,0,1,2813.16,28.2,5.0,1
+5d9c51c3-8c18-4f0d-8fa5-94bc2176dc27,Fort Lauderdale,Punta Cana,August 17,7000.0,2,20,12,4,0,1,2464.52,15.3,3.0,1
+382597e3-5561-4925-8cc9-fbee2ce273c0,Naples,Santa Cruz,Aug 21,2000.0,1,5,5,3,1,0,,3.5,5.0,1
+94984fde-4a68-4004-b852-05a6435da236,Lima,Mexico City,August 15,,1,11,5,3,0,1,1657.6,13.5,5.0,1
+ff085e64-fcc4-4594-8a92-c656087263c5,Rio De Janeiro,San Juan,August 31,2800.0,,9,4,3,0,1,2660.43,7.4,4.0,0
+5bdf52f4-4c91-4b13-9bcb-b1af5920abbd,Monterrey,Porto Aleger,August 27,3800.0,,19,5,2,1,1,3072.0,24.5,5.0,1
+55adc7d1-c7dd-4023-8846-5301b90a65e4,Mannheim,Brasilia,August 27,2500.0,1,10,3,1,1,1,1943.0,6.2,5.0,1
+fabb599d-169b-449e-8ffd-3b179d19023b,Los Angeles,Rosario,Unknown,5100.0,,8,3,0,3,0,,6.6,1.0,1
+ecdfa151-f7c7-47f2-8341-95a905cee91b,Minneapolis,Ciudad Juarez,Sept 2,,1,9,5,3,0,1,1411.1,3.5,5.0,1
+209995d6-ec37-48c8-99ae-b5d1304bc311,Philadelphia,Santos,August 27,1900.0,1,8,1,0,1,0,,8.0,4.0,1
+48b2df94-963f-4850-abf1-9f166293f8a4,Ulsan,Denver,September 6,,,14,6,1,1,1,17094.37,6.0,5.0,1
+7159e595-bed0-4ca1-a7d1-bba0e8052d13,Columbus,Milan,Unknown,,,15,8,2,2,0,4613.37,22.7,5.0,1
+1c9998d8-c3fc-46c3-9703-7f5aa9342402,Ciudad Juarez,Manaus,7,,1,10,5,4,1,0,2695.9,9.0,4.0,1
+aa7c16d2-9231-44d3-8cca-4040746f49cd,Curitiba,Pittsburgh,Sept 2,,,5,3,1,0,0,,3.0,5.0,1
+20f766d3-c09e-4f12-ab6e-6a2b6d4b7fa4,Atlanta,Tofino,Unknown,,1,5,3,0,1,0,,2.2,5.0,1
+180ac456-9160-41b2-8b5f-5e527d80df24,St. Petersburg,Santiago,August 24,,1,16,5,3,0,1,1563.24,9.0,5.0,1
+9659972a-b7e2-42db-8fae-df069db938a5,Belem,Rio De Janeiro,August 31,4900.0,2,11,4,3,0,0,3798.11,8.2,4.0,1
+0666cdb8-5252-4391-b94e-6f1e83787049,Punta Cana,La Paz,August 24,1200.0,2,11,7,3,1,0,306.38,6.0,5.0,1
+57e160b8-ab1c-4ea5-9fea-b404301ea80a,San Antoni,Calgary,Sept 2,1100.0,,10,8,0,0,1,500.7,10.0,3.0,1
+b1fd12bc-5a69-433a-818c-e3d94272fd9a,Seoul,Naples,Unknown,3200.0,2,16,7,4,1,1,645.0,9.4,5.0,1
+a2a475b3-6d4d-4595-8ba9-513054d4da3b,Santos,Cordoba,Aug 30,,,15,4,1,2,1,400.0,16.9,5.0,1
+31f7b6d3-3458-4010-8a59-8f099cd6cd24,Tampa,Kobe,Unknown,31400.0,3,8,2,0,2,0,,4.6,1.0,1
+545261dd-dd2c-4857-bde0-a1306a7d2d60,Busan,Denver,Sept 8,4900.0,,15,6,3,0,0,2742.44,7.6,5.0,1
+c3fa58eb-5152-4a39-8fb2-9db203914997,Busan,Pittsburgh,August 30,1500.0,1,18,9,7,1,1,785.39,11.2,4.0,1
+41875073-8400-43a9-beac-1dac9ff9a198,Punta Cana,Pittsburgh,August 25,2300.0,2,21,7,3,2,0,1807.58,9.1,5.0,1
+e2baafc7-ec25-4a20-8f37-72e661fa486e,Portland,Miami,August 31,4800.0,2,19,4,3,0,1,2284.41,23.7,5.0,1
+ef18cf3e-0dd8-49a6-83f9-053df69782c5,Cancun,Punta Cana,Aug 30,2800.0,,22,8,0,1,1,1808.7,8.8,5.0,1
+efe1d209-9a85-4d14-b0ef-e3cd76cb12fd,Maceio,Paris,August 27,6200.0,,15,5,1,1,1,3422.75,13.7,5.0,1
+5669d9dc-7121-45bc-8509-5219a04ce76c,Essen,San Juan,August 27,,1,12,6,0,1,0,,5.2,2.0,0
+e8b28ae6-35a4-4777-9cad-6db527cc86e2,Essen,Mannheim,Unknown,2900.0,,9,7,2,0,0,1583.0,6.7,5.0,1
+514d211f-8e62-44a4-8b20-ff3099f2bf00,Burlington,Tofino,21,2200.0,7,9,4,2,0,1,2179.4,8.5,5.0,1
+cb0dedd8-a971-4227-9889-090c2270c9c5,San Diego,Phoenix,Unknown,,,14,6,0,1,1,366.99,8.4,5.0,1
+13715086-c6aa-450b-ad9a-384e334d65fc,Berlin,Seoul,August 24,6600.0,2,11,8,7,0,1,5407.42,12.6,5.0,1
+a41c1d99-da72-4d44-b752-6731474fff27,Jerusalem,Kingston,August 21,,5,8,3,2,0,0,3426.86,4.1,1.0,1
+25e93984-b3c7-4678-ba7d-8ebffa6402b4,Beijing,Kyoto,August 21,2900.0,8,8,2,0,2,0,,3.0,3.0,1
+fd967493-4f15-4f29-bfee-3b555e30f1ff,Belo Horizonte,Sendai,$Min,,,20,10,6,2,1,1091.5,16.8,5.0,1
+a18e7aaf-c37a-4686-9c58-f7302223e861,Tel Aviv,Tampa,Aug 21,,,3,2,0,1,0,,0.9,5.0,1
+3b13ccf1-8b5e-467b-b87b-6efdbc9319a7,Paris,Athens,Aug 29,24300.0,7,25,5,3,1,1,18463.96,11.9,5.0,1
+752237e1-ce02-4f80-843a-5c274d4488b6,Campinas,Berlin,Unknown,29000.0,7,8,1,0,1,0,,9.7,3.0,1
+ae59e4bf-d2f5-4028-a6c3-59660deedc04,Mannheim,Miami,August 27,18155.0,2,26,7,4,1,0,2293.34,13.7,5.0,1
+68da15c4-45d3-46fa-aa6f-df08b8ec003c,Fort Lauderdale,Rome,August 16,,1,11,3,0,2,0,,8.5,5.0,1
+779ecbce-df84-4698-a751-3e2a04d2a149,Santo Domingo,San Antonio,August 25,6700.0,,11,4,3,0,1,6493.58,12.4,5.0,0
+c5cc6102-a883-4ed8-9c07-b01ff9979e7d,Phili,Curitiba,2,,2,7,2,1,0,0,3460.88,13.2,5.0,1
+82788c6b-d6a8-456b-a239-bae343bdef74,Monterrey,Monterrey,September 6,,1,17,6,2,0,0,,10.3,5.0,1
+cd5ce323-ec34-4c82-8348-170b27001659,Cancun,"Tijuana, Mexico",August 29,,1,11,2,0,0,1,595.18,11.8,,1
+efc08994-baec-44b7-8177-85d5e359d1ea,Phili,Curitiba,August 28,,5,33,12,8,2,1,6697.89,36.3,5.0,1
+c924bdc5-0a79-42de-bd7f-96d3cb744847,Houston,San Antonio,Sept 1,900.0,2,20,3,2,0,1,1051.85,20.2,5.0,1
+339ae166-3216-4fa6-98cb-90ae1981794e,Tel Aviv,Houston,August 27,,1,11,7,4,2,0,7214.67,17.5,5.0,1
+ae7b92a9-d950-4ef2-9354-4d6e0bde493b,Marseille,Denver,August 23,2900.0,1,17,3,2,2,1,2662.97,19.8,3.0,0
+6774aa2a-929e-4e67-af07-444a71ebc397,Tijuana,Fortaleza,August 27,3100.0,2,7,4,3,0,0,3916.95,8.9,5.0,0
+c3e44980-cb80-40cc-bb06-120f8955231b,Portland,"Leon, Spain",August 31,3200.0,,9,2,1,0,1,2616.74,8.8,5.0,1
+692fb87b-a110-44e0-8a00-fad8327fdae4,Toronto,Kyoto,August 22,,2,22,4,1,1,1,3420.46,22.1,5.0,1
+95f44786-5fb0-4b54-baf9-176ae05243bd,Baltimore,Sapporo,Sept 9,,,2,1,0,1,0,,2.2,4.0,1
+71947f4e-b7bb-4bbe-a6a8-c7807c112b70,Kingston Ontario,Kobe,Unknown,4900.0,,8,10,7,0,0,2596.31,16.2,5.0,1
+0a9516e9-e7b7-4ebb-b83a-0d178a1b4422,Santiago,Rome,Sept 2,11900.0,6,20,4,2,0,1,6887.42,25.0,5.0,1
+e3c6bdb6-caa2-4948-ba4a-f348d64cedbf,Munich,Mexico City,August 30,12600.0,2,17,7,4,0,1,3702.62,19.9,5.0,1
+b3d12fdf-4584-4dee-aae9-3eecc3f648d7,Minneapolis,Calgary,Sept 2,,1,26,6,1,1,0,387.34,27.6,4.0,1
+e8500e4f-4aaf-4295-b1cd-d62b06a344fb,Minneapolis,Lima,August 31,2000.0,1,13,4,2,0,1,1323.78,14.8,5.0,1
+547da4d0-a309-420e-b739-8721e2757c64,Leon,Paris,August 31,,,12,3,2,0,1,853.4,14.6,3.0,0
+f3b29ea8-77e3-41b3-8aca-ff5b6a1f7f1d,Pittsborgh,La Paz,2,,,16,3,1,1,1,743.74,18.4,5.0,1
+c36c9251-b07e-4ac6-a91b-20a25ed87cd4,Sanantososos,Seattle,August 28,,4,12,2,1,0,1,11513.68,10.5,3.0,1
+17c7a30a-8252-436a-b79b-35f88f11cfc2,Santo Domingo,Sapporo,23,3000.0,1,12,1,0,0,0,,24.8,5.0,1
+da036f0e-6eca-4fb1-b6a3-6f45b830af83,Busan,Melbourne,23,,,8,3,0,2,0,,9.3,3.0,1
+489af5fe-8418-418b-ab43-d2275c15b167,Munich,Punta Cana,September 2,33900.0,4,23,4,3,0,1,30332.12,20.2,5.0,1
+dcbe902b-e564-4c7e-9405-f0954d04c9d0,Goiania,Belem,August 30,5000.0,,24,6,3,1,0,3722.99,30.8,5.0,1
+db0e9705-1b28-4017-9f40-6ae65189020d,Santiago,Denver,Unknown,,1,5,3,0,1,0,,2.4,5.0,1
+f70fd6ad-4cd3-4237-841d-d6383dcf4f52,Kochi,Naples,September 8,,1,16,6,3,0,1,3244.66,10.5,4.0,1
+c709a388-075f-461a-96f6-0553e8e77c0f,Lima,Santa Cruz,August 15,2000.0,1,14,2,0,2,0,,10.8,5.0,1
+c7334b9a-3176-4ea7-9656-8cb7532ed914,Berlin,Milan,August 26,,,15,7,4,0,1,810.54,14.6,5.0,1
+c2e80024-dde0-4850-b37a-39c05d8d0e47,Lima,Atlantis,August 31,9500.0,,19,5,3,2,1,7701.59,28.3,5.0,1
+cad33a34-7c65-4f70-9595-07bb27951442,Ciudad Juarez,Tijuana,$Min,,2,20,7,3,0,1,1761.65,12.2,4.0,1
+a9a3904d-b988-4da8-b4e3-074062c22f10,Mexico City,Punta Cana,August 30,1000.0,1,23,5,3,1,0,270.28,20.1,3.0,1
+c3df6986-0867-438a-88b3-36b760aaf47d,Frankfurt,Munich,September 6,8600.0,2,17,8,4,0,0,4930.52,24.1,5.0,1
+d6bf66d0-9981-458e-9cd1-8270b52c6322,San Diego,Santo Domingo,August 25,,1,21,10,5,4,1,5143.4,10.0,5.0,1
+4d0c2c25-a4bb-42d2-957e-9e9dadcb5517,Pueblla,Seoul,Aug 30,,,22,6,2,2,1,427.42,18.8,5.0,1
+18b583e4-c549-47f0-ab6e-d38888c0912a,Buenos Aires,Tokyo,August 27,,2,41,13,7,1,1,8020.11,27.8,5.0,1
+3e440933-88a0-4c21-b1a3-1f690516b52b,Ulsan,Jerusalem,Unknown,3100.0,11,4,2,0,2,0,,8.1,5.0,1
+d7acde83-17af-42bd-9de2-cd2b50d2657c,Campinas,Queenstown,August 27,4000.0,1,24,10,5,1,0,3572.48,31.3,5.0,1
+8f628ff3-3fbb-4dd8-ad14-40b67479ec3a,Paris,San Jose,August 25,,2,13,4,2,0,1,6085.91,13.2,4.0,1
+34165f0f-2ea9-4b62-b3bc-4ba2ac20dcb0,Tofino,Monterrey,Unknown,3300.0,7,8,3,0,1,0,,8.1,4.0,1
+34e7b586-6f75-4773-9540-a2c12749f4f9,Toronto,Calgary,September 9,2600.0,,3,1,0,1,0,,7.1,3.0,1
+a43e72c3-1d41-42e5-99d5-6e6c3fd9ed59,Montreal,Lima,August 27,8500.0,3,10,2,1,0,1,8146.92,5.3,5.0,1
+c4d9fd34-9b96-410e-99fb-4e775835e744,Kabul,Kabul,August 23,,8,18,4,0,4,0,,10.4,4.0,1
+5ab8c26c-04b7-48e3-98f7-6e296da2cade,Munich,San Juan,August 27,,1,7,3,2,0,1,3030.88,4.0,5.0,1
+aa8a6178-c780-4f8e-9566-e51f9c0ba4cf,Essen,Portland,Aug 23,3200.0,,8,2,0,2,0,,4.2,3.0,1
+b7a7d27c-dccb-41e1-9cad-4cd37ed579da,North Vancouver,Ba,Sept 2,,,10,5,1,0,1,2488.15,10.8,5.0,1
+a57c2775-a1a3-459a-807b-86e205d0f557,Busan,Veg,September 1,,1,23,11,7,0,1,2983.7,13.8,5.0,1
+f61aca05-364a-4173-8940-368da40c0dc9,Dallas,Recofe In Brazil,September 6,,,13,4,2,0,1,2070.89,17.0,5.0,1
+3d16f02e-adcd-496a-947c-d5270a9a3c70,San Francisco,Baltimore,Aug 27,,4,25,6,4,0,1,2054.15,20.9,5.0,1
+af731bbe-e418-430a-b2b4-9e11a68be320,Toluca,Paris,August 25,,,8,2,1,0,1,,8.5,5.0,1
+b1ad7f60-3a4d-4918-a7f7-f0f2469c3d40,Dallas,Punta Cana,Aug 30,4600.0,1,15,8,5,0,0,4535.75,34.7,3.0,1
+24f7e99b-9d08-421c-a795-6b6d7c244ee1,Goiania,Kobe,August 31,2000.0,,15,11,5,1,0,,24.0,3.0,1
+db653ae5-a9ff-43cb-877e-7661cf49958b,Mexico City,Beijing,Yesterday,2700.0,,9,3,0,2,0,,4.6,5.0,1
+197bf243-b0c3-4c40-93c9-40480c6d00d5,Tijuana,Vancouver,August 30,,,16,11,5,0,1,3500.0,15.7,5.0,1
+790521ac-1dfe-4c2d-bd2f-672cd613fa5c,Essen,Curitiba,August 15,3400.0,1,13,7,5,1,0,2775.5,28.2,5.0,1
+35b3fd53-29b0-40b0-8e8c-be2f7448e8cf,Montreal,Cleveland,September 2,1400.0,,19,9,4,0,1,532.1,42.6,5.0,1
+32d7e391-df54-45bc-b33f-242a9f380b43,London,Leon,September 1,,,11,6,1,0,1,3282.81,9.7,5.0,1
+552b994a-5212-4b2d-b02d-a874a750cf5e,Puebla,Tijuana,August 30,400.0,,12,5,1,0,1,175.89,9.9,5.0,1
+54b2f192-9c39-4c1c-8a6e-83d81441768e,Hamburg,Tijuana,August 30,,2,25,20,11,0,0,13263.81,72.7,5.0,1
+b5cfb541-f482-4cfa-a5ad-3637d8345253,Queenstown,La,Unknown,4000.0,,9,11,8,0,0,4000.0,11.4,5.0,1
+962153eb-2e9a-46b1-9ee2-ddd73980cc52,Seattle,Athens,August 25,16700.0,1,17,3,0,1,1,16364.56,20.8,3.0,1
+69a56f5f-1497-49aa-8cb1-348ce64e0ec7,Punta Cana,Sydney,August 28,17000.0,2,21,15,7,0,1,10392.75,34.5,5.0,1
+443301b7-675b-4c0b-9d7b-cd25de8473da,Punta Cana,Milan,August 27,4977.33,2,17,5,1,1,1,4977.33,11.7,5.0,1
+b73e28c5-cbfb-4012-b754-0c314cfea205,Nagoya,Rome,August 30,4674.68,,39,11,4,0,1,539.0,41.5,4.5,1
+f9da28d6-6749-4bba-a4dc-577d13adb397,Santiago,Queenstown,$Min,11300.0,7,11,7,3,1,0,11748.49,15.3,5.0,1
+131fd53b-868e-4d08-bf49-f5dd220bd11e,Tijuana,Tel Aviv,August 23,3400.0,2,5,2,0,2,0,,4.9,5.0,1
+f9b8e379-c503-48e2-a429-de37a75f6910,Kobe,Belem,Unknown,5700.0,1,9,3,0,5,0,,13.2,5.0,1
+a73981e0-1cbd-4b25-9326-20fd85799661,Boston,Punta Cana,Unknown,1900.0,1,21,10,0,0,1,553.0,23.5,5.0,1
+fb4aacd1-919d-4f98-b6ee-55fa393a49a1,Kabul,Santiago,Unknown,1800.0,1,7,2,0,2,0,,7.3,5.0,1
+e736fbf9-d64c-42d9-9e38-0e4a02e9ccde,Santiago,Vitoria Spain,August 27,400.0,,7,2,1,0,1,323.5,7.3,5.0,1
+57c0e8f0-8d02-4960-9641-0c61ef12606e,Stuttgart,Baltimore,September 8,,5,9,3,1,0,1,16788.89,5.0,5.0,1
+7ebaab10-1053-4e81-9e83-f02fb8b3bccf,Goiania,San Jose,August 27,5000.0,,16,16,1,1,1,4000.0,23.0,5.0,1
+924700d1-ffe0-48cf-9d3f-d8fffab0262b,Burlington,Valencia,Sept 6,19900.0,4,7,4,3,0,1,9079.49,15.4,5.0,1
+ae80ddd2-5880-4452-bbf8-425445dd140d,Sendai,Santos,August 30,,,15,6,2,0,1,3348.0,12.6,5.0,1
+f7cda6b0-9f6d-4327-9ebc-a006e7c24a8d,Punta Cana,San Francisco,August 15,,1,9,2,0,2,0,,7.4,5.0,1
+c8f07008-1747-4ddd-b86d-58723fdc1a62,Munich,Hamburg,August 27,,,20,6,3,0,1,700.0,19.5,5.0,1
+a3ec7134-b5be-460e-b184-9cdd820daf55,Barcelona,Calgary,September 2,,,2,1,0,1,0,,1.2,5.0,1
+14514099-8cbc-4f28-abd0-77f556afe708,Paris,Curitiba,August 27,3700.0,,19,11,3,0,1,3122.5,22.6,5.0,1
+d245f5c6-2e24-4e52-a6e9-b91075fca6d5,Denver,Milan,August 19,,,14,9,4,0,1,3144.16,9.8,4.0,1
+fda26c68-8083-4546-a831-c472e4268695,Manaus,Marseille,September 9,,,4,3,0,1,0,,9.3,5.0,1
+479bab16-c79d-4673-a35c-6f6f652be6c4,Atlanta,Belem,August 24,,1,13,8,3,1,1,2094.0,12.9,5.0,1
+42715994-1016-4493-a422-82f878167c16,Tampa,Phoenix,Sept 8,,,47,35,16,0,1,842.45,89.2,1.0,1
+b2d83e16-621e-442f-8df6-d13815eab77f,Madrid,Washington,August 23,2000.0,10,11,1,0,1,0,,8.3,5.0,1
+07daa2f4-423a-4a9e-9650-faaadde0eefe,San Juan,Chicago,Aug 31,1700.0,2,23,5,1,1,1,1805.69,23.6,5.0,1
+3a70ccfe-2c64-408c-97ef-4b90b7d336f4,Manaus,Seattle,Sept 6,34800.0,4,15,6,1,0,1,22102.49,16.2,5.0,1
+f7d3f317-5069-49cb-89ab-dec41f679c71,Manaus,Melbourne,Sept 2,,1,21,6,1,2,1,3770.52,17.8,5.0,1
+c2f983aa-40fe-46ff-bbb4-f76327bf254a,Tijuana,Burlington,7,1000.0,,26,7,2,0,0,515.0,26.6,3.0,1
+696d91c9-d713-4c64-b991-ba0f874b90e0,Washington,Kingston,September 2,1700.0,,19,6,2,0,1,679.82,22.7,5.0,1
+02a4fa22-b350-4291-96ab-c80915705f25,Berlin,Goiania,August 25,,,8,4,1,2,0,3103.57,9.4,5.0,1
+60f75038-043d-4be2-addb-711e6ca3900c,Mannheim,Brasilia,August 30,,,25,20,7,0,1,3000.0,28.2,5.0,1
+40b1fdb6-39f5-4e06-979d-21a2ea14139d,Salvador,Miami,August 20,4200.0,,17,10,0,3,0,4353.93,14.7,2.0,1
+0d455853-9e57-43d6-bc1f-f9bed5174af7,Queenstown,Kobe,September 6,4100.0,1,13,2,1,0,1,3522.63,11.6,5.0,1
+f2312a70-d5fe-4bfe-ae79-988f487a6f5a,Jerusalem,Salvador,August 24,2800.0,12,8,3,0,2,0,,8.3,1.0,1
+e208cf4a-cfbb-41ac-9b40-e24e16aa1e2f,Ulsan,Rio De Janeiro,August 27,6500.0,,9,4,3,0,1,5894.5,10.3,5.0,1
+59d2af4d-14ce-4b71-b190-b08781d8789e,Berlin,Campinas,$Min,,2,14,10,5,1,1,700.0,15.1,5.0,1
+54d37315-9f9b-4115-8a78-57cbd6cdf7a1,Dallas,Denver,September 6,3300.0,,12,9,5,1,1,2686.26,19.3,5.0,1
+da6be972-8b7d-4804-8b16-804ca4851d85,Queenstown,Queenstown,September 9,,,16,5,1,0,1,4012.13,11.2,3.0,1
+8cf08e26-f76a-4396-981a-61b2493d5a43,Paris,Ciudad Juarez,August 31,4000.0,1,11,3,1,1,1,2365.0,4.7,4.0,1
+0649ab19-3d4f-4b1a-9950-1545ce46936e,Kabul,Toronto,Unknown,,,3,1,0,1,0,,2.1,5.0,1
+a3602b85-ba8f-4fbd-aa2c-8a559860c9ae,Tokyo,Porto Alegre,Unknown,7000.0,,19,14,3,0,0,4020.2,20.5,5.0,1
+9b67c381-5d51-4542-969a-f63b3de6cada,Buenos Aires,Punta Cana,August 30,,2,17,6,1,1,0,14828.39,11.8,5.0,1
+03899f34-be71-45ee-bcb7-bd5d7cb8bf31,Tampa,Tampa,September 6,3600.0,,18,6,1,0,1,2157.43,26.4,3.0,1
+bea49199-2116-458a-8837-34c6311a91ab,Dublin,Goiania,August 24,1800.0,,13,6,4,1,0,880.84,5.8,5.0,1
+ed781bc9-fd00-4767-a579-1b6bc4b4a13c,Miami,Seattle,August 27,1400.0,,6,4,0,0,0,,19.6,5.0,1
+35ba5e15-43fd-45bd-a325-9e6f287d4a9b,Boston,Atlanta,$Min,,1,10,3,2,1,0,737.87,7.7,5.0,1
+e21dfcba-3714-43f1-804d-78fdbb56e25c,Toluca,La Paz,August 30,,,13,12,9,0,1,3108.14,8.2,2.0,0
+cabe853e-c8d4-42b9-88ba-8bc7ea075cb0,Kabul,Fort Lauderdale,Unknown,2800.0,11,7,1,0,2,0,,3.4,4.5,1
+1e6122ec-a733-4ab1-93f1-eec73677eb62,Rio De Janeiro,Manaus,August 18,1900.0,,23,8,2,0,0,616.31,16.9,5.0,1
+885693a4-b6d8-4840-92ff-a82349e96f6b,Puebla,Leon,Unknown,3600.0,,9,4,0,4,0,,10.7,5.0,1
+8cd1e1e1-25b0-4b27-86d2-d5849d2f3242,Fort Lauderdale,La Paz,August 25,1300.0,,13,6,4,2,0,,9.6,5.0,1
+c7eb31d5-2662-43e9-939f-6bd12d7b65b2,Unknown,Rome,September 8,,,3,2,1,0,0,381.0,2.7,5.0,1
+93454948-406b-4c9c-966c-b737c8857cc5,Melbourne,Fukuoka,August 24,,5,5,1,0,0,0,,5.2,5.0,0
+7c689e82-5981-4b40-8332-589b09f07b5f,Punta Cana,Mexico City,Sept 1,1300.0,1,13,5,3,1,0,,8.7,5.0,1
+f09650f4-d541-4e22-bfb6-303ada9f604b,Long Beach,Cairo,August 30,,1,48,20,14,0,1,2072.72,51.3,4.5,1
+4178c6b8-577c-4243-ae00-9d4eb1770225,Kyoto,San Antonio,September 1,5500.0,1,9,1,0,1,0,,2.6,5.0,1
+250ccaba-be94-4494-a11b-a591c74aa5aa,Atlanta,Calgary,August 30,,,15,4,1,2,0,3128.19,10.4,5.0,1
+f9721287-3e14-4a55-8bcd-c25051f1a575,Beijing,Punta Cana,Unknown,3400.0,4,9,2,0,2,0,,6.0,5.0,1
+1d4cf07b-e127-48e5-84c4-0d30ee95577d,Cairo,Belem,August 24,32400.0,7,11,4,3,0,1,18888.96,9.3,5.0,1
+92be1719-2d72-45d5-a548-27144192ca4d,Indianapolis,Santodomingo,Unknown,1900.0,1,31,15,13,1,0,1313.41,36.5,3.0,1
+ee9fff0a-b24f-4e7c-b916-5e936d1d91ba,Athens,Busan,Aug 30,3500.0,1,6,1,0,1,0,,2.5,4.0,1
+05438cab-090a-47c3-9cd4-ccdcf1084dff,Punta Cana,Mexico City,August 31,2900.0,2,15,6,5,0,1,2860.74,18.6,5.0,1
+10c4bf93-bdfc-42a0-bbfe-4e3ab48fc5cd,San Juan,Rome,Sept 2,7600.0,3,9,5,2,0,1,7282.75,8.7,5.0,1
+de705aa1-04bd-4fda-a423-8a4e90f51bd4,Kobe,Munich,$Min,3600.0,2,12,3,1,2,0,,16.9,5.0,1
+1ab451ad-7127-4725-b71d-2bb5789e99e9,Brasilia,Sacramento,September 1,5400.0,1,7,2,1,0,0,4897.31,5.7,5.0,1
+7d16147b-fd21-4a50-8e8d-2d79fc1b0835,Beijing,Toluca,August 24,3000.0,6,6,8,5,0,0,15279.74,8.5,5.0,1
+398cbccc-1646-40bb-a3fd-ceee46a3032b,Cordoba,Fortaleza,September 2,,1,13,6,3,1,1,994.43,10.2,5.0,1
+b59d1482-6570-423a-a71d-714a554b73e8,Madrid,Sydney,Sept 11,2700.0,,8,4,3,1,0,2214.41,10.0,3.0,1
+0f7c6598-01af-4539-b8bc-288729172438,San Francisco,Sacramento,August 25,,1,17,4,0,5,0,,18.3,4.0,1
+ba47d5a6-7f14-4111-857a-87879d580d7c,Kobe,Leon,August 27,,,33,13,10,0,0,16389.12,87.8,2.0,1
+b5f3d111-2199-4879-96ef-a1094991f66d,Portland,Athens,Sept 11,1800.0,1,7,1,0,1,0,,3.1,5.0,1
+aa0f6ed2-c15e-4fa5-8ca8-177070eaba5a,Detroit,Kyoto,$Gt 00,4600.0,1,9,2,1,0,1,4168.49,7.0,5.0,1
+6b5b4d70-d16e-40c6-9fc8-53f921a94839,Cordoba,Salvador,$Min,,2,11,3,1,0,0,,8.7,5.0,1
+f42b4ed8-a2f3-4b41-ad60-3a353a924df8,Monterrey,Calgary,Sep 1,14000.0,2,23,13,9,0,0,13662.58,64.9,5.0,1
+66a57c76-b33c-4946-a4f7-a2e012256db8,Essen,Cancun,August 24,,,13,16,12,0,1,2594.88,46.3,5.0,1
+4e99ef0f-156d-4ee4-9380-fbd5f87031fd,Tel Aviv,Porto,Unknown,3000.0,10,13,4,0,4,0,,5.8,5.0,1
+54ead7cc-e5e2-4f49-a209-e7b0a0de9fa4,Las Vegas,Sapporo,Unknown,5000.0,1,10,2,0,2,0,,6.7,2.0,1
+cb3d0abb-bbd1-431a-9031-efb9ea495db2,Cairo,Fukuoka,August 25,13200.0,2,19,9,6,0,0,6687.46,68.9,5.0,1
+ac8ccdf8-155a-4501-9827-5cd661485cd2,Leon,Porto Alegre,September 3,4100.0,,7,1,0,1,0,,3.5,4.0,1
+740c12d0-7e5e-40fc-b3df-149784c9045f,Chicago,Santos,August 27,,,28,11,9,1,1,2049.25,36.1,2.0,1
+2766d9fc-ebbf-44c2-a0a7-32310fa1778a,Portland,Toluca,August 27,,,22,6,3,0,0,2480.1,17.9,3.0,1
+186ca90a-e0ed-4ed3-9098-9db70c8c3224,San Francisco,Us,August 25,4000.0,1,13,9,7,1,1,2024.25,14.9,5.0,1
+670af927-0977-4302-a655-52d3bfcb3cb5,Frankfurt,Punta Cana,Sept 11,,,2,1,0,1,0,,2.4,5.0,1
+d64f3220-bb4c-4e99-8b75-5c952ff61f96,Seattle,Chicago,September 1,,1,17,6,3,1,1,3984.7,15.5,5.0,1
+3a8cd19b-d479-48ac-876a-b2cf11dcc8ef,Essen,Porto Alegre,August 28,,1,15,3,1,2,1,,11.0,5.0,1
+08d8a262-7853-405e-8ab2-235b816b5528,New York,Naples,Aug 27,,1,4,1,0,1,0,,3.5,5.0,1
+840b7b14-5480-435c-a0c8-aa5940c80e34,Burlington,Kingston,Sept 8,,,15,5,2,0,1,5144.1,22.8,5.0,1
+949d3016-a8e6-406b-bac6-64f03af0a752,Barcelona,Pittsburgh,Sep 3,,1,20,23,9,0,1,5306.48,18.5,3.0,1
+aebee6f8-fd8e-4522-a118-d0e918119758,Curitiba,Mexico City,September 7,,,13,3,2,0,1,2029.88,13.8,5.0,1
+467d12f0-0f67-420c-bcbe-c3dc50653146,Dublin,St. Louis,August 30,13100.0,1,16,8,5,0,1,7417.75,18.6,5.0,1
+c86e87a5-7a4b-4f04-9620-d9533a2aa3fb,North Vancouver,Fortaleza,August 28,3600.0,1,10,4,1,1,0,,4.6,4.0,1
+02a3f1f2-32ed-46f5-99f3-0e282731a932,Queenstown,Philadelphia,August 30,,,15,13,9,0,0,,22.7,3.0,1
+81cf2b5a-d3ff-4906-8b71-feb159883a09,Brasilia,Kyoto,Sept 4,4000.0,1,14,5,2,1,1,3604.73,17.7,5.0,1
+8ee0bec0-c47e-4654-957b-a0b20207cc19,Toronto,Dublin,August 30,,2,7,2,0,2,0,,5.6,5.0,1
+35f11229-b458-4627-ba70-1be963abc4ca,Porto,Cleveland,August 27,3500.0,2,17,5,2,3,1,2154.1,23.8,4.0,1
+668babea-22dd-4fd7-aa17-55b99706b66c,Belem,Busan,Aug 28,6200.0,1,14,5,4,0,1,5288.4,25.3,5.0,1
+d8f1ca95-d0cc-49cf-a2f1-f9aafafc78a5,Puebla,Milan,August 26,5500.0,,10,4,3,0,1,,7.4,5.0,1
+bc26838c-a64e-4b8b-96f2-a762dc0b2b3e,Birmingham,Montreal,$Min,,2,12,5,3,0,1,5684.84,11.2,5.0,1
+11eeb42a-1061-4bcf-987a-ef31c34cfdc9,Madrid,Naples,August 31,,,23,11,8,0,1,2313.56,25.1,4.0,1
+17a7c577-4213-4a0c-978d-4b289aa532b8,Vitoria,Paris,September 2,3200.0,,15,9,6,0,1,2113.27,22.1,5.0,1
+c4d6513c-b781-412c-a2e2-027520d16d96,Salvador,Recife,Sept 1,1000.0,1,10,4,2,0,1,,8.8,5.0,1
+586f0a3c-2d2f-428b-8e88-69d582c3a812,Washington,Sendai,August 30,3300.0,,15,6,3,0,1,3493.44,10.0,5.0,1
+f5fa50ff-4d65-49a3-ad8a-26fb254c85ea,Ciudad Juarez,Alexandria,September 8,5000.0,,11,14,11,0,0,3983.2,15.6,5.0,1
+8467ec2b-799d-49c4-9e0c-8477ab335ee4,Monterrey,Paris,Sept 8,4700.0,2,14,5,2,1,1,4142.76,17.5,5.0,1
+06639097-847a-4e2c-aaad-68a866311650,Washington,Denver,Unknown,6000.0,,25,13,10,0,0,4637.2,24.3,5.0,1
+fca0621a-c468-4be3-8c3b-3b717f8574fb,Cleveland,Naples,Sept 8,,,17,7,6,0,1,3862.24,13.5,5.0,1
+acb036ff-bd98-45f5-b2e4-8f18f6b06197,Belo Horizonte,Dallas,$Min,,2,13,6,3,0,0,5554.8,11.5,4.0,1
+d345f277-61a8-451c-ae8c-ecbaa99b4b28,Madrid,Santos,Unknown,4800.0,,5,2,0,2,0,,3.9,5.0,1
+7c751f9e-8950-4e97-9460-53d8753d5761,Puebla,Manas,Unknown,,2,15,5,2,2,0,8275.17,12.0,5.0,0
+1ac14bd5-46c5-4836-a164-be6c8e5f1c72,San Jose,Queenstown,Sept 1,,,6,3,0,3,0,,8.9,4.0,1
+1be484d7-0bf1-47d9-bcd5-e4794f87ee4b,Seattle,North Vancouver,August 30,1900.0,,8,8,5,0,0,1096.28,17.3,5.0,1
+0ef0bfb6-b0ef-4534-82d8-79fddd084d24,Burlington,Busan,Aug 30,,,12,7,6,0,1,4461.76,7.3,5.0,1
+bf6a37a3-14a6-49c5-9662-3d239e49e290,Mexico City,Milan,Unknown,2400.0,,11,3,0,2,0,,13.9,3.0,1
+b96deb89-c976-491a-a537-2f3e0b755fc9,Denver,Tokyo,August 27,6100.0,,5,4,2,0,0,5187.4,4.3,4.0,1
+e7fffd98-0c03-4842-bead-f8cd1aa82011,Porto Alegrie,Phoenix,Unknown,4600.0,,11,9,6,0,0,2686.56,18.2,3.0,1
+0d1e1809-bde1-435a-b721-173a2daaff17,Minneapolis,Detoit,August 27,1400.0,,13,7,4,1,1,,14.5,5.0,1
+80b1007d-e1c2-4e37-956c-b835dd9473e5,Miami,Dallas,August 27,14900.0,5,15,5,4,0,1,7473.33,12.3,4.0,1
+b86b80a3-9f48-4e00-a3ea-8cb1727ae627,Kingston,Milan,Aug 26,,,7,1,0,1,0,,4.4,2.0,1
+1e2aeee3-c741-40ec-b141-8a0fa940fc78,Sacramento,Osaka,Sept 1,,,3,1,0,1,0,,4.1,5.0,1
+570e8e12-9ad1-4e56-b6c1-99a118b79f26,Kingston,Berlin,August 30,8600.0,2,24,7,4,0,1,6606.14,21.1,5.0,1
+e6120bac-79d6-470e-9563-ea822183a44e,London,Belem,Unknown,12400.0,2,11,14,11,1,0,11981.95,11.4,5.0,1
+8c823b75-3dd3-4856-a685-c61190ef3334,Sl,Rome,$Min,,2,15,5,3,0,1,9455.55,21.3,5.0,1
+ca0136de-c10e-450d-a515-77967baff053,Busan,Mexico City,Unknown,5000.0,,6,6,4,1,0,,7.8,3.0,1
+bc2cfa72-631f-46ba-9857-79a8aa0f7104,Berlin,Sendai,Sept 2,2400.0,3,9,4,2,1,1,,11.7,5.0,1
+65784609-5d80-4acd-b39f-b27b7ee4c648,Tijuana,Hamburg,August 31,4900.0,,8,4,3,0,0,3031.0,6.4,3.0,1
+405c323b-e0de-4f38-8537-6a773642ac04,Valencia,Busan,Unknown,3200.0,,11,4,0,4,0,,7.4,5.0,1
+0f23e77c-2437-4f3c-a0e5-45996e7dbb50,Brasilia,Milan,August 26,,,6,6,3,0,0,4361.62,9.1,5.0,1
+08bb8bbd-4f1e-46bf-bbbc-e8ba682e16f8,Athens,Porto,Sept 6,,2,13,10,8,0,0,5212.64,12.2,4.0,1
+b9d5f863-b7ca-4e84-a534-b4a19b8d60ca,Kingston,Toluca,Unknown,,,7,3,2,0,0,1669.7,4.3,5.0,1
+f65ed1d3-8540-48ff-baf6-7441a968683e,Birmingham,Curitiba,Unknown,4000.0,1,14,3,1,1,1,,6.9,5.0,0
+8912d4b3-11f3-4357-abb5-677edb7afd87,Alexandria,Cencun,$Min,,2,15,8,5,2,1,4271.2,14.0,5.0,1
+8a17b7c4-8691-41cc-883c-fd3bee38e511,Dublin,Osaka,August 27,,2,14,4,2,0,1,5591.24,10.2,4.0,1
+be699de0-3956-4077-a8d9-4d789fddc982,Osaka,Fortaleza,Unknown,,,9,11,9,0,0,,9.0,4.0,1
+0e0ff439-7344-4e96-9b1e-4290ca9ed4c1,Naples,Pittsburgh,September 2,4500.0,1,19,10,6,0,0,,19.0,5.0,1
+927f8b4f-5dc6-430c-b3e8-98937d2f38ba,Athens,Sao Paulo,August 27,2700.0,2,5,3,1,1,0,2381.2,4.3,5.0,1
+d0d0ae29-8975-4cce-865e-ef0f6153d242,Miami,Mannheim,September 4,3200.0,,5,4,3,0,1,,9.2,4.0,1
+a708428b-a0b0-40c2-96a4-2c2035a87820,Salvador,Houston,Unknown,3400.0,,13,14,7,1,0,2499.28,20.7,2.0,1
+995b558d-c7c6-4fb8-8f0c-4be6b947c190,Tofino,Dallas,Aug 25,,5,11,2,0,2,0,,4.4,4.0,1
+f7b82037-bebd-44f4-9098-d45620aedce1,Ulsan,Belem,August 27,,1,37,20,9,1,0,7706.49,49.0,5.0,1
+d2c893b0-7203-45cd-bf4d-9ebe21c771e6,Portland,Porto Alegre,September 6,3500.0,,12,6,3,0,0,2353.95,10.5,5.0,1
+e04b9087-edd8-4f86-bc57-068933ea1d4c,Valencia,Hiroshima,August 27,,,25,18,14,0,1,3828.45,44.3,2.0,1
+e3bf4b2b-c00d-4ad4-a572-295f119154aa,Kobe,Portland,$Min,,1,13,2,0,2,0,,6.9,5.0,1
+afbb9308-f8aa-435f-a4fb-926a8b7fb658,New York,Monterrey,August 29,2400.0,2,13,8,7,0,1,2085.77,12.9,5.0,1
+5d6302cb-5a49-4184-a1d2-acf065605e7a,Phoenix,Monterrey,August 20,,,13,4,2,1,1,1872.58,8.3,5.0,1
+61078bb7-9284-4f84-b4de-365331e635ae,Sydney,Miami,7,,7,13,6,2,0,1,6003.4,10.8,5.0,1
+0ac64405-3e57-4f5a-96d2-9c564e78d6e5,Burlington,Osaka,August 30,,6,19,9,4,0,1,14481.44,25.1,5.0,1
+4cdcdc12-021d-4c32-9d1b-7444ba1c5a9b,Mannheim,Portland,Unknown,,3,2,1,0,1,0,,9.5,1.0,1
+a4381493-0793-4b8b-92fd-19f2206d1b46,Nagoya,Leon,$Min,5400.0,,24,10,2,1,0,4635.19,14.9,4.0,1
+2e2f278b-a6ad-4a38-a99c-ae5903f81069,La Paz,Ulsan,Sept 2,5800.0,,12,5,2,2,1,3735.33,13.3,2.0,1
+d51dfcd0-9f1f-4efd-8512-f1f51aa03916,Sl,Washington,$Min,,1,18,14,1,2,1,3066.91,37.9,5.0,1
+3c7f20ab-98ed-406e-9b78-d82885287f52,Beijing,Toronto,August 15,,2,8,2,0,2,0,,41.6,5.0,0
+179b0349-fbdd-434c-9e64-a14745f1a01e,Kobe,Kingston,September 2,5000.0,,9,2,1,0,0,4301.0,38.2,2.0,1
+fd222429-d9a6-4f03-92c7-1afb072b2c3a,Detoit,Kobe,August 20,900.0,1,13,3,0,4,0,,9.3,5.0,1
+7321a91d-3f36-4a08-a213-ad1e6d5b3184,London,Belem,Sept 6,6800.0,2,19,12,9,1,1,4411.89,38.7,3.0,1
+b12e1e4d-e3dc-476d-a9d0-ef7c4902371e,Recife,Rome,Unknown,4700.0,2,8,2,0,1,0,,4.0,5.0,1
+2e67b978-85a2-4588-ba23-8b58e6484c1b,Tel Aviv,Boston,$Min,,,6,2,0,2,0,,6.2,3.0,1
+57da1917-5e30-419a-b0c8-088ceb1e9d44,Rome,Detroit,August 28,3300.0,,13,5,2,1,1,3141.5,9.7,5.0,1
+e69c3964-8439-4338-9ff8-de4275996740,Burlington,Denver,Unknown,,1,11,4,0,4,0,,3.7,4.0,1
+7d23f3ae-d392-40f2-aab5-13ed1fac547e,Kobe,Burlington,Sept 6,4700.0,,23,8,6,0,1,3583.24,23.7,5.0,1
+fd9920d6-48d2-4296-a692-af745a408b6f,St. Louis,Phoenix,September 7,1100.0,,7,3,0,1,0,,4.2,5.0,1
+3a65d929-a8a8-40a6-8c5f-6eb4c8b79507,Tofino,Sao Paulo,August 26,,4,6,2,0,2,0,,10.7,5.0,1
+bfd36623-61c4-4faf-89ca-6697f5c019c5,Santos,Curitiba,August 30,2700.0,,15,6,4,0,0,1416.47,10.7,4.0,1
+29f14473-6e23-4884-9218-507c26b39067,Beijing,Jersusalem,August 25,,10,11,2,0,3,0,,11.8,4.0,1
+ba73cb0d-eeba-42bf-a258-ebb9abb5b6db,Kingston,Asian,Sept 6,,,23,19,9,2,1,2946.55,21.0,5.0,1
+24349b00-8516-4dfc-9a83-010985bcd4ac,Tel Aviv,Cancun,August 25,,9,3,1,0,1,0,,4.1,4.0,1
+44ce6e28-dc18-4dc0-8830-1412dff7da17,Puebla,Minneapolis,Sept 2,4300.0,,7,3,0,3,0,,5.8,4.0,1
+02359849-967a-4a32-ad97-4414e7404325,Rome,San Fran,Sept 5,2800.0,,27,12,7,1,1,2581.19,39.9,5.0,1
+c041dc65-f33d-4a70-ba9d-58b904d33c47,Tel Aviv,Vitoria,August 26,,8,8,2,0,3,0,,7.9,1.0,1
+d2034a02-6009-4c01-963f-232f9f4ec84c,Fukuoka,Santo Domingo,Unknown,13700.0,,7,3,0,3,0,,10.3,5.0,1
+ca705016-34f4-42f8-a33d-c83b405c1566,Burlington,Calgary,Sept 13,1800.0,3,15,8,5,3,0,1837.24,16.5,4.0,1
+c461c96b-683e-4052-9fe3-9cad89377a0c,Mannheim,Fukuoka,August 27,,2,11,4,1,2,0,7561.52,15.7,4.0,1
+8925fad6-6f74-4c1a-aae7-2b43266dbe80,Kabul,Kingston,Unknown,,11,4,2,0,1,0,,5.6,5.0,1
+3c7e76c2-1e3a-4227-97e8-835bfc16e199,Tofino,Kabul,Unknown,,5,6,1,0,1,0,,4.9,1.0,1
+f5990c26-7baa-4ba4-80f8-00091b73e3fd,Jerusalem,Porto,Unknown,,1,14,8,4,3,1,3529.26,12.9,5.0,1
+c445428c-9b99-4aa5-88b5-6360fe1c6f77,Montreal,Punta Cana,September 6,12400.0,3,17,7,6,0,1,11168.17,22.3,5.0,1
+5ae917b4-f1c4-4713-af03-e1277c31ff04,Beijing,Montreal,Sept 12,1800.0,,2,1,0,1,0,,2.7,4.0,1
+dc6b3a42-e62f-49ae-8e76-939642a14abb,Salvador,Rio De Janeiro,Unknown,,,12,7,4,3,0,384.32,8.9,4.0,1
+57b06806-b646-4e54-b7ef-e3bbdcb5b55e,Tel Aviv,Jerusalem,August 25,,13,10,3,0,3,0,,9.1,3.0,1
+a8b4cc3d-dd75-427c-a275-b42f5fb2e8b8,Belo Horizonte,Cleveland,September 6,,,19,16,14,0,1,1728.4,24.3,4.0,1
+ff59086c-1793-4e95-8eb5-d17553ca5a33,Kabul,Tofino,August 25,,,12,4,0,4,0,,11.6,2.0,1
+36f47b81-ce87-42cb-8ff9-293c1f781487,Tokyo,Sao Paulo,$Min,,1,17,6,4,0,0,,30.3,4.0,1
+e070730e-79a1-4436-8e88-f5bfc2496a79,Toronto,Ciudad Juarez,August 31,,2,9,3,2,0,0,3370.32,8.5,5.0,1
+4f93bbce-9bba-4cb8-a2e0-fd7544e50676,Athens,Jerusalem,September 1,,1,11,3,1,1,1,23688.61,6.8,5.0,1
+144db3ac-8162-4271-8b6d-b992a71ade4b,Vitoria,Sacramento,August 20,2700.0,,12,2,1,1,1,2233.69,17.9,3.0,1
+2eced71b-7eac-4644-9658-53aca654836d,Portland,St. Petersburg,Sept 13,3300.0,,2,1,0,1,0,,1.4,3.0,1
+b5817e07-1531-4a7a-a34b-e579aac028db,Stuttgart,Sl,August 30,,,14,7,3,0,1,2408.63,13.4,5.0,1
+c57bace2-3795-4a19-90c3-0525414ac658,Paris,Sapporo,August 25,3300.0,,8,2,0,2,0,,7.2,4.0,1
+5c7a0bd0-f9cb-43dd-b140-d84d8e28dcff,Dublin,Sacramento,September 7,2100.0,2,20,5,1,3,0,1866.9,20.9,5.0,1
+a62fb29d-7bd7-40cc-b11e-fadc8a80ccb2,San Antonio,Sao Paulo,Unknown,3200.0,,14,12,10,1,1,956.97,19.2,4.0,1
+d59b80c7-c2bb-4c37-a653-febfdd9d3033,Jerusalem,Rome,August 25,,12,11,2,0,3,0,,8.6,5.0,1
+e05c51c8-4ed1-49c2-aa68-c6095d6085fd,Cairo,Cleveland,9,,,7,2,0,2,0,,7.6,3.0,0
+450bebd5-5030-4eba-a123-902265b963ef,Tofino,Kochi,August 15,3200.0,,8,2,0,2,0,,4.8,5.0,1
+53f42b07-0dba-47c3-85ca-27aafe3dd5ee,Cordoba,Tokyo,September 2,20200.0,4,12,5,4,0,1,19736.42,26.2,3.0,1
+41064ab6-e58f-45d7-a10e-0199ce8cfaab,Calgary,Hiroshima,September 8,,,14,4,2,1,0,2127.1,21.7,5.0,0
+1a78fa94-68cc-44ab-9897-feca8c5db35b,Goiania,Marseille,September 2,2300.0,14,8,3,1,1,1,5725.0,6.4,5.0,1
+74193fbf-8b98-4c78-9f59-914e01347a12,Colorado,Athens,August 30,,1,12,4,2,0,1,2993.87,11.5,5.0,1
+e82929ad-2167-410a-8181-baf1412a8aa9,Sydney,Vancouver,September 6,,5,22,9,3,0,0,8616.55,23.1,5.0,1
+2be21e83-b371-468d-a8f9-c6bc17374a79,Sydney,Curitiba,Unknown,3100.0,,12,3,0,3,0,,8.6,3.0,1
+b4841798-8c48-4dfb-83cf-b19ae829bf79,Mexico City,Kobe,August 15,,,19,15,12,0,0,1392.0,19.4,2.0,1
+c7a19210-9923-4dcc-8bb6-84c4246fc776,Houston,Punta Cana,August 28,,1,12,3,0,3,0,,11.2,1.0,1
+5ea22dcb-0ff4-4143-aed5-be07ad3b0d20,Houston,Puebla,Unknown,10300.0,7,7,7,0,2,0,,4.5,5.0,1
+f1b94daf-ec61-4803-a46f-1cb5357b48bb,Phoenix,Nagoya,September 8,,,10,5,2,1,1,767.14,10.6,5.0,1
+81def611-b79a-4f0c-8ff3-ea2fd97f342c,Detroit,Chicago,September 1,3500.0,1,15,3,0,3,0,,24.2,5.0,1
+427c1f78-c66f-4cc2-bcfa-20f5b5ecd442,Barcelona,Manas,Aug 31,1900.0,1,24,12,9,1,1,894.93,30.0,2.0,1
+bc51795a-9a56-4b9b-8b65-85bc7ef823ef,Punta Cana,Leon,August 31,25000.0,9,11,2,1,0,1,22100.8,11.2,3.0,1
+bdc1367c-30c3-4362-b899-d174e6d9a9f1,San Antonio,Rosario,September 3,4000.0,,15,8,3,0,0,548.25,14.2,5.0,1
+9deaa22c-6a61-4854-85ca-5a8b0acdc7fe,Buenos Aires,Salvador,August 29,,,6,5,1,0,0,1342.38,5.5,4.0,1
+4104b421-0f66-4761-b5fb-a0d3d90ca2a1,Mexicoh City,Birmingham,Unknown,,,2,1,0,1,0,,1.8,4.0,1
+8bbbb14c-f034-433f-952d-e643c310046a,Sydney,Guadalajara,August 30,,1,19,9,6,0,0,1366.94,15.1,4.0,1
+08a56989-a2fe-4250-91b2-ed2869307def,Montreal,Buenos Aires,Unknown,,,6,5,0,0,0,,4.6,4.0,1
+88f68ece-0939-4fff-8ac7-b1f2d8ce15b4,San Francisco,Naples,Unknown,5200.0,,19,3,0,2,0,,12.8,4.0,1
+7c3ad507-70b1-4674-b092-29fe814d2431,Pittsburgh,Leon,Sept 1,3200.0,1,17,5,4,0,1,2980.38,21.1,4.0,1
+b4b7b020-e677-4040-b389-7d81bd608420,Tijuana,Manaus,Unknown,4500.0,1,23,8,5,1,0,,16.1,5.0,1
+275da768-8c2a-48f7-9b1a-0e899eeab936,Santos,Fortaleza,Sep 3,18400.0,5,13,9,2,1,1,12725.14,19.2,5.0,1
+f73a248b-f531-42ab-9a1f-81f74e0d79b2,Barcelona,Rome,Sept 6,,,10,4,2,1,1,341.2,9.8,5.0,0
+c147e133-351c-41b0-b897-d883f1dd60cd,Tel Aviv,San Francisco,August 31,3200.0,1,15,3,1,1,1,,6.8,5.0,1
+03f28ae5-c253-4e0d-be7c-9996291d0040,Philadelphia,Boston,August 30,1600.0,,21,11,3,2,0,1309.57,32.4,5.0,1
+9dc3e629-5ea5-47a3-9f14-766f79535c0e,Miami,Tijuana,August 30,,1,11,2,1,0,1,1389.63,5.7,5.0,1
+7e214846-2ff9-4449-8c7f-4dfa392461b5,Sendai,Athens,Aug 27,4900.0,1,25,10,6,0,1,2866.11,26.5,5.0,1
+9c8ab25b-9b15-4689-af96-5bd4655bc1d6,St. Petersburg,Munich,September 6,13800.0,2,25,6,3,0,1,5122.47,24.8,5.0,1
+c884dfb4-e67d-4f5d-bb0a-5ebba37dfe51,Toronto,Fukuoka,Aug 31,4100.0,,14,6,4,0,1,1874.48,15.4,5.0,1
+5f782816-606c-4724-95ef-684c69d35ebc,Calgary,Puebla,September 1,3700.0,,7,2,1,0,0,1817.31,4.1,5.0,1
+b37f18fc-06ad-4ab1-a38e-059b6c2bb994,Lima,Porto Alegre,Sept 6,,,11,4,1,2,1,8723.68,13.2,4.0,1
+3277bea2-f6fe-43b3-9f9e-f7d1579ef6c4,Tijuana,San Diego,Sept 5,15000.0,2,27,9,5,2,1,11161.51,13.8,5.0,1
+7cb6f213-d442-4dd6-8654-f38237fbd3d2,St. Petersburg,Osaka,Aug 29,,2,23,9,5,1,1,9382.7,16.4,5.0,1
+a6bf6daf-83d2-4090-bca0-3e6027fb2ff9,Kingston,Rosario,August 15,,1,15,4,1,2,0,5831.3,13.7,4.0,1
+edbdf366-899d-4237-9607-5f12364f80bb,Nyc,St. Louis,Sept 9,2200.0,,15,4,2,1,0,1172.43,12.4,5.0,1
+8e06b004-8770-42d8-a6a9-d74b8663ef0b,Jerusalem,Queenstown,Sep 2,1700.0,1,23,8,3,2,1,148.11,17.0,4.0,1
+137b62fd-1f34-4c80-8edc-ef312c3adbf4,Recife,Phili,September 11,3400.0,,12,4,3,1,1,3206.44,11.6,4.0,1
+e3de9c41-8f7d-43a0-8e8d-9fc4e1d5e1b8,Leon,Leon,September 2,,5,14,7,3,0,1,19135.83,14.8,3.0,1
+c112285e-e941-42eb-bf53-b33095b91375,Mexico City,Montreal,September 12,10300.0,3,28,6,4,0,1,10199.69,30.6,4.0,1
+b25c8bbe-4717-4c39-adf5-f947d2c97537,Toronto,Ulsan,Aug 30,3300.0,,21,5,2,3,0,4731.5,9.9,5.0,1
+d032d2fc-f499-4ab3-8dce-d1d187717f2d,Naples,Athens,2,3500.0,1,24,7,3,3,0,2985.94,25.2,3.0,1
+1c51f134-543f-4824-86a4-1c63a74ca410,Kabul,Seoul,Unknown,,,7,1,0,1,0,,5.2,5.0,1
+3f084f9d-8d15-433f-9e70-ef8e71474ee4,Miami,Philly,Sep 13,,5,25,6,4,0,1,2502.0,25.6,5.0,1
+3076504b-d968-4877-9d9b-bced1ea2d136,Tofino,Calgary,August 29,,14,8,4,0,3,0,,8.7,3.0,1
+601af2b5-425f-4c3d-9ec4-83ec2dac0f76,Tel Aviv,London,August 15,2900.0,,4,8,0,1,0,,5.1,4.0,1
+4012eb8e-7163-47ee-9794-d19cc7de09e4,Burlington,Calgary,Sept 2,1800.0,2,9,3,2,0,1,1735.78,10.3,4.0,1
+9319b872-541c-4bb1-b09e-538bc748581c,Santos,Athens,Unknown,8900.0,2,15,4,1,2,1,8783.14,13.8,5.0,1
+bd319685-5cd7-476e-b57e-62d378607bcf,Brasilia,Hamburg,August 30,,1,15,5,2,2,1,3197.26,14.5,4.0,1
+f6689858-12b2-42f0-a1aa-d6d78c7947f7,Sendai,Montreal,Sept 6,25300.0,3,17,6,5,0,1,18607.42,10.2,4.0,1
+886de6a1-10a3-40c7-bcbe-c54f2887201c,Los Angeles,Long Beach,September 1,4800.0,,23,4,2,0,1,1062.9,20.0,4.0,1
+beb55fb1-1b28-4dd1-83e6-443f2986bfe3,Kabul,Tel Aviv,Unknown,,,8,1,0,1,0,,5.1,3.0,1
+edb9f6d2-d075-4e5e-aa1b-86544cbd9684,Tel Aviv,Buenos Aires,August 29,,,10,2,0,3,0,,10.9,3.0,1
+12636e5a-33d8-4a5c-bea2-fef81bd4d5ef,Paris,Maceio,September 12,,1,19,5,2,2,1,4576.56,18.0,4.0,1
+479b3192-bc39-4980-b316-5bca886219e0,Santiago,Puebla,Sept 8,4200.0,1,11,3,2,0,1,2615.94,6.0,4.0,1
+3b0f5c4e-1883-4695-ab11-6e81cd024225,Recife,Kingston,September 13,2800.0,,10,3,0,3,0,,15.1,2.0,1
+a15c67d3-0fa3-4a23-873f-30f79cadfa6e,Mexico City,Brasilia,September 10,4000.0,2,15,7,4,2,0,6725.5,26.1,4.0,1
+d1102c30-80d8-4b8e-9a9c-607e498505eb,Santos,Vancouver,September 2,,1,17,4,3,0,1,2362.11,12.6,5.0,1
+d0d185e6-8621-4d96-b166-4899be7f9f82,St. Petersburg,Punta Cana,September 1,,1,29,15,11,1,1,2837.59,44.5,5.0,1
+cd68e708-a1da-4ea8-894c-1891293baea5,Valencia,Paris,August 30,3400.0,2,25,8,3,4,1,2749.29,15.6,4.0,1
+82dbeccb-1f9f-4fb4-add2-7ff912abad33,Punta Cana,Manas,September 11,,,25,5,4,0,1,2507.91,17.1,5.0,1
+4bbf9223-63b2-45ef-9571-2f12d4aa5211,Santo Domingo,Porto,8,,2,16,4,1,0,1,5933.81,9.8,5.0,1
+e37bad87-01f4-4088-9418-6a87fb8fae7f,Cleveland,Fukuoka,Unknown,,2,16,4,2,0,1,,12.1,4.0,1
+34b0371e-c90f-4bcb-ad29-cd1d089f7f99,Lima,Rosario,September 12,,3,13,8,4,2,1,5016.5,12.2,5.0,1
+83ca8441-3fe7-4ff9-befa-e97df59586e6,Curitiba,Manaus,Unknown,,,14,5,2,1,0,,11.0,4.0,1
+95dfa6f0-e408-4def-a13a-375e7e299ef1,Goiania,Los Angeles,August 30,,,19,13,12,0,1,3370.51,27.4,5.0,1
+af21bb04-7823-4bfd-afc7-e6b43615a8ec,Long Baech,Mexico City,Unknown,8300.0,4,15,12,10,0,1,9774.68,18.0,5.0,1
+726a1433-0b21-4691-84e4-580a25c5bda1,Rio De Janeiro,Sacramento,September 2,,1,34,6,5,0,0,6125.75,29.1,5.0,1
+659644c1-cbcf-4966-93bd-3feef021dec0,Brasilia,Chicago,August 29,,1,23,10,8,0,1,2281.83,23.3,5.0,1
+8a074200-b4b8-440d-8a3d-829530a30be0,Milan,Punta Cana,September 2,,6,18,11,8,0,1,11822.12,17.1,4.0,1
+a0b780e2-b95f-47be-be4c-7f452bfdc638,Baltimore,Portland,Unknown,,1,14,4,2,1,1,7258.45,8.4,5.0,1
+0faf3e37-1ccb-4329-9934-2c97fa862354,Beijing,Las Vegas,Unknown,2300.0,,8,4,1,3,0,,6.4,4.0,1
+e04aa819-be92-42d5-a677-70c99b7d9102,Dublin,Kingston,August 16,,1,18,11,7,1,1,673.74,21.9,5.0,1
+188b598e-8274-4d4b-992b-76efc51645c5,Jerusalem,Belem,September 3,4000.0,2,8,4,1,2,1,4531.64,7.0,4.0,1
+0bf17f46-6f7d-49a8-9f2d-5541247d0f2c,Burlington,Long Beach,1,1700.0,,11,6,3,0,1,1059.7,7.8,5.0,1
+d1262135-ae5d-4da3-adbb-0e8933e2d417,Cordoba,Buenos Aires,September 8,,,13,10,3,0,1,16431.51,10.7,4.0,1
+96d729aa-af6c-4a80-aaec-e0aee31a17c2,Goiania,Cordoba,Unknown,,5,11,6,3,0,1,,7.0,4.0,1
+7c702cf0-ee4b-454f-b13c-6cecd9ed6c3e,Sapporo,Sao Paulo,September 13,,1,21,12,8,2,1,4113.56,15.8,4.0,1
+582c9da0-c475-4955-881d-34a10e986715,Sendai,Sacramento,August 31,9700.0,1,16,9,1,5,0,15399.53,24.6,5.0,1
+41bb2398-dde3-4ab4-884e-96a6e5f14188,Belo Horizonte,Queenstown,September 12,37600.0,6,19,6,4,0,1,36667.82,11.3,5.0,1
+9a84013c-0aa3-476f-b276-f0b3a517b26d,Unknown,Nagoya,Unknown,,,13,2,1,0,1,4077.62,6.7,4.0,1
+695b068b-9461-4b92-9e0d-9410a6ef166d,Phoenix,Kobe,September 12,3300.0,1,17,3,1,1,0,,25.4,5.0,1
+03c934c6-cdfe-4143-bbbf-0afe715462df,Phili,Mexico City,September 11,,1,23,9,6,1,1,3023.31,22.7,5.0,0
+7bea471a-d431-4a56-88bd-c4c303e52bce,Sl,Madrid,September 8,,3,11,2,1,0,1,23961.26,13.7,5.0,1
+3cdcdd30-083f-4ba8-a0c2-57ea1120e592,Athens,Houston,September 6,,5,15,6,3,0,1,29810.43,9.4,5.0,1
+93ba829e-f257-4305-a5ca-637c4df5197f,Portland,Sao Paulo,Sept 2,,1,14,5,1,3,1,2980.32,12.0,5.0,1
+1871f12b-d2b2-41af-b224-f112df17b39e,Ciudad Juarez,Philadelphia,August 31,,6,15,6,2,1,0,3955.65,12.3,5.0,1
+bf9c4285-80a4-4c16-b4b5-6e94577d1d47,Fukuoka,Tofino,September 12,,,15,3,1,1,1,11460.6,7.9,5.0,1
+50f948e8-fa95-441e-bc09-6a37badf04d9,Milan,Ulsan,Sept 6,,,24,9,6,0,1,3612.6,18.6,5.0,1
+72806e35-a673-4706-8b88-18e68062e2f4,Dublin,Mexico City,Sept 8,5000.0,2,17,4,2,0,1,2046.58,16.5,4.0,0
+bfa2518d-4bb5-4195-aa51-674e6b09fb3c,Fukuoka,Pittsburgh,$Min,4000.0,1,13,4,3,0,1,2439.34,9.1,5.0,1
+ab8ab5b1-60ac-482e-b3a0-b04cc69b6c72,Valencia,Athens,August 30,,,23,12,9,1,1,3167.7,22.4,5.0,1
+d5f61065-cbb7-4f7c-9e7e-50867e9941e0,North Vancouver,Washington,August 29,,1,6,1,0,1,0,,4.1,5.0,1
+7b636d24-3d3e-460e-956b-3de25e0ce2dc,Sapporo,Punta Cana,August 29,3200.0,13,12,2,0,2,0,,4.1,5.0,1
+19f213d2-37a1-424b-9fd1-7fa837f52df5,Alexandria,Manas,Aug 30,2700.0,,11,4,1,2,1,2366.49,11.7,5.0,1
+faf903c4-1006-40a0-b10d-031f60fbf4bd,Belem,Rome,September 2,,1,20,6,2,0,1,3610.79,16.3,5.0,1
+8c9532d5-da74-410e-a6b3-083ac765726a,St. Petersburg,Calgary,Aug 30,,2,19,5,4,0,1,585.28,12.5,4.0,1
+e540039d-fab4-4f31-817c-7ae4ed53d143,Alexandria,Fukuoka,August 15,,1,15,5,3,0,1,4076.95,18.0,5.0,0
+e4a440dc-52af-41fd-9ac7-5ca4c7558acf,Denver,Maceio,Unknown,,,4,1,0,1,0,,1.1,3.0,1
+756e55a0-39b9-41c4-be7a-681093b5bf5d,Valencia,Munich,Sept 8,,1,23,8,6,1,1,907.3,16.3,5.0,1
+a8d2ddb6-2a38-46f4-b7e2-58901676bde6,Sl,Sendai,August 30,1700.0,1,19,8,6,1,1,1255.81,15.4,5.0,1
+4c6059eb-bfab-465a-9535-b8d2e6e5207f,North Vancouver,C-Bus,Sept 16,3300.0,1,12,2,1,0,1,959.36,11.9,5.0,1
+29e84746-7202-4a2a-b794-5d96ab819d2d,Fort Lauderdale,Punta Cana,August 30,,,11,6,4,1,1,347.36,12.7,5.0,1
+ee572fc3-a16a-4031-b643-64b66e392d81,Monterrey,Ulsan,September 6,4400.0,,10,2,0,2,0,,8.4,4.0,1
+40f6f84b-4342-4300-b3f8-e3da7b23f3a2,Kabul,Cordoba,Unknown,,11,10,3,0,2,0,,10.5,3.0,1
+9ddc7925-5f83-4984-887e-3de7ec419ea1,Toronto,Denver,$Min,3300.0,1,15,4,1,0,1,1600.0,17.9,5.0,1
+1d4625eb-661a-487c-903a-2d612f4e6723,Calgary,Punta Cana,Unknown,2400.0,1,14,4,0,4,0,,13.5,4.0,1
+69e6cb5e-9b0e-4343-9a18-b6152c35f32a,Kabul,Marseille,Unknown,,,2,1,0,1,0,,2.6,5.0,1
+612b6313-1c01-462f-b6c1-dc51be998908,Indianapolis,St. Louis,August 31,,,11,4,1,2,1,959.36,52.8,5.0,1
+5c5ce00a-44c5-4cb7-98fd-d992b15c90d1,Atlanta,Tijuana,August 19,3800.0,1,16,9,2,1,1,4198.89,12.7,5.0,1
+5b04754e-0939-4dd2-97c3-554d86127a83,Frankfurt,Campinas,Aug 30,8300.0,1,21,8,6,1,1,1108.72,17.8,5.0,1
+5a4d7eeb-bda1-4e2e-bdfb-0d278c32ddc2,Curitiba,Punta Cana,September 6,2300.0,1,13,5,4,0,1,1627.8,17.7,4.0,1
+53d953b8-45aa-46ad-b4bc-dd84f35029b3,Tampa,Santos,September 8,4600.0,1,23,10,9,0,1,2936.42,22.5,5.0,1
+751e94c6-eabc-4046-92a1-087863873603,St. Petersburg,Puebla,Sept 7,1900.0,1,21,10,6,1,1,329.0,12.2,5.0,1
+39dd44ff-f8e9-434d-921e-87e55c1bc691,Sao Paulo,Kochi,Sept 8,3700.0,1,18,6,0,3,0,5555.1,13.2,5.0,1
+8bc4b760-7a6d-450a-8a6f-faa4b71a2931,Mexico,Ulsan,August 15,,1,12,4,0,4,0,,10.9,4.0,1
+0ab749ee-6bd0-4560-85c1-59aef778672a,Santo Domingo,Rosario,September 1,,,23,12,6,0,1,2718.62,27.1,5.0,1
+8bde8117-4b2c-4a3f-a157-74fcf35d728a,Beijing,Kochi,Sept 16,,,2,1,0,1,0,,1.9,5.0,1
+412a40e1-f092-4168-a161-15be24cff6b4,New York,Jerusalem,Unknown,,,2,1,0,1,0,,1.2,5.0,1
+6195af83-f598-4d20-9f03-4ff3400dc466,Seattle,Burlington,Unknown,1200.0,2,19,4,1,2,1,2056.86,18.9,4.0,1
+469fbeb2-4e70-4c51-8cb6-62cb6a2e1713,Beijing,Toluca,Aug 29,2700.0,14,15,3,0,3,0,,11.3,5.0,1
+cf8b94d6-48ec-460a-8115-d25c4faa422b,Kingston,Washington,Unknown,,1,17,5,3,1,0,,15.6,5.0,1
+44d5d81f-9ee1-4731-acc1-2c2c96e1d2dc,Queenstown,Sendai,September 14,4100.0,1,27,21,19,1,1,2783.62,36.9,5.0,1
+199c3467-077e-4a7e-9de3-f99c95c8c87f,Phoenix,Kingston,September 6,27100.0,7,20,7,5,0,1,20741.24,12.3,5.0,1
+325ec1d1-ae94-4b00-acd8-577379d0d9d5,Belem,Punta Cana,$Min,6100.0,2,15,2,1,0,1,4289.9,12.8,5.0,1
+a3dcea3c-98bf-47aa-a2f6-2bb830bdffb7,Goiania,Philadelphia,1,,,19,7,4,1,1,1504.38,25.4,5.0,1
+4fb33419-3305-4050-8eee-a473e8be2d93,Washington,San Antonio,Unknown,2700.0,,8,2,1,0,1,493.0,5.8,5.0,1
+afb150b8-a59a-4c42-8a95-6cc12d4589ab,Vancouver,Berlin,Sept 3,,6,18,7,4,0,1,17223.19,11.9,4.0,1
+04672a35-f037-4295-a27b-571da3ffe01d,Goiania,Hamburg,September 8,,,13,6,3,1,1,832.75,21.1,5.0,1
+c251de19-2e79-43b0-bcd2-910d0e144979,Portland,Hamburg,Unknown,2000.0,6,9,3,0,1,1,20181.23,2.8,5.0,1
+93d21524-76c1-44ae-bcbc-c49c7d66403e,Sendai,Porto Alegre,September 6,,,18,6,5,0,1,16602.96,10.8,5.0,1
+620ad481-0ed4-4cb5-b9bd-ae72a924d94d,Monterrey,Curitiba,Unknown,2800.0,,14,9,5,0,0,2800.0,20.2,5.0,1
+ec9ad1f8-07f4-47a2-a441-8479d97a99cc,Burlington,Cleveland,September 6,2100.0,,7,6,5,0,1,1051.0,5.7,5.0,1
+e457a49d-07cb-4e42-b9d6-743d9c556eec,Tofino,Stuttgart,Aug 29,3100.0,1,14,4,0,4,0,,8.9,5.0,1
+386d4ab7-1671-4cc4-9683-2db899e8070e,Sacramento,Columbus,August 15,2000.0,,22,7,4,1,1,2181.49,29.5,5.0,1
+92b25cd0-36c8-47b4-948d-c9652cc44596,Sydney,Puebla,Aug 31,,1,21,12,9,2,1,1278.84,27.3,5.0,1
+b167e03f-f26c-4781-931f-cdc50cf8066f,Tofino,Vancouver,August 29,,10,6,3,0,3,0,,8.7,4.0,1
+6cf0edee-d1eb-4ed1-b44d-3556a8bf4531,Punta Cana,Mexico City,Sept 9,,2,12,4,0,4,0,,18.1,2.0,1
+e8283208-1ef9-4232-af67-070b30e9323c,London,Burlington,Sept 12,,1,12,3,2,0,1,793.3,7.1,5.0,1
+34594e71-7126-4d53-9f47-0b933fca78a1,Recife,Recife,8,,2,22,10,7,0,1,3580.28,21.9,5.0,1
+1193366b-9898-4235-8daf-4ab293af3090,Paris,Phoenix,Aug 30,,,22,6,2,2,1,1965.4,13.8,3.0,1
+1416e361-ff0d-4c71-b571-9d2162603d5d,Leon,St. Petersburg,Sept 6,3100.0,,13,6,5,0,1,2439.7,14.0,5.0,1
+c2261717-fd1b-4db9-8d57-c89a3c662cc6,Toluca,Naples,Sept 12,,1,8,2,0,2,0,,5.9,5.0,1
+9ecbaab5-4be8-4455-aef3-d213c3725812,Lima,Puebla,Sept 2,2600.0,,22,4,3,0,1,1495.7,18.9,4.0,1
+2baee57e-4a75-414b-8eba-793a19423bb6,Long Beach,Kingston,September 6,2100.0,1,15,4,3,1,1,1811.86,14.2,5.0,1
+529e1f22-e7a4-4c2b-ab44-43a85ac9b2f5,Tokyo,Las Vegas,Unknown,4200.0,,12,6,3,0,0,3462.32,19.5,5.0,1
+c4d262fa-e56f-4633-84ce-fa47e6d4e9f1,Phoenix,Calgary,Unknown,,,17,4,2,1,1,359.22,16.7,5.0,1
+3aac19e9-6c62-47ef-9724-020bd6f33655,Santos,Indianapolis,August 31,32900.0,7,23,4,3,0,1,24786.99,15.4,5.0,1
+fd2c6bc4-76cb-45db-a01f-ec840179b0cc,Denver,Mexico City,Unknown,5400.0,1,18,9,6,1,0,4277.25,28.8,5.0,1
+2f207906-51d6-4540-b97a-dc6002a70bbd,Jerusalem,Tel Aviv,Unknown,,,5,2,0,2,0,,9.1,4.0,1
+4a5479d4-1d20-457a-904d-c38ff4ffe364,Santo Domingo,Punta Cana,Sep 2,3100.0,2,21,4,2,1,1,2967.7,15.3,5.0,1
+1e421312-ad50-49bf-a6f0-0248736b47f8,Seattle,Hamburg,$Min,3800.0,,17,5,2,1,1,532.0,7.2,5.0,1
+d1dbbe6a-dbf9-48ce-9b52-213bb243fe40,Monterrey,Sl,Sep 2,2200.0,2,11,2,1,0,1,2089.0,4.0,5.0,1
+046bfc75-c8d9-4a2f-9898-0ebe54cb27c0,Belem,Chicago,9,3900.0,1,8,2,1,1,0,2856.29,12.4,4.0,1
+9cd7e36c-3c6a-4f4e-b77e-92185f6226d1,Belo Horizonte,Munich,September 8,,,18,9,7,0,1,3804.0,17.9,5.0,1
+b73a52fe-a3eb-4abf-b6d0-4dbc07f13f82,Essen,Ulsan,$Gt 00,3700.0,2,11,7,4,1,1,775.0,16.0,5.0,1
+5e10197e-02a8-4fea-924c-f28ac9edb739,Mannheim,Rome,August 31,1000.0,,13,4,3,1,0,843.2,11.6,4.0,1
+44750fba-3e96-4f1a-b515-0bd8b06190b4,San Francisco,Vitoria,$Min,,1,4,1,0,1,0,,2.4,5.0,0
+36ce713c-57d5-4d54-884b-3ec8c1d2bcaf,London,Cairo,Unknown,,1,6,2,0,2,0,,6.5,5.0,1
+012124ff-1f9c-42b3-8fe6-a3bff6e3ba11,San Fran,Pittsburgh,September 1,2800.0,1,11,5,4,0,1,1583.2,8.5,5.0,1
+ea9b4b53-9b38-4888-99ac-4a6198c40e58,Campinas,San Juan,Unknown,5800.0,2,9,3,1,2,0,10747.0,6.8,5.0,1
+aca4ab93-5e2a-47f3-bb93-7740689f6c54,San Diego,Busan,September 12,,1,17,5,3,0,1,1571.49,19.4,5.0,1
+b9a038a3-cbee-4793-b593-c5c52028152d,Kabul,Tampa,Unknown,,4,6,2,0,2,0,,3.2,5.0,1
+c08623e6-6be0-4f31-90f1-aa1745046488,St. Petersburg,Rome,Unknown,8800.0,,13,2,1,0,0,7986.0,6.7,5.0,1
+07de4433-cd3a-4ea2-a069-a881bfa7c2b6,Paris,Tel Aviv,Unknown,,7,9,3,0,3,0,,5.1,5.0,1
+fafccdf5-b175-4ed3-890f-71108bd136da,Leon,Rome,Unknown,1600.0,,7,2,1,0,0,1007.0,6.2,5.0,1
+cd7f166d-76aa-49e3-ae28-d56d75adc327,Marseille,Sapporo,Unknown,4400.0,1,19,3,1,2,1,,13.6,5.0,1
+a406bf64-9855-45cf-94e8-d3072846dd1d,Munich,Kabul,Unknown,,,6,1,0,2,0,,3.5,5.0,1
+b4459529-fbab-41c3-8bfe-61cf13df5cac,Burlington,Toronto,$Min,3300.0,1,17,7,3,0,1,2498.21,28.3,5.0,1
+55a2d20f-7bf9-486a-9971-2fffa97cb2ce,Unknown,Jerusalem,Unknown,,,2,1,0,1,0,,0.7,5.0,1
+b9c63495-891a-4f22-83b4-e9dfc65df1b5,Toluca,Porto Alegre,September 2,3200.0,1,21,3,1,1,1,2648.63,14.7,5.0,1
+f8664708-cceb-4536-8bfd-697f372ed4c2,Berlin,Kochi,Unknown,,2,12,4,2,1,0,4050.0,5.6,5.0,1
+17b20e6d-5b4a-4f64-bd58-3db4cdd86f0f,Columbus,Sapporo,September 8,3900.0,,25,9,7,1,1,2781.12,35.4,5.0,1
+d9ad6210-ba07-48f1-a6d2-1fb0565a027c,Brasilia,Mannheim,September 12,2200.0,,17,10,8,1,1,1157.39,27.3,5.0,1
+d60c065b-cab3-4850-aae0-a31f9c4436e9,Athens,Ulsan,Unknown,6700.0,2,12,3,1,2,0,,6.3,5.0,1
+b3fbed8e-cb70-443c-ac9a-0ad509fc59b6,San Jose,Buenos Aires,Sept 12,,6,24,8,5,0,1,11309.9,11.2,5.0,1
+748a78ab-8994-4dc0-9a56-1425d931ac43,Sapporo,Rosario,August 19,9300.0,1,20,7,3,1,1,6330.0,8.9,5.0,1
+1fc31a5a-6ed6-4086-9d07-ea1e8692e6d1,Alexandria,Hiroshima,August 31,1800.0,1,13,5,3,1,1,918.37,12.4,5.0,1
+34a45106-372f-426e-9b60-0b2a1c41d5ad,Rosario,Paris,Sept 11,4000.0,,37,14,9,1,1,3804.65,36.4,5.0,0
+a34a89da-ca7c-40aa-9e0d-afbd15a73969,Kochi,Rome,2,4300.0,,11,3,2,0,1,3794.31,17.9,5.0,1
+8afa18f2-7aae-4339-bd78-483792d45225,Santo Domingo,Punta Cana,Sept 7,400.0,,13,2,1,0,1,381.0,7.7,5.0,1
+190e6747-7210-436e-9940-6727ff760d9d,Naples,St. Louis,Unknown,,5,16,7,4,1,0,29232.54,20.9,5.0,1
+e5d1f8f8-9cf6-49cf-a9be-801454492d75,Hiroshima,Recife,Sept 8,,3,20,9,6,1,0,3707.83,12.4,5.0,1
+ab34d529-13fd-4693-86db-892f1aa257d8,Belem,Punta Cana,Unknown,,1,17,6,4,0,1,2933.17,16.8,5.0,1
+71dcac79-5a78-40a9-88dd-65be5c465447,Burlington,Brasilia,Unknown,1800.0,2,14,6,3,0,0,2418.8,7.6,5.0,1
+9415d91a-18d5-4334-b484-7e903af44f63,Santos,Leon,August 16,,1,7,4,2,0,1,3699.41,4.3,5.0,1
+bd793422-7bdf-4299-889b-900db47566d5,Cleveland,Vancouver,September 8,5200.0,1,15,5,4,0,1,3653.42,20.4,5.0,1
+721d166f-bbde-4181-9493-c6aa450f7cc7,Leon,Rome,6,,,19,6,4,1,1,867.69,14.2,5.0,1
+7435f26e-f0a5-4220-980b-2aad0ff863d8,Santo Domingo,Frankfurt,Sept 6,4300.0,1,16,10,8,1,1,2313.5,19.6,5.0,1
+e348ec99-6a6c-4257-a44f-8d5a9a867e09,Hiroshima,Sacramento,Unknown,10400.0,2,15,6,4,0,1,6289.0,10.7,5.0,1
+9a7611f1-3e96-4bf3-8218-c42245b75e33,Montreal,Campinas,Sept 2,,2,19,5,2,2,1,351.79,16.9,5.0,1
+b23f93d7-dd52-4232-ba5e-5041d9aee6fb,Miami,Punta Cana,September 6,,6,23,10,7,0,1,25812.58,15.6,5.0,1
+8f9ee105-5898-4229-a4c6-b912e7772785,Puebla,Mexico City,September 7,,1,12,3,1,0,1,2477.25,11.8,5.0,1
+aa9921e6-d4a6-486e-9d0d-6973e2254781,Buenos Aires,Hiroshima,Unknown,2900.0,1,11,5,3,1,1,1455.47,17.0,5.0,1
+55de0c34-20d7-4bf1-b2b1-16ff43974cbc,Ulsan,Kyoto,Aug 31,5000.0,2,19,22,18,0,1,4808.37,28.6,5.0,1
+e23b9454-9640-4483-85e7-b88aea46b289,Milan,Porto,Unknown,4800.0,,12,3,2,0,0,3272.95,7.3,2.0,0
+90062bc8-8410-48f9-882b-6d81ef0f898e,Birmingham City,Marseille,September 12,3900.0,1,15,4,3,0,1,2437.41,20.5,5.0,1
+a418cbad-65b1-4ffe-a631-69f22826ba24,Houston,Pittsburgh,Unknown,,,12,9,6,0,0,2442.91,14.5,5.0,1
+aff7b8d2-7c97-4bc6-a929-d24f86bda21b,Busan,Long Beach,Sept 8,,,27,14,10,0,1,1624.19,36.1,5.0,1
+8c06221f-8ecd-40ee-a73b-0b3b6b60566f,Phoenix,Kingston,September 8,2500.0,,19,10,7,0,1,2480.52,24.0,5.0,1
+ba8ae7cc-8840-453f-a488-89f72bfe3ec4,Minneapolis,Salvador,September 6,3300.0,,14,4,1,3,0,1972.72,11.7,5.0,1
+3c5592e5-dc07-407f-9878-5caef81d76f0,Kingston,Baltimore,8,1500.0,,21,6,5,0,1,1890.22,10.5,5.0,1
+04b64353-337d-4483-a7cc-4e53d19f3ca1,Melbourne,Paris,Unknown,2600.0,9,8,3,0,3,0,,7.1,5.0,1
+3d2076cc-acce-415d-b6a1-fdf62268f5c2,Calgary,San Diego,September 12,1800.0,1,13,2,1,0,1,,8.2,5.0,1
+81bcbbfb-9ba4-4f2c-afcf-09665ac8b2b7,Mannheim,Manaus,Sept 12,5500.0,1,15,11,10,0,1,4084.3,21.1,5.0,1
+5224a239-7a73-464d-809d-3598de30b9a9,Busan,Nagoya,September 7,3800.0,,15,8,5,0,0,3657.5,11.8,5.0,1
+eb70566d-1474-48b4-9b69-911be79958cb,San Jose,Porto Alegre,Sept 18,,,2,1,0,1,0,,2.1,5.0,1
+11b5b03b-f0c7-45c5-8b02-18f0b0ea5736,Jerusalem,Sydney,Unknown,,,4,2,0,2,0,,7.0,5.0,1
+a8bc9bdb-a532-4068-9131-e76aff83023f,Birmingham,Brasilia,Unknown,1600.0,,10,5,2,1,0,1392.64,5.6,5.0,1
+a6d9089a-3608-40dc-80f5-bacc48d734e2,Cancun,Dublin,September 11,,3,25,17,12,0,1,2861.76,27.1,5.0,1
+b60b8957-2b50-46cc-807b-298fa7ff75f4,Calgary,Guadalajara,Unknown,,2,9,3,0,2,0,,8.1,5.0,1
+e8485818-c924-433b-a437-a0c80b4130f6,Barcelona,Rome,Unknown,,,21,5,3,1,1,67.0,11.7,5.0,1
+9ca50f5a-1d1b-4fc0-8567-35de840ba06e,Nagoya,Buenos Aires,September 6,,6,25,8,4,0,1,57520.1,24.8,5.0,1
+3e7f474d-475a-4c4a-88ee-4d824fe29928,North Vancouver,Vitoria,September 18,2700.0,,3,1,0,1,0,,3.1,5.0,1
+a1716a47-05b8-4559-8b05-b8983782e61d,Jerusalem,Miami,August 31,,,3,1,0,1,0,,1.0,4.0,0
+aab50b13-5c3e-4e31-910c-a8a7afe96a29,Tijuana,Kochi,Unknown,36300.0,6,11,3,1,1,1,35780.47,12.3,5.0,1
+d0bca3c5-3114-44f4-8683-6683486480c1,Kabul,Santa Cruz,Unknown,,,2,1,0,1,0,,1.9,4.0,1
+123dd4f9-b7a8-432d-8d39-82765f813aa8,Lima,Minneapolis,Sept 8,,,11,3,2,0,0,1691.0,8.4,5.0,1
+501e34fc-31ad-4c03-a1d5-b3b8e7b1121b,Atlanta,Berlin,September 8,,,25,10,9,0,1,2110.58,24.1,5.0,1
+5e0f7f23-a299-4d76-862d-14eb81076356,Baltimore,Sacramento,$Min,,1,13,4,2,0,1,2009.43,9.0,5.0,1
+8b5c6c15-586e-4a40-85ba-0bfcadaa2275,Tampa,Tijuana,September 5,22400.0,7,13,4,2,0,1,19.0,6.1,5.0,1
+1ddb6a4d-1aa7-4924-8b08-eb5fd65df8f0,Cordoba,Fukuoka,September 6,,2,19,9,6,1,1,1875.21,27.6,5.0,1
+7cfb5af3-01ca-4023-9949-f4cf80e8873f,Curitiba,New York,Sept 12,1900.0,2,17,3,2,0,0,1511.11,17.6,5.0,1
+f41ae58f-9745-46d8-b213-833401d8b61f,Tofino,Melbourne,Unknown,,,11,4,0,4,0,,10.7,5.0,1
+21f65b2a-e6d3-4575-ba48-dee4d15830af,Santo Domingo,Birmingham,Unknown,,1,17,10,8,1,1,6344.38,14.8,5.0,1
+8f754827-e143-4e85-b647-de487d958402,Stuttgart,Monterrey,Unknown,2300.0,11,6,4,1,2,0,24294.45,3.5,5.0,0
+7f2c4b53-0cd1-4a03-bebd-da15fe15f1a9,Seoul,Nagoya,Unknown,1300.0,2,12,6,3,2,0,5100.0,7.5,5.0,1
+7a340728-224a-4393-8fce-3353472c8499,Rome,Cairo,September 8,,,11,2,1,0,1,3378.47,18.5,5.0,1
+ee1e07b0-3577-4f5d-8a8b-36516753d6dd,Beijing,Stuttgart,Unknown,,13,10,4,1,3,0,,4.3,5.0,0
+2297f849-897c-43fc-9c8c-b76c2d983020,San Diego,Pittsburgh,Unknown,,7,17,10,7,0,1,3743.45,16.8,5.0,1
+a5dfe9d7-bd53-4f4f-aa67-1a28f450d634,Milan,Naples,Sept 8,3500.0,,13,2,1,0,1,837.41,6.4,5.0,1
+87f8e671-51d2-4236-9b4b-0ea9f7daf0e6,Monterrey,Curritiba,September 18,3100.0,1,6,1,0,1,0,,3.7,5.0,0
+b6050aff-c369-46f7-a78d-985ca2930215,Tijuana,Baltimore,Aug 31,,1,18,6,3,0,1,851.44,22.7,5.0,1
+530e292c-4dfb-4ddc-8c44-7c7894503336,Calgary,Santo Domingo,Unknown,3100.0,1,12,18,14,0,0,,12.9,5.0,1
+67fd37dd-7fda-4ec6-9727-ab6bf012943f,Washington,San Juan,Unknown,,4,33,8,5,2,1,10042.46,17.7,5.0,1
+8b87854b-bc0a-43a0-b3f8-3e2ca477505b,Punta Cana,Indianapolis,Unknown,2900.0,1,11,5,4,0,1,2437.55,6.9,5.0,1
+25fda849-e794-446a-b2e1-b1fbaae86b80,"Boston, Massachusetts",Cancun,Sept 12,1100.0,1,28,7,4,1,0,1354.13,31.1,4.0,1
+52c44154-fac7-4f56-9079-d629896bb94b,Sl,Kochi,Unknown,2000.0,,12,3,0,3,0,,6.1,5.0,1
+97bbfb00-ae1a-42fc-a9fd-cc110a156643,Vitoria,Los Angeles,Sept 2,,4,19,10,7,0,1,13867.15,16.1,5.0,1
+e5b827bc-a57c-4ed4-883b-0d23ad6cf7cb,Columbus,Toluca,Sept 16,1500.0,1,17,5,2,1,1,1001.31,10.4,5.0,1
+09121689-176e-4f19-acb6-9c26072155a2,Seattle,Belo Horizonte,Sept 8,,8,19,12,9,0,1,13494.5,18.6,5.0,1
+e0e28813-a3b4-4a55-bbca-d96ae7a68774,Rome,Milan,9,3000.0,,16,8,5,1,0,,15.5,4.0,1
+b8d738ab-85ad-487f-90d2-810d97e45b36,Goiania,St. Petersburg,Unknown,5200.0,2,7,1,0,2,0,,7.5,5.0,1
+58100f26-43f5-4801-aac5-717600095085,San Juan,Paris,September 6,3600.0,1,22,3,1,2,1,3341.9,25.3,5.0,1
+a699905a-c1f1-49d0-bad1-eda02003b602,Berlin,Atlanta,September 8,,7,17,13,11,0,1,24096.66,18.2,5.0,0
+4947ae62-9e58-4858-ae46-ae67160cfbd6,Kabul,Marseille,Unknown,2000.0,,6,1,0,3,0,,3.7,5.0,1
+43815fbb-7b09-49b0-981d-6548777c217d,Manas,Monterrey,$Min,2800.0,5,44,30,19,4,1,3808.63,23.3,5.0,1
+eece1857-3929-4957-8a52-628f5cdf90dd,Kyoto,Rome,September 6,19900.0,4,17,6,5,0,1,3553.83,22.0,5.0,1
+89125f32-d773-4a20-a63c-3ba5d22d74df,Rome,Ulsan,Sept 3,3100.0,,18,7,6,0,1,2473.96,12.4,5.0,1
+aa2cb751-3adb-4c00-843f-c0a44c642096,Burlington,Dublin,September 12,,,24,9,3,2,1,1242.1,15.5,5.0,1
+5e7f5d75-04bd-49a0-a33e-ac38fb5e78ba,Seoul,Boston,September 5,,1,17,7,4,1,1,3713.8,16.8,5.0,1
+2ce47eab-29ab-4411-bc2e-c8358f2cd666,Frankfurt,Ulsan,Aug 31,9200.0,3,21,8,5,0,1,6077.55,18.8,5.0,1
+d8210e33-42d7-48bd-8cc7-c40b2d4f25a9,Seoul,Kingston,Unknown,4200.0,1,12,7,6,0,1,3384.0,12.6,5.0,1
+d5f16c5a-3f44-4bca-a00b-0c8fa8cf2e52,Burlington,Tokyo,September 2,,1,15,5,3,0,1,881.87,14.6,5.0,1
+c2f3b4f1-e204-400b-870d-c0b3de6ef472,Seoul,Berlin,$Min,,1,10,4,3,0,1,12443.4,10.5,5.0,1
+75f9fef2-5c7d-402c-ac50-f89e370d8fb7,Fortaleza,Puebla,Sept 2,2600.0,1,9,2,0,2,0,,5.2,5.0,1
+e71cbeaf-9002-47e1-958c-4063669399d7,St. Petersburg,Melbourne,September 3,,1,18,5,3,1,1,11450.32,22.2,5.0,1
+7b30a7b6-0195-47a8-b748-f6ff2bca1f1d,Birmingham,Denver,September 9,800.0,,9,2,1,0,1,543.5,9.3,5.0,1
+7b9fa504-7fba-43b7-8d1d-2cff4d609800,Valencia,San Juan,September 8,,,8,2,1,0,1,2499.35,7.7,5.0,1
+cb73edda-cbe4-4547-8d80-93f31d220648,"London, England",Tijuana,Unknown,,1,16,10,2,1,0,1290.36,39.2,5.0,1
+c7ee7b52-6c5b-45d4-926c-adc440093e3b,Denver,Leon,September 16,,,27,19,16,0,1,3680.67,77.1,5.0,1
+06184790-db0a-4f76-9db4-a036611f96aa,Vitoria,Mexico City,September 16,3000.0,,21,9,5,1,1,2504.13,16.1,5.0,1
+d4ab9a98-f013-4106-ae5b-7fe72c9834fa,Milan,Philadelphia,Unknown,3800.0,,14,7,4,0,0,,29.6,5.0,1
+c2071908-aa6a-4529-a2da-b22338d60c5f,Berlin,Essen,Unknown,6100.0,1,22,5,3,1,1,3857.61,10.9,5.0,1
+7e827621-f191-48e5-8cdc-8826a82af08c,Ciudad Juarez,"Rosario, Argentina",September 8,14800.0,3,16,3,2,0,1,13646.6,8.5,5.0,1
+5088f7ea-f96b-4ff2-a333-6bb5cae788ce,Santiago,Rome,September 8,1700.0,,12,3,0,3,0,,8.4,5.0,1
+52742d94-cf67-4212-8395-4aeb88235340,Portland,Las Vegas,Sept 1,1500.0,2,18,5,3,0,1,1703.9,16.5,4.0,1
+d6540d80-ca6a-4439-96db-89540bebe946,Portland,Philadelphia,September 8,1100.0,2,15,10,9,0,1,1098.47,11.9,5.0,1
+9ef4a2e0-2730-451d-ac5b-681a1cbfb125,San Diego,Rome,Sept 8,,1,24,16,12,0,1,734.84,20.1,5.0,1
+f1f3fd92-4ecc-431e-949a-5600dfa144fe,San Diego,Rome,September 8,,4,20,8,5,0,1,4921.24,21.3,5.0,1
+209093f2-cee8-4fd5-8176-aadf858d6438,Punta Cana,Tofino,September 6,,2,34,10,2,2,1,11385.57,16.6,4.0,1
+821dfc08-a2a8-4f78-8da5-46f38c719ead,Ulsan,Chicago,September 12,2500.0,,20,6,2,2,0,1606.2,25.1,5.0,1
+0ea6af21-6254-43c9-863b-9be2e7db6852,Resife,Buenos Aires,Sept 8,13800.0,5,17,8,7,0,1,10377.25,17.3,5.0,1
+a7af1b07-ed5d-4c83-8510-78ab2fe5f276,Busan,Kobe,Unknown,400.0,,8,2,0,0,0,57.0,5.9,5.0,1
+114eb9a8-a698-43d2-af29-efc3708dc160,Tampa,Kabul,August 31,3200.0,1,22,6,3,2,1,2905.4,12.6,3.0,1
+a679f379-d494-4e53-a401-6c8e8aa36874,Salvador,Guadalajara,September 7,15000.0,3,11,7,6,0,1,10036.12,12.2,5.0,1
+38c459d5-5bbc-4374-bb9c-2cc44ee1c8ef,Milan,Santo Domingo,Sept 6,,1,20,10,9,0,1,2474.61,29.1,5.0,0
+e4f030d7-70ac-44eb-b359-bf52260121c7,Denver,Porto Alegre,September 1,,,17,3,2,0,1,20806.86,13.8,4.0,1
+33ef790f-c049-4275-a67a-7dd6f9329195,Sapporo,Fort Lauderdale,September 8,,1,15,12,9,0,1,5135.59,16.4,5.0,1
+7322a131-8939-4c53-9266-0a760d0dce71,Los Angeles,Buenos Aires,Sept 8,2200.0,2,18,5,1,0,1,4616.86,11.6,5.0,1
+4a255d61-ff1a-43e2-9fe6-f057f0bc994b,Fukuoka,San Jose,August 15,23400.0,2,18,12,9,0,1,15508.67,15.7,5.0,1
+86ff94fb-bbcd-49e9-a2eb-0251c58c8ab2,Tofino,Berlin,September 3,,,32,7,2,3,1,2162.77,20.2,4.0,1
+de1cb6b2-59b2-4542-b61a-2f3cd220b745,Kingston,Guadalajara,Unknown,1900.0,2,9,2,0,2,0,,7.3,5.0,1
+ee8ead2a-9862-40a9-a25b-bbe28574cef4,Puebla,Boston,September 1,,1,24,16,11,0,1,2096.95,27.0,5.0,1
+607635dd-ea22-40da-b57d-e4e7cd9c2044,Pittsburgh,Chicago,Sept 8,9400.0,2,15,8,5,1,1,5512.8,41.6,5.0,0
+079c64a5-6d45-42d6-9cd5-3779df211e5a,Rome,St. Petersburg,$Min,,,13,4,1,0,0,3658.75,5.6,5.0,1
+435d15c3-2d1c-45e2-a2c6-519f4b48217a,Calgary,Rome,Sept 14,4300.0,1,28,6,3,1,1,3340.79,19.7,4.0,1
+ced9efa5-360f-408b-a4fc-5f15a42a4333,Cleveland,Atlanta,September 8,2300.0,2,10,1,0,1,0,,7.8,5.0,1
+2f0a2bf9-2f2a-4803-9827-9e55efc53ef6,Maceio,Osaka,September 2,,1,18,5,3,2,1,4543.31,12.9,5.0,1
+9bce48ce-130e-43bc-9b66-f0dbd8939eeb,Portland,Tampa,September 12,1300.0,,13,2,1,0,1,938.53,9.7,5.0,1
+719a1e86-4bd4-4e58-9849-5c43e2b2ae41,Brasilia,Essen,Unknown,2500.0,1,4,2,0,2,0,,5.8,5.0,1
+3b721eb0-c9ee-4a7a-b6f3-f040fd721cc9,Kochi,Punta Cana,Sept 7,3900.0,,16,6,4,1,1,3228.11,16.9,4.0,1
+58ca03db-d63e-4c5a-999a-8d3a8f1b35ba,Tel Aviv,Puebla,Unknown,2200.0,6,12,4,0,3,0,,8.6,5.0,1
+01f40dfe-8412-4f0a-944d-da5544e20180,Tampa,Campinas,Unknown,,,11,4,0,1,1,167.6,10.6,5.0,1
+87b688c8-499f-4917-a594-c1da1d4f1c23,Ulsan,Washington,Unknown,5600.0,,8,7,3,3,0,2375.19,9.1,5.0,1
+43d529f1-9686-4c58-acb4-99b967689862,Denver,Buenos Aires,September 8,,,28,12,6,0,1,2933.19,26.7,5.0,1
+5231e25c-b0f0-4baf-a1dd-2191bb324bbb,Santo Domingo,Berlin,August 16,6500.0,2,11,2,1,0,1,6276.61,8.5,5.0,1
+3f8b0ae8-bdba-4495-9a3c-6068cd249510,Ulsan,London,Unknown,,,2,1,0,1,0,,0.9,5.0,1
+7b67ab02-ac44-40ab-9a06-70ec10bdf5b3,San Antonio,Mexico City,September 12,,1,18,9,5,0,1,1057.38,27.3,5.0,1
+6aa80b07-ee4b-4aea-81c8-2d052ca78a60,Cleveland,Manaus,September 6,,,5,1,0,1,0,,7.1,5.0,1
+94f47c9d-736a-4daf-8ad8-1bf84165775f,Beijing,Busan,Unknown,,3,3,1,0,1,0,,1.1,5.0,1
+d5be692d-371a-4cf4-9108-b841d3c65d76,Long Beach,Kingston,September 1,,1,10,2,1,1,1,2289.41,7.8,5.0,1
+6c13b901-07b7-46f7-b8ab-1176c6f5d9a8,Recife,Sendai,Sept 2,,,14,4,2,0,1,7185.5,6.9,5.0,1
+d9ad46b8-a362-45c3-b3e6-d1dc30c13b19,Belo Horizonte,San Diego,Sept 6,19923.91,1,12,7,4,1,1,19923.91,15.4,5.0,1
+3365a99b-c7ba-459a-a3dd-70abf1500579,Puebla,Boston,September 3,2000.0,2,10,5,4,0,1,1861.91,13.6,5.0,1
+c447a592-ce6b-4f55-abf0-58f7a92ff35a,Barcelona,Manas,September 4,,,10,4,2,1,1,882.93,6.5,5.0,1
+bb1faa30-7bf7-415b-8536-696d6707ace7,Jerusalem,Indianapolis,Unknown,,8,2,1,0,1,0,,0.8,5.0,1
+f1c9ab85-34a2-46ef-9615-0234b53bc8f3,Sapporo,Kyoto,Sept 17,3500.0,2,27,9,6,2,1,3176.95,9.4,5.0,1
+8783caf0-d7fe-47ca-84ed-578ba10b099d,Beijing,New York,Unknown,1800.0,6,5,2,0,2,0,,2.9,5.0,1
+350973bb-6010-4d23-a59c-8be6527326fd,Rio De Janeiro,Curitiba,September 2,13500.0,5,18,7,6,0,1,3715.59,19.3,5.0,1
+1a1eddf6-b4e4-4228-9aba-52510f62e739,Washington,Portland,Sept 5,,1,23,7,5,1,1,12006.4,34.3,5.0,1
+810a96a8-d0e7-4f3b-ab07-93f72337b752,Nagoya,Busan,Sept 8,17600.0,6,19,10,6,2,0,3642.99,17.5,5.0,1
+62dbe208-daee-420f-b915-063a53ae9617,Kyoto,Boston,Sept 11,,1,12,4,3,0,1,3666.42,7.0,5.0,1
+4621d5c6-b96f-4a01-97c4-3a900663ffb1,Washington,Indianapolis,September 12,30300.0,4,27,14,13,0,1,19293.7,40.3,5.0,1
+7b4bd6d7-bb72-4f5d-96f2-53b9fc20b543,Sl,Fortaleza,September 2,,,15,7,5,1,1,2956.73,12.1,5.0,1
+caa107c2-beb7-42f9-bcd4-981cdac2416f,Vitoria,Kyoto,September 12,13700.0,2,33,9,6,0,1,8418.2,29.0,5.0,1
+c647b2a8-073f-4613-96ed-867e791011c2,Tel Aviv,Miami,Unknown,,13,7,1,0,1,0,,6.0,5.0,1
+4cd614f3-ca5c-4c1d-9346-8e0d91cc0213,Kingston,Santios,Sep 6,,1,12,6,4,1,1,2285.14,14.6,5.0,0
+479e8e38-4653-4298-af5b-3eb99af7a2e9,San Antonio,Denver,Sept 18,3600.0,4,18,8,5,2,1,3013.14,14.0,5.0,1
+2239cabb-ca0a-4799-a0ac-3095508ef011,Toluca,Guadalajara,Unknown,3800.0,3,14,11,10,0,1,2104.35,15.7,5.0,1
+5b11fc99-2ed3-42e7-af51-90b36d3ab195,Alexandria,Sacramento,Sept 16,2700.0,2,10,3,1,0,1,2203.43,16.1,4.0,1
+d0d0093b-0943-445e-88c2-2ebb1b24443c,Leon,Denver,September 6,,,15,6,3,0,1,6632.76,44.7,5.0,1
+ee9ca731-a3e2-499d-b49a-38ff9c63590c,San Jose,Calgary,September 7,,,10,7,5,0,1,1428.22,33.6,5.0,1
+6f9e6b30-7bbe-4896-940c-36a8587132d6,"Recife, Brazil",Milan,Sept 12,4300.0,,27,6,1,1,1,1547.7,77.4,4.0,1
+cf468846-2045-4138-bbf7-c411c9dbe33c,Toronto,Las Vegas,Sept 1,6200.0,6,25,15,14,0,1,4707.32,23.9,5.0,1
+d008680c-e5fa-45f9-89ec-8c71f5ce2026,Puebla,Brasilia,September 6,3300.0,,15,3,1,1,1,3265.0,14.0,5.0,1
+f20b09e1-2df4-4403-bcc4-7b3fdb63e2ee,Punta Cana,Kochi,September 11,,1,18,6,3,2,1,5653.9,19.7,5.0,1
+efba55d8-19a5-480c-a351-4c00093f99cb,Indianapolis,Kingston,September 5,1700.0,2,19,5,3,0,0,1743.69,30.2,5.0,1
+da3418b8-35aa-4238-922a-513143889ee8,Pittsburgh,Essen,11,3700.0,,16,7,6,1,1,3375.97,10.7,5.0,1
+02253488-6e1c-4b91-84d0-d346d7bfb3bb,Santiago,Burlington,Sept 7,,,19,12,8,2,1,668.48,13.9,5.0,1
+cdadb543-00b4-405a-8730-37193836f8b1,Cairo,St. Louis,August 15,9400.0,,19,6,3,2,1,6014.26,14.6,5.0,1
+6a77ddd2-9d6e-47ae-bcba-1f9191253f98,Berlin,Gaudalajara,8,,1,16,3,2,0,1,3889.68,8.7,4.0,1
+fd7004bb-5e4f-4254-b99c-780bf3905284,Dallas,Belem,September 13,,,14,8,6,0,1,1364.73,12.8,5.0,1
+c5e7dbf4-fc73-4e55-a0ef-f2e64b0877d0,Phili,San Diego,Sept 12,1200.0,1,23,8,7,0,1,924.67,26.7,5.0,1
+67c9fbcb-92b4-4140-b086-acb48eafaf6b,Las Vegas,Madrid,September 2,1100.0,,17,5,2,2,1,685.35,13.8,5.0,1
+c63fe1b8-715d-4a05-bc37-47e71c4e7824,Montreal,Kochi,$Gt 00,,2,16,3,0,4,0,,12.8,5.0,1
+23a8dd9a-504f-47a3-b907-4cbd1bd24627,Essen,Osaka,Sept 2,,1,6,1,0,2,0,,4.0,3.0,1
+7b83e192-142c-4f98-af5f-4747098e7cea,Hiroshima,Osaka,August 15,1400.0,1,23,9,7,1,1,681.94,20.9,5.0,1
+e7685cf1-7c25-4342-8ae5-fe0929cc2279,Belem,Salvador,Unknown,,,10,5,3,1,1,575.48,14.2,5.0,1
+65eaf400-deb9-4a47-a0a1-828813c45a20,New York,Leon,September 5,2600.0,,17,8,5,0,1,1444.63,15.9,4.0,1
+b690908b-606a-497b-b7b6-c4db7b65a9d2,Guadalajara,Cairo,Sept 9,6400.0,6,12,12,10,1,1,5716.58,19.5,5.0,1
+09f2ba60-6a10-497b-a552-b20dbd89b79c,Punta Cana,Frankfurt,Sept 8,,,13,3,2,0,1,10081.7,15.4,5.0,1
+0ab0ca08-8ae5-462e-a53e-1a70bf1fa66a,Indianapolis,Queenstown,September 12,4400.0,,14,2,1,0,1,3456.1,15.7,5.0,1
+1f5eb94c-963f-445f-b8ce-8cbe58c2316c,Burlington,Hiroshima,Unknown,2000.0,1,17,5,1,2,1,1277.49,22.4,5.0,1
+3906eaa9-aebe-4f55-b22b-165169dcbc51,Tijuana,Mexico City,$Gt 00,2300.0,,13,5,3,0,1,701.81,18.0,5.0,1
+0bfb4a95-15ff-4f06-aae6-af07b1059a51,Kingston,Salvador,13,,1,17,2,0,1,1,,15.3,4.0,1
+22135172-f063-4848-8887-61db0fda38c1,Pittsburgh,Essen,September 6,3900.0,1,19,9,7,1,1,3629.62,28.7,5.0,1
+8062b4e4-566d-4e7a-b058-976cb225a1f3,Philadelphia,Hiroshima,Unknown,,,4,1,0,1,0,,3.7,5.0,1
+aee5c5a7-d140-4280-a8d7-0ac32ebeda49,Pittsburgh,Guadalajara,6,,,13,4,2,0,1,1454.62,11.8,4.0,1
+6c9739d2-4840-43a9-99f1-6a4254c5068f,Ulsan,Vitoria,Unknown,,1,11,3,1,2,0,,18.5,5.0,1
+875b7c82-1ab4-4c8c-8b6f-361d499a4860,Houston,Baltimore,19,,1,11,3,1,0,1,2227.78,7.3,5.0,1
+648994e8-a0d9-4bfd-b44f-6f92ca181add,Cancun,Santos,August 16,,7,25,5,4,1,1,17467.2,22.3,5.0,1
+55411cf5-0392-472a-981c-910c7d40f37d,Portland,Berlin,Sept 4,2100.0,,21,7,4,2,1,1320.96,26.3,5.0,1
+cd61d6c3-59a8-47e2-b36a-075091b4b2a5,San Antonio,Busan,Sept 8,4600.0,,11,6,4,1,1,4584.75,9.5,5.0,1
+e69a3bf3-ac92-4fcf-8f87-4afa9aa49c94,Tijuana,Buenos Aires,Unknown,,6,14,6,3,0,1,18451.61,11.8,5.0,1
+7d6beea7-185c-4913-ad36-d6642855ef98,Campinas,Portland,Unknown,,,10,5,3,1,0,523.2,12.0,5.0,1
+8e23eb40-b490-40b1-a2ed-79afb9dff730,Mannheim,Paris,September 7,1000.0,,17,3,1,0,1,882.24,17.8,5.0,1
+d141d82c-c4a1-44e7-a15f-d846661fa96e,Monterrey,Curitiba,August 31,5000.0,1,21,16,7,0,1,3386.19,19.3,5.0,1
+987bb275-496c-45d3-9589-19194f8f8adf,Tel Aviv,Punta Cana,August 31,,9,12,2,0,3,0,,17.9,4.0,1
+3e798922-84a9-4091-860c-90559ffc1d4d,Brazil,Mexico City,September 9,,1,17,5,2,1,1,1834.55,15.8,5.0,1
+2c01789c-c15c-4a1e-a9c0-f17672b08a73,Rome,Fortaleza,September 7,,,17,8,7,0,1,2373.56,16.8,5.0,1
+a0a214bb-0b8c-4d20-a8a9-f17fa618e645,San Francisco,Marseille,September 18,2800.0,,2,1,0,0,0,3000.0,3.4,5.0,1
+6515bf31-f32c-4b43-a312-e526dee65e0e,Mannheim,Las Vegas,September 11,,3,6,6,3,0,0,,6.4,4.0,1
+eba2c4b5-4aea-455c-a2db-c21e6b7ff107,Las Vegas,Mexico City,Unknown,,7,8,8,5,0,0,,6.2,5.0,1
+25d90dbd-add9-4cc3-baef-763960550f20,Paris,Barcelonna,Sept 18,2900.0,,4,1,0,1,0,,3.4,5.0,1
+3f7345d8-665e-464b-9b17-cfe0ee8418d9,Toluca,Rosario,September 16,,6,13,7,4,1,1,12306.59,13.3,5.0,1
+ebea9418-9ab5-4f83-b468-501695f94e7b,Toronto,Manaus,September 10,,,10,4,2,0,1,2952.88,9.3,4.0,1
+63ff946f-5c85-4653-a735-95fc9f3be566,St. Petersburg,Rosario,Sept 8,,1,24,6,4,0,1,792.61,26.1,5.0,1
+cdb5d72a-e28d-4942-8033-2b9027e65b3f,Columbus,Santo Domingo,Sept 6,4800.0,,13,12,11,0,1,3085.49,14.1,5.0,1
+47d94cf1-9eab-4f0d-b3c0-7b6288e35cbe,North Vancouver,San Juan,Unknown,,,11,6,4,0,1,189.83,13.4,5.0,1
+715667c2-e006-4e1c-b8e4-921744ad5302,Las Vegas,Mexico City,Unknown,,7,13,3,0,3,0,,13.2,5.0,1
+ada169bc-d801-48e2-8d60-0c92445a2aed,Tokyo,Philadelphia,August 30,,5,15,10,8,0,1,13805.86,10.8,5.0,1
+ad105984-2690-4f58-aaa5-013fb71d52f5,Sacramento,Curitiba,August 31,16400.0,4,15,8,6,0,1,,12.6,5.0,1
+56ecdeca-165c-421d-8518-f8fccbe5cb8c,Atlanta,Leon,September 13,3229.86,1,9,2,1,0,1,,4.7,4.0,1
+ff934b0a-5eb2-4403-b1bd-db322a559d3e,Seoul,Long Beach,Unknown,35400.0,6,13,9,7,0,1,24951.6,8.0,5.0,1
+b726798f-6f14-4953-8131-a2a67ca266ff,San Antonio,Cancun,Sept 18,,,4,1,0,1,0,,2.7,5.0,1
+1c07d983-23e0-4195-934c-b295ffb0f952,Vitoria,Kingston,September 6,2300.0,,13,5,4,0,0,1058.9,7.5,5.0,1
+722a97e5-aa5e-48fb-9899-765e2efa88ad,Kabul,Denver,Unknown,,10,2,1,0,1,0,,1.6,5.0,1
+6d1b88f2-5542-406a-aac0-3fe17f485a73,"Vitoria, Spain",Santiago,Sept 13,1900.0,1,21,6,4,0,1,789.67,26.7,5.0,1
+1c78b1ed-7f3d-4776-9ca1-661cab8e349d,Denver,Rosario,September 9,,7,19,7,5,1,1,7321.3,19.3,5.0,1
+facddeaa-df3e-4d01-89de-a3fc5953b86f,Detroit,Punta Cana,September 7,1300.0,2,26,13,7,4,0,982.3,25.1,4.5,1
+e6420163-e98e-4b40-b22c-bc0849b6dc92,Beijing,Valencia,Last Wednesday,,1,16,3,0,3,0,,11.6,4.0,1
+49fec059-6790-4407-b671-b51d3a5fd90c,London,Punta Cana,September 12,,1,19,6,3,0,1,998.8,11.3,5.0,1
+98ad5ab8-2a77-49a3-9e8c-e99f1a06d112,Munich,Munich,Sept 20,,1,20,10,6,1,1,698.0,17.4,5.0,1
+acdf12da-7afb-425c-97fb-6604a8449dde,Washington,"Paris, France",Unknown,3300.0,1,26,6,5,0,1,1363.47,25.9,5.0,1
+df254796-d3bf-4b1e-821d-9eb30ab11e74,Beijing,Cairo,September 6,,,14,1,0,1,0,,10.3,4.0,1
+e2db4950-3692-47b0-9e2e-055461cf5f4c,Houston,Denver,September 12,4500.0,1,22,10,7,2,1,4195.31,24.6,4.5,1
+53041200-77bf-4817-9e5b-dbf6e42f31f2,Tofino,Maceio,September 6,,1,10,3,0,3,0,,5.3,4.0,1
+deec4ce4-f4e2-4bf3-995e-5fd3c476a1bc,Nagoya,Mannheim,Sept 18,3900.0,1,19,6,4,0,1,2995.44,24.4,5.0,1
+a0ea5679-4f5a-46c6-b17c-79bd37a437bd,Hiroshima,Phoenix,September 8,12800.0,1,13,4,2,2,0,10317.6,20.6,4.0,1
+1478379c-dab7-4802-b982-22252a10b18a,Monterrey,Kobe,September 7,,1,30,26,22,0,1,2814.27,43.0,4.5,1
+2ab81f6c-7053-4fba-af3d-deeeb3263200,Mexico City,Kyoto,September 12,23700.0,3,23,7,4,0,1,4176.2,14.6,5.0,1
+8a23b249-2d86-43f3-9c7c-119e4e5e9981,Porto,Montreal,20,,,7,2,0,2,0,,8.8,4.0,1
+97e98075-470f-45ca-a387-49346bc384c2,Unknown,Pittsburgh,12,3700.0,1,21,7,3,3,1,3480.49,25.9,5.0,1
+f90dc49d-446a-4bd8-b484-6025ee65018f,Queenstown,Manaus,$Min,,7,10,8,0,3,0,,6.9,4.0,1
+0047888d-4668-4bd2-988e-25a848851ee8,Brasilia,London,20,,,14,6,4,1,1,8829.81,54.3,5.0,1
+d173eaa6-8f7e-4ae1-bdb4-485100a3bee7,Pittsburgh,Mexico,Sept 13,5300.0,,15,5,2,0,1,,19.5,5.0,1
+b88a09d9-8ee5-4403-bb2f-a88903b9c0ff,Baltimore,Lima,Sept 12,,1,12,4,3,0,1,729.45,10.9,5.0,1
+b1eb0529-0e58-40bb-93c6-75fd2389a3d3,Boston,Essen,September 16,,,17,12,9,1,1,962.75,19.2,4.5,1
+d9f3a061-42de-458f-9b0a-8dc5dfbb4f67,Cleveland,Baltimore,September 10,,1,9,4,3,0,0,717.52,7.1,5.0,1
+3cc7029f-c83a-408d-a513-7b9d72007980,Vancouver,Athens,12,,1,29,11,6,0,1,1561.79,30.8,5.0,1
+1f70d17a-25fa-4154-ae88-aa1fa184e1a5,Los Angeles,Belem,September 8,3900.0,,8,12,9,0,0,926.52,16.3,5.0,1
+5e4a675e-e7c1-4a8e-a9fb-e989a9d90e5f,Belem,La Paz,Sept 8,15100.0,4,18,5,2,2,1,14111.28,19.9,5.0,1
+d065ffbb-898d-41a9-be90-5c6dbd6ea8a0,Paris,Curitiba,September 24,2300.0,1,4,1,0,1,0,,3.3,5.0,1
+e543c721-2bd3-4274-a57b-1dba0d01693a,Stuttgart,Toronto,18,8600.0,2,21,9,7,0,1,6704.3,26.4,5.0,1
+bf3dde4d-d5dd-4b73-96aa-44cf5cf561dd,Fukuoka,Hiroshami,7,1100.0,2,13,2,1,0,1,901.6,16.5,5.0,1
+2a4cd3d4-8104-4b7f-8fbd-70e1f58a2ee7,Seoul,Curitiba,August 16,,1,23,6,4,0,1,12555.78,20.8,5.0,1
+a04bc535-bc6f-452c-a868-55ad4e8f6c2f,Santa Cruz,Minneapolis,Unknown,3100.0,,10,3,0,3,0,,8.4,5.0,1
+0181311c-3590-4835-80fc-8eb7a9fb77f4,Essen,Punta Cana,13,2900.0,,23,7,3,0,1,1931.76,29.1,5.0,1
+5297d717-89f2-4f99-bd88-85a73f025b73,Calgary,Ulsan,September 20,4000.0,,13,7,5,0,1,2800.81,19.1,,1
+1832bc5f-88fc-45ec-8f19-cbaadb6a5697,Long Beach,Belo Horizonte,September 8,,,4,1,0,1,0,,12.6,4.0,1
+9f2d35e8-d868-450c-ba6c-4f5370d57c3a,Jerusalem,Seattle,Unknown,,,2,1,0,1,0,,1.0,4.0,1
+d17b046e-c1d6-4b85-9834-08deb92bad05,Recife,Phili,August 15,6700.0,1,10,10,8,0,1,3723.6,17.0,5.0,1
+211c11c0-f992-46cb-af2c-82a69518b4d7,Buenos Aires,Pittsburgh,September 12,,5,23,10,9,0,1,28631.92,34.3,5.0,1
+765e06f2-44cc-4fce-a549-21df2948b18c,Rome,Curitiba,Unknown,,,6,3,0,3,0,,4.7,4.0,1
+1beaa2f9-2812-45f7-9c9b-7e22743b714b,Berlin,Rome,September 11,,1,9,4,3,0,1,810.76,6.5,4.0,1
+5d31495e-a6dc-4f77-aa92-35ad3e292deb,Stuttgart,Kingston,Unknown,4300.0,1,17,5,3,0,1,1225.8,24.5,5.0,1
+bcf77cb9-32bd-400b-94e3-82788975ba05,Burlington,Toluca,September 6,2600.0,,9,2,0,2,0,,9.6,4.0,1
+dc2bf562-7170-4d7c-9a4c-5b29a2f82473,Kabul,Fukuoka,September 6,3100.0,,6,1,0,1,0,,3.0,5.0,1
+caff26ac-b9d8-4cc1-9a86-77b982816e72,Birmingham,Berlin,September 13,,1,22,8,7,0,1,2167.74,23.7,5.0,1
+4d82ef1d-5d1d-464d-9f4c-85961a451047,Unknown,Monterrey,September 12,,,15,3,1,1,1,4942.67,10.7,5.0,1
+2be7d472-9dce-4d5c-a708-5960ff659ca5,Tel Aviv,Valencia,Unknown,2800.0,,10,6,1,2,0,36.5,8.4,2.0,1
+4e83b0ac-b52c-4d04-a177-bdaad24cae48,Barcelona,Mexico City,September 6,15000.0,2,20,11,8,0,1,12919.26,30.8,5.0,1
+5f9e2aeb-d8d2-4656-9372-7b43ee786d65,Fort Lauderdale,Manaus,10,,4,21,6,3,0,1,21803.47,17.3,5.0,1
+b96e34bf-6215-4f7e-aeed-ee16b0355033,Hiroshima,Stuttgart,September 20,,1,24,8,5,0,1,5241.4,20.1,4.5,1
+f7a510b3-1134-4e0e-b74f-c3e40f09ac77,Toluca,"Leon, Spain",Sept 6,,1,19,4,3,0,1,2925.98,23.5,5.0,1
+18cf9895-b69e-4779-9a92-85e36c49314d,Osaka,Lima,September 14,5300.0,1,19,7,6,0,1,3152.83,13.4,4.0,1
+ebddbdf1-b2d4-47fa-80f5-12a521155545,Sapporo,Porto Alegre,$Lt September 8,54700.0,3,28,7,5,0,1,41753.92,27.7,4.5,1
+5170db3a-c5f0-4471-9fbe-238b04a6a95f,Detroit,Berlin,12,,6,17,6,3,0,1,20354.83,22.2,5.0,1
+0aab417d-4df9-4867-be6d-65d249c8f4e8,Belo Horizonte,Toronto,Unknown,,1,25,8,4,0,1,1634.97,31.4,5.0,1
+0fa63f0d-50f1-4a8d-964d-5a380c93c57d,Leon,Manaus,Unknown,2900.0,2,13,1,0,2,0,,10.2,5.0,1
+8099bf77-8e54-41f2-88d8-7074a935693f,Kabul,Birmingham,Unknown,3300.0,13,8,2,0,2,0,,7.2,5.0,1
+3bebb163-6f43-4f15-baa7-7611336e3b15,Detroit,San Juan,September 12,2300.0,1,13,4,3,0,0,1239.84,6.8,5.0,1
+72b40d03-2895-4f9a-9186-05a019ec899d,Tokyo,Atlanta,September 13,,1,19,5,3,1,1,5385.5,17.0,4.5,1
+b546a4de-12a3-448c-a831-6236741904d1,Jerusalem,Tampa,Unknown,,14,6,1,0,1,0,,4.4,4.0,1
+db25271a-80b3-4d3a-ac3c-a81d579168bc,Munich,Montreal,9,,5,10,9,6,1,1,21452.57,9.4,5.0,1
+6966936c-7a0c-41e0-861c-9627d6de9d2e,Seattle,Santiago,24,,,8,1,0,1,0,,4.6,4.0,1
+0fa476d9-e4b0-4f17-96f4-0017a1807945,Leon,Cairo,Unknown,,2,8,2,1,0,0,,3.5,4.0,1
+c1bc6d95-769c-4f73-8249-d601c5cd763f,Fukuoka,Leon,6,,,13,7,3,4,1,3837.7,15.3,3.0,1
+2ffdcf03-8098-46a6-b7f7-3dccd7eeff69,Curitiba,Belo Horizonte,24,,,4,1,0,1,0,,1.6,3.0,1
+a6b7ca21-cf68-4c65-b609-1b9849ec6319,Sapporo,Fukuoka,September 14,,1,7,3,1,1,0,6621.22,12.2,5.0,1
+3525815d-bcc0-4f42-b837-9f382fbf78e3,Tel Aviv,Burlington,September 13,3100.0,2,24,6,3,1,1,2037.8,20.5,5.0,1
+20bd95b4-33cb-461d-909d-a7222953ee1a,Alexandria,Sendai,September 7,5000.0,1,12,6,3,0,1,4476.52,9.0,5.0,1
+85cc3295-06c8-4c3d-87f3-78244603f7c4,Marseille,Sao Paulo,20,16500.0,2,16,6,1,1,1,6480.13,12.6,4.0,1
+248b0851-5dad-4fcc-ae58-eed339980e97,Phoenix,Brasilia,September 14,3100.0,1,25,12,9,1,1,2011.7,28.7,5.0,1
+6b44b1b8-99bf-4d8e-8e3f-117c170c8524,Melbourne,Dublin,Sept 12,,1,29,14,5,4,1,9775.37,29.6,5.0,1
+8149efcf-d92a-4b66-bf7d-44e9fd091f8d,Beijing,Queenstown,Unknown,,,6,1,0,2,0,,2.8,5.0,1
+5aede9bd-79d2-4187-83fa-8ae4db1f1abe,Sf,Pittsburgh,September 11,,,38,14,9,0,1,2337.15,31.7,4.5,1
+725845c4-9e9d-42b6-bce8-36616df4428e,Rome,Milan,September 18,400.0,,13,4,1,1,1,193.43,22.1,5.0,1
+c37e31db-ca7d-4f14-8054-9078083be084,Indianapolis,Santa Cruz,Unknown,,,3,1,0,1,0,,4.2,5.0,1
+c043f9f9-e296-4fb9-9be0-8776a89bb0b4,Punta Cana,Manaus,September 8,4500.0,1,21,7,3,0,1,3034.61,22.4,5.0,1
+238671c8-1bd9-4735-86cf-883b013f84d7,Tokyo,Hamburg,September 6,,,20,5,2,1,1,2190.28,11.4,4.5,1
+455a9c24-effc-47b1-9c2a-f54e66a654a4,La Paz,Cleveland,Unknown,1600.0,1,17,8,5,1,0,970.4,21.1,5.0,1
+639a9a43-d421-4344-a69e-6daaec42e8be,Fukuoka,Denver,September 12,4900.0,2,22,4,2,2,1,1723.51,12.7,4.5,1
+e2195617-2511-474d-9dab-e3ccea075d6f,Santos,Kochi,11,8000.0,,13,4,2,1,1,5474.1,11.1,5.0,1
+c38d4b5c-0040-41e5-881a-92be194b47c0,Seoul,Hiroshima,Sept 14,3500.0,1,13,4,1,2,1,2009.43,14.7,5.0,1
+95efe38d-986b-4387-aaf3-21122edbd2d9,Busan,Mexico City,September 8,,,28,11,9,0,1,5445.49,26.2,4.0,1
+40dcc671-6b41-483d-9eb1-1b2460640556,Frankfurt,Denver,September 8,2900.0,,7,2,1,0,1,2177.82,9.9,5.0,1
+ca57bc5c-9fc6-4018-90fa-3e489fce0fcd,Milan,Los Angeles,August 16,4200.0,1,11,3,2,0,1,2815.47,10.0,5.0,1
+13f735ba-51ec-436e-9da5-a2a1f9c83017,Tijuana,Rome,September 16,,,11,13,9,0,0,,17.2,5.0,1
+24c6fe85-f8af-4619-910e-ab241b8aec2d,Tel Aviv,Vitoria,Unknown,2000.0,11,5,2,0,2,0,,5.6,5.0,1
+8add35a2-9a9c-4115-bdd4-35576b4102e8,Tofino,Belo Horizonte,Unknown,,1,5,1,0,1,0,,37.0,5.0,1
+8b046a07-a866-4cc0-949d-8291c29d2a9a,Burlington,Washington,Unknown,,,7,3,0,3,0,,8.4,5.0,0
+48182d1a-156c-4a0f-81a5-084b6686d705,Rosario,Maceio,$Gt 00,,,19,7,5,2,0,,20.3,5.0,1
+a9b6632b-43d3-448b-b749-2cfa3e13409d,Frankfurt,Queenstown,September 18,,1,26,5,4,0,1,392.22,13.8,4.5,1
+96d7b9d8-d295-46bc-9222-f23f77146397,Ulsan,Hiroshima,September 20,,8,19,8,4,1,1,7335.92,22.2,5.0,1
+18c1c3db-6df1-4ba0-88f4-30b13c199231,Mexico City,Guadalajara And Rio De Janeiro,September 10,,,26,4,2,1,1,1607.99,21.7,4.0,1
+368737c2-c427-4def-a20b-d435dff0185b,Sao Paulo,Leon,September 20,,1,9,3,2,0,1,3661.1,7.8,5.0,1
+5ed7d701-9409-43c3-896a-307d7fe52672,Rio De Janeiro,Paris,Unknown,,,8,3,1,2,1,,6.8,5.0,1
+b4049e93-af20-46e6-ab7f-1edd5b29431a,Sapporo,La Paz,Unknown,2500.0,,18,4,1,3,0,2986.25,12.7,5.0,1
+18d1ad74-fcd3-4df3-94b7-19905b87b8cc,Belo Horizonte,San Juan,Sept 17,,,19,10,6,0,1,,17.1,5.0,1
+7ff4ed32-49bf-4e3e-a792-7929afcd90c5,Fukuoka,Porto Alegre,$Min,7100.0,1,31,8,6,1,1,4762.69,21.9,4.0,1
+e49c9ad1-d0cf-479a-b015-08b77081b0fb,Santo Domingo,Tijuana,September 12,2400.0,1,14,6,3,0,0,1375.21,13.0,5.0,1
+77b2d693-e35d-4cf2-aeb3-ba247d43e309,Tijuana,Vitoria,September 14,2600.0,1,17,7,5,1,1,581.3,15.6,5.0,1
+8eb628b6-a0a9-4ea5-8908-05698463e39f,Rio De Janeiro,"Buenos Aires, Argentina",September 8,2300.0,,19,11,9,0,1,2296.33,22.1,4.0,1
+b5d43061-6f56-4a0d-b138-2e8325fb8392,Ciudad Juarez,Kingston,Anytime In The Near Future,5400.0,1,39,8,6,1,1,1250.0,19.1,4.5,1
+2406b264-d1a5-471c-8b88-7dc992c0ce70,Boston,Leon,Unknown,18100.0,4,11,2,1,1,1,17296.23,8.2,5.0,1
+2a199a60-045d-4d84-b49f-ead43221546d,Hiroshima,Boston,Sep 20,,,12,12,8,1,0,,11.5,5.0,1
+0dcc205f-b3c3-4464-8a7f-6a4966e8d100,Santos,Santiago,14,,3,17,9,4,1,0,2157.34,26.8,5.0,0
+17f93f64-5a1f-4670-a25d-e2be5e8c99c6,Valencia,Ulsan,September 11,4200.0,2,12,2,0,2,0,,13.0,4.5,1
+50177492-3493-4fcb-b047-9e229645ba21,Beijing,Curitiba,Sept 11,3600.0,2,23,8,6,1,1,3120.26,20.1,5.0,1
+d34f7f7b-cc73-4843-aa22-61bf2688201e,Buenos Aires,Santo Domingo,$Min,4300.0,2,18,3,1,2,0,,21.9,4.5,1
+d7fc2fe7-61e1-4c1c-a82a-ddc19c478d41,Santo Domingo,Tofino,Unknown,,1,8,3,0,3,0,,8.9,5.0,1
+4252a5e4-1a82-405e-b310-6113043f54c7,Fukuoka,Melbourne,11,,1,14,4,2,1,1,1041.42,12.2,5.0,1
+a1601699-59b2-42dc-9d61-13736a08cba2,Beijing,Goiania,$Min,6200.0,,15,5,2,2,0,1119.59,20.1,5.0,1
+f78b72cd-396e-4926-a1e1-e7f12fed3317,Tijuana,Goiania,12,4500.0,1,13,4,3,0,1,3771.21,9.2,5.0,1
+6a4851e4-c4d9-4a4d-9b1b-93d3e1175184,La Paz,Toronto,September 10,3600.0,,38,7,5,0,1,3039.53,24.3,2.0,1
+ea4a675c-a6d5-4d70-a701-fd6b81c5ee47,Tijuana,San Antonio,13,,1,23,9,6,0,1,4047.3,33.7,5.0,1
+559b7b26-7f70-4625-9845-b77d4d0e0d97,Santo Domingo,Sendai,Unknown,,,16,6,3,0,1,,15.7,5.0,1
+0c5c33c0-79df-45d8-8e1a-359603e81ee8,Osaka,Sao Paulo,September 22,6800.0,1,17,6,3,1,1,3886.19,18.2,5.0,1
+7c947014-a7da-40d3-83f8-8728464de3e1,St. Louis,Kabul,September 6,,1,28,4,0,9,0,,15.4,4.0,0
+6d8df603-7e14-476f-a150-fc6d75506bb5,Indianapolis,Essen,September 6,3500.0,,9,3,0,3,0,,6.9,5.0,1
+7fb1916b-6b11-4f22-bd73-7722faba20fb,Beijing,Miami,September 6,3500.0,5,5,2,0,2,0,,5.0,5.0,1
+fd60ca28-e2dc-4cf5-9857-ebc0b86fd76e,Guadalajara,St. Petersburg,Sep 14,,,13,4,2,1,1,3261.73,11.9,5.0,1
+b58b68c8-6e70-48ca-80da-b34397a2b516,Goinania,Belo Horizonte,September 8,2300.0,1,32,10,6,1,1,1332.83,22.6,4.5,1
+7153d74a-2df1-4e0b-8f37-33e195f3c55b,Fort Lauderdale,Guadalajara,September 6,5168.69,1,15,9,6,0,1,,28.0,3.0,1
+c307dbbd-8306-4f5e-8b53-6700df0d0003,Brasilia,Belo Horizonte,9,400.0,,11,5,0,0,1,265.27,12.5,5.0,1
+ba9b1b1f-23c3-4d2b-a418-11aec025c7af,Porto,Atlanta,September 7,17200.0,1,18,5,2,1,0,15134.37,19.1,5.0,1
+8d405743-3b5d-41d1-a9c7-69b6201c8d3c,Beijing,Santo Domingo,Unknown,,1,9,1,0,2,0,,5.2,5.0,1
+deb78a31-55fc-4469-8e2c-2169cb009deb,Fort Lauderdale,Minneapolis,September 7,2800.0,1,21,8,6,0,1,2632.65,24.7,5.0,1
+73be199f-b6d2-4d3c-8e6e-043be43ac940,Tokyo,Punta Cana,Unknown,11600.0,1,27,8,3,0,1,10546.23,14.6,4.5,1
+5978fada-9d80-4fa2-b976-e7e1cb68ed08,Kingston,Vancouver,September 20,,2,9,4,3,0,1,1684.93,10.9,5.0,1
+d6d5be74-09d9-469c-a526-c4d1ef77a458,Belem,San Juan,September 10,,,18,3,2,0,1,2870.0,8.4,4.0,1
+14529080-776c-4231-9cea-37eab59bb50c,Tel Aviv,Rome,1,3000.0,,13,3,1,1,1,2968.7,12.3,5.0,1
+b8143a40-843d-4e77-a6da-7b15ce933737,London,Naples,Sept 12,1200.0,,17,8,4,2,1,847.8,19.8,5.0,1
+f6edc1fb-a1e5-4ce5-ac04-07174c1706b3,Punta Cana,Punta Cana,September 6,,1,28,7,5,2,0,3735.2,19.8,4.5,1
+97c6d3c7-7cca-4a0a-9ce4-413396bd3c91,Columbus,Punta Cana,September 7,,,23,12,9,1,1,1483.6,26.2,5.0,1
+e1bb160b-fb26-4c26-8af7-571dcbe31dee,Santiago,Punta Cana,Unknown,2900.0,1,6,2,0,2,0,,5.4,5.0,1
+ca350ecc-5663-4285-8768-857540136181,Kabul,Hiroshima,Unknown,,10,14,2,0,2,0,69238.3,6.7,4.0,1
+f02bad38-8178-4526-915f-5c6fafb8f63b,Kyoto,Sendai,7,4400.0,2,21,3,2,0,1,752.32,19.5,5.0,1
+5ff3ff91-5404-4243-86c5-55458760a5d8,Washington,Hamburg,12,1000.0,,19,8,4,2,1,758.76,20.0,5.0,1
+fa7efcac-2419-493b-8e80-9a85fb18b7aa,Boston,Goiania,September 12,14700.0,4,20,4,3,0,1,3487.19,14.3,4.0,1
+fdfd935d-24bf-4bbf-8861-7e55aa82d860,Kobe,Pittsburgh,September 12,,1,24,9,8,0,1,20697.17,29.2,5.0,1
+3d9439fd-7916-46f2-9fe6-68e4032e2a15,Sao Paulo,Minneapolis,$Gt 00,,6,19,10,7,0,0,,18.1,4.0,1
+cfe6a23b-3665-402f-ae0e-f7040ef7d3da,Pittsburgh,Atlanta,Unknown,,,19,8,5,1,1,385.5,13.2,5.0,1
+191916f4-527a-45e9-985a-6defef76ee26,Cleveland,Campinas,Unknown,5200.0,,11,8,5,0,0,962.67,13.7,5.0,1
+5e9abb61-d29c-4c82-bbde-277a94da53f4,Leon,San Juan,September 14,14700.0,5,19,5,4,0,1,13776.57,19.7,5.0,1
+7e011349-91c9-427d-8364-8a86de18641d,Salvador,"Atlanta, Us",September 17,5700.0,2,18,6,3,1,1,2204.67,27.5,5.0,1
+c3229c73-610b-4cb2-87e1-236fd30710d4,Barcelona,Kobe,Sept 6,4700.0,,25,8,5,0,1,3153.44,19.8,5.0,1
+a8a0de51-05dc-49cd-b8f5-579268087fed,Beijing,Tijuana,Sept 6,1900.0,7,6,1,0,1,0,,4.3,4.0,1
+da1255b9-91ca-47ae-af7d-f20ca782f072,Alexandria,Toronto,September 13,2100.0,1,12,3,0,3,0,,7.2,3.0,1
+90e58164-a251-4818-8746-e575363e41aa,Queenstown,Manaus,$Min,,2,17,7,2,3,0,,16.2,4.0,1
+ee01687c-9ae6-46ef-aeb6-6f37dbc9b641,Belem,Milan,September 17,2700.0,,21,5,2,1,1,1907.5,26.5,5.0,1
+8bc184d4-4a45-40fb-8a19-1d6abc067d5e,Beijing,Alexandria,Unknown,,,12,4,0,5,0,,7.1,5.0,1
+52371880-6dc2-4507-a2f8-2248e0642810,Atlanta,Phoenix,Unknown,4800.0,2,20,3,1,0,1,4415.39,21.7,4.0,1
+529ccbf4-0d43-4a28-bb07-3eba3ab7456b,Minneapolis,Essen,Sept 12,,1,23,14,11,0,1,971.12,19.7,5.0,1
+2d7e32a3-ca2a-44f8-9a1f-9a13d1935cf3,Toluca,Paris,15,,,31,12,9,1,1,2888.25,32.8,5.0,1
+f0dbf025-4f72-42c4-a9ad-4e470897243b,St. Petersburg,Santo Domingo,September 24,2900.0,1,11,2,1,0,0,,5.1,5.0,1
+5419d236-cd95-4375-8e6e-e7bd032d5b6f,Phoenix,Monterrey,September 6,,6,8,1,0,1,0,,4.6,3.0,1
+75941ccc-1861-4dd1-a807-627e7237dd27,Los Angeles,Kabul,September 6,3400.0,,7,1,0,1,0,,4.0,5.0,0
+7d09c086-e3da-451a-b4b1-00c7a94e874b,Long Beach,Rome,September 20,,1,10,4,3,0,1,2460.8,7.9,5.0,1
+2fb897c5-0f1b-4d81-9acf-4bf56e3d5535,Fukuoka,Osaka,September 20,1200.0,1,12,4,3,0,1,474.62,12.2,5.0,1
+e668d25d-2fc8-43e7-95e9-d6e9dd159cad,Osaka,Kyoto,September 24,2700.0,5,11,3,1,0,1,,7.0,4.0,1
+b056571d-3763-44a3-9d6c-a759a9b0110b,San Jose,Toronto,20,2200.0,,4,2,0,2,0,,4.3,3.0,1
+5857088e-525e-47c1-abdb-0fb6c3c07deb,Berlin,Santa Cruz,Sept 8,,,21,11,7,1,1,3258.92,31.1,5.0,1
+2720d8aa-bed9-4647-9088-01f034fd8c74,Tofino,Minneapolis,Unknown,,,7,1,0,1,0,,4.9,5.0,1
+5cdbf91d-d06f-44cd-a8bf-95fbdfb2a1a6,Toronto,Vitoria,September 24,,1,17,4,3,0,1,4485.14,13.3,5.0,1
+2265bd3e-932b-46f6-bf0f-eb6e82a2d631,Santa Cruz,Sao Paulo,September 13,17100.0,6,16,4,3,0,1,16320.33,14.7,5.0,1
+4ef6a204-e8f5-4d5a-b0c8-d12f6c4b3883,Sendai,Ulsan,September 24,3500.0,1,14,5,4,0,1,2274.16,12.0,5.0,1
+16fc7364-94aa-4480-b406-b61d6518866b,Frankfurt,Milan,Sept 6,4100.0,1,27,13,8,1,1,2835.8,37.3,5.0,1
+4cb7b533-dbed-436f-8593-1fb3ea4b895c,Tofino,Santos,Unknown,2100.0,3,10,2,0,2,0,,7.7,5.0,1
+bed633eb-98ac-4182-8426-49ef1c92852a,San Juan,Tijuana,Sept 12,4500.0,,19,9,7,0,1,3145.43,17.7,5.0,1
+435a9671-173c-4565-af95-f74facf5ab7d,"Cairo, Illinois",San Juan,September 12,,1,16,2,0,2,0,,9.2,2.0,1
+e01470ab-97f9-401b-938f-3b147731e70e,Indianapolis,Sapporo,$Min,,,14,7,3,1,1,,12.7,5.0,1
+c8984297-e309-4d15-9b79-a96210f9fb62,Jerusalem,Valencia,Yesterday,3200.0,,7,3,0,3,0,,7.2,3.0,1
+a501dbf4-5aea-47a6-bcdb-24b4ebf47a82,Beijing,Hiroshima,Unknown,2300.0,14,13,1,0,1,0,,6.3,5.0,1
+4f1748eb-abad-45bf-9f7b-ae03a1738780,St. Louis,Toronto,August 15,4300.0,2,13,5,4,0,1,3179.24,23.5,4.0,1
+c33d898f-e6b0-4676-bd79-1c9a9d7caafc,Mexico City,Frankfurt,September 12,,,10,10,9,0,1,4481.63,22.4,5.0,1
+a8f75167-8cdb-4e66-80ec-cc77c6f8019a,Tel Aviv,Rio De Janeiro,Unknown,2500.0,,8,1,0,1,0,,3.7,5.0,1
+7e9c798c-75b5-4146-803f-e182ba3ca572,Cordoba,Manaus,August 20,3400.0,,6,2,0,2,0,,8.1,4.0,1
+7de8651c-237f-4b35-ac26-17524e53ae3c,Tofino,Kingston,Unknown,,2,8,4,1,2,0,,8.1,3.0,1
+0ff02e4d-7f5c-4feb-9fd0-4683f0fe4f80,Vitoria,Belem,21,3200.0,,12,3,1,0,1,3046.43,13.2,5.0,1
+edb01b8c-1c7d-4a25-8764-57e0b29bfceb,Toronto,Columbus,Sept 12,5600.0,,22,8,1,3,1,1692.68,21.9,4.0,1
+7187b6af-fca7-4172-9aa1-8e422cfc4bf2,Punta Cana,Curitiba,August 22,5100.0,3,22,5,3,1,1,3456.42,27.6,5.0,1
+54118fa8-0ee9-42cc-957a-2d9729ef6f67,Punta Cana,Burlington,Unknown,2900.0,,19,10,7,1,1,2292.77,21.3,5.0,1
+536fccd1-b775-4985-8ee5-908e787834f5,Unknown,Ciudad Juarez,8,1600.0,,17,4,1,2,0,1564.89,12.5,4.0,1
+0dea2536-fc45-4ad2-ab78-52436fa03931,Ciudad Juarez,Punta Cana,Yesterday,,,12,5,4,0,1,3385.48,10.2,5.0,0
+f2e7347b-c5d5-4012-9918-4ab9e49a33c4,Minneapolis,Portland,Sept 22,,,10,5,3,1,1,11317.39,10.7,5.0,1
+13f4cfe2-4b9b-4910-ba10-4ac2ad3d8ebf,La Paz,Vancouver,9,,1,18,6,5,0,1,1497.0,8.4,5.0,1
+34ce02ea-ab46-45b1-874b-ed3db6a6b8ad,Kobe,Fortaleza,September 16,,,11,6,3,0,0,,18.0,3.0,1
+bd92199a-c3b2-4bbb-a6e3-c1954acb4f36,Vancouver,Naples,September 14,,7,11,4,1,2,1,24044.47,9.1,5.0,1
+5f04f093-bdaa-4494-a090-f43fba3fc88b,Monterrey,St. Petersburg,17,,7,21,4,1,2,0,38736.52,19.1,5.0,1
+cba481f9-44ed-45de-8067-fb8421ded1c9,Toronto,Buenos Aires,September 13,5000.0,1,17,9,7,1,1,1894.1,13.0,5.0,1
+82fd182d-6d5a-4324-956b-4b834e82c042,Queenstown,Rome,September 20,,7,10,6,3,0,1,,9.6,5.0,1
+b4bb98d8-9638-4a76-a7e4-67e1697a9e52,San Juan,Kobe,September 14,,2,24,8,5,0,1,9776.0,25.9,5.0,1
+e6de5dcc-80cb-4f06-becf-d849aed13935,Mannheim,Buenos Aires,September 24,,1,7,1,0,1,0,,2.8,5.0,1
+a6b461f4-dcc1-4506-8612-c4ce484fc0cc,Rosario,Chicago,September 13,,,11,2,1,0,1,,8.3,5.0,1
+ee89cdbf-a8aa-4077-873e-26a867357c2a,San Antonio,Denver,Unknown,400.0,1,11,7,6,0,0,263.94,8.2,5.0,1
+4c0a8f4d-f93f-47ae-93cf-31ce8d2bf8a6,Alexandria,Fukuoka,Unknown,3200.0,2,15,3,1,1,1,1914.82,14.5,4.0,1
+3c7618cb-1eac-4d31-a313-7dfeb2d7870e,Salvador,Madrid,Unknown,2900.0,8,12,4,2,2,1,3651.61,8.2,5.0,0
+8ca12229-9290-4137-b5d0-5f74865b7ce3,Stuttgart,Dublin,September 10,,3,12,4,1,0,1,5208.42,11.5,5.0,1
+e54662a3-c200-4f63-a07f-3684abd4dda7,Dalle,Ciudad Juarez,22,,,16,5,2,1,1,,10.7,3.0,1
+00e3eb30-ea24-45a7-b78f-9eb9f7bd32ea,San Juan,Puebla,Unknown,5500.0,1,2,1,0,1,0,,1.6,3.0,0
+8a517902-e545-4c9e-a659-6b1b9c228c16,Maceio,Santos,September 11,3300.0,2,14,7,6,0,1,1528.79,14.8,5.0,1
+847d018f-d312-4120-af5d-7000317b2a0b,Unknown,Mexico City,Sept 7,2400.0,1,21,6,3,1,1,1849.4,20.9,5.0,1
+eab44ce0-9538-4ef8-b416-7a69be55abeb,Las Vegas,Rome,20,,,4,4,3,0,1,3024.29,6.4,4.0,0
+946b1c1c-f90d-480e-b69b-9943184b2ded,Kyoto,Miami,Unknown,3400.0,1,12,4,1,3,0,,7.1,4.0,1
+172fd68b-ec71-42b3-92f6-7a8e20eb7b55,Osaka,Manaus,Unknown,6300.0,2,6,2,0,2,0,,4.9,3.0,1
+a96e0a62-205c-4c65-b9a6-d82f2fdafac4,San Jose,Guadalajara,Sept 6,,1,20,10,6,0,1,2330.97,16.8,4.0,1
+c3c7005a-def6-4dc4-b69b-184a4eba3f28,Queenstown,Rio De Janeiro,September 10,,1,13,4,3,0,1,11505.79,10.5,5.0,1
+b4bcd1dd-8f2d-4a9f-9ac3-abfedee118de,Jerusalem,Rio De Janeiro,Unknown,,,6,1,0,1,0,,4.3,5.0,1
+1fff8021-7075-46c6-bdb1-44adb24648e9,Toronto,San Diego,Unknown,,1,25,15,12,1,1,847.3,26.0,4.0,0
+7a046065-869c-4f77-beb2-5301b30b1501,Fortaleza,Marseille,Sept 11,2200.0,1,12,4,2,1,1,1936.37,14.9,5.0,1
+e77cfd17-eb02-4c1d-9db7-e780124f2bbb,Portland,Manaus,Unknown,,1,19,5,4,0,1,12167.12,20.3,4.0,1
+ef917094-994d-427a-a72a-c10833db0c46,Rome,Goiania,September 8,4900.0,1,17,5,3,0,1,3266.46,17.7,4.0,1
+7cf1112a-bed6-485a-9d85-71170b7790c5,Indianapolis,Hiroshima,Unknown,,1,22,6,3,0,1,8942.68,14.7,5.0,1
+ce9feed1-5b83-4b30-a43f-72b3be2f7681,Baltimore,Ciudad Juarez,9,3200.0,1,18,7,4,0,1,1831.46,20.7,5.0,1
+c1af032b-427b-437b-a50d-fd4ebd3513d2,Birmingham,Atlanta,September 14,1700.0,1,14,4,1,1,0,,8.8,3.0,1
+6a0007e8-25d9-4ff9-ac72-6f5b70bc95ff,San Juan,Lima,Sept 11,3600.0,1,15,8,6,0,1,3138.47,19.1,4.0,1
+53e770fb-0f03-4f46-9f8d-47b54935c5cb,Unknown,Barcelona,Sept 11,,,12,7,6,0,1,1999.5,16.5,5.0,1
+0d294026-de38-471c-8479-65dc15b04b06,Ulsan,Indianapolis,September 12,5700.0,1,21,6,3,0,1,5569.34,10.7,4.0,1
+5a17ad86-a5d5-4155-ac60-63b8ca90e304,Queenstown,Kingston,Sept 12,,2,11,6,3,0,0,,15.6,5.0,1
+7ed76b27-870b-4f81-b210-c2fa574d9f76,Monterrey,Santa Cruz,Unknown,,1,14,7,4,1,1,4987.0,19.2,5.0,1
+a9973d4d-8c75-4812-84fb-cb93345ab0a3,Cordoba,Jerusalem,Unknown,,,19,5,3,1,1,4085.46,16.3,5.0,1
+987465de-0e51-425e-90f7-a3bfda0a40a4,Frankfurt,Minneapolis,September 8,4300.0,1,15,7,6,0,1,4227.72,18.7,5.0,1
+bd3f1e3e-1ed8-4ce6-8e3c-bde4545ea7f6,Santa Cruz,Dublin,Unknown,,1,13,7,5,0,1,16223.62,13.3,4.0,1
+e3a48507-5c54-4575-aed8-703ca87996fe,Goiania,Miami,Unknown,3400.0,,2,1,0,1,0,,1.3,5.0,1
+4e968938-25f4-4c17-8c4c-72348a825576,Cleveland,Osaka,Sept 12,3600.0,,22,5,4,0,1,3401.68,13.4,5.0,1
+a5ab18e0-156b-41d7-8da3-70e56878d4ee,Toronto,Los Angeles,9,13700.0,1,9,6,5,0,1,9264.9,11.7,5.0,1
+c7e09f86-593e-41e1-a1b5-45e5a00e13b3,San Diego,Queenstown,12,,,15,5,2,0,1,4204.62,17.5,5.0,1
+362074e4-ba81-46b9-a464-6097c309adf2,San Juan,Ulsan,Unknown,4800.0,,8,3,0,3,0,,17.7,4.0,1
+5fbbe743-1583-483c-907c-00798cc071f4,Atlanta,Seattle,September 10,,6,17,4,2,0,1,16078.42,18.0,5.0,1
+cee38e8c-d137-4815-b3a5-cacea4fb6f5e,Sl,Munich,Sept 20,,,15,3,1,2,1,381.49,15.7,5.0,1
+021f2a09-6ed5-41e8-ab24-38d1e690074c,Tel Aviv,Fortaleza,Unknown,2300.0,7,7,3,0,3,0,,6.5,5.0,1
+3610c65b-3fc3-40eb-b5b0-67eb152b44db,La,Kobe,August 15,,,16,3,2,0,1,3050.0,6.7,5.0,1
+e3d95337-29de-47df-bc1a-ab2aee8f64ff,Munich,Toronto,August 22,4900.0,1,17,2,1,0,1,2967.36,21.8,5.0,1
+e396c581-2c17-4206-9588-90e6493f6bd6,Rosario,Denver,Unknown,12400.0,2,14,8,7,0,1,12367.12,15.8,5.0,1
+9d94b91b-613a-4f3a-a853-79da66d7267e,Cordoba,Queenstown,Unknown,1800.0,,13,4,1,2,0,,10.7,5.0,1
+8513ac98-1f6d-455a-bc8f-8c8f331d8566,Santos,La Paz,September 12,,,23,13,8,0,1,4020.63,24.0,5.0,1
+acd74b26-dc12-4c24-bd30-da0efbf84b3d,Jerusalem,Lima,15,,,13,5,3,1,1,993.58,21.1,5.0,1
+1922959c-86ac-4589-afbe-f52b7b44debf,Burlington,Cancun,Unknown,1800.0,,17,6,4,1,1,1755.8,17.7,5.0,1
+6e071ce7-8242-42b8-a02f-328bbf17dd17,Santiago,"Vitoria, Spain",Unknown,400.0,,15,2,1,0,1,365.36,9.3,5.0,1
+89877da0-ec12-4f01-ac7e-4a1b83afcdf5,Seattle,Guadalajara,September 11,4700.0,2,23,9,6,0,1,6206.38,13.0,5.0,1
+fe61e42a-5bb6-43d7-8e37-4b751465c14e,Cancun,Porto,Sept 12,,1,21,14,9,0,1,4601.7,27.8,4.0,1
+c49ace00-8fee-4695-9942-3b9f907c1c01,Toronto,Porto,Unknown,,,9,3,0,3,0,,5.8,3.0,1
+49991552-9d46-495d-b4f8-1fedccf5c7d4,Kingston,Paris,6,6000.0,,11,7,5,0,1,3415.0,9.6,5.0,1
+4597c4f1-dca7-4aea-8d7a-d74eea40eb6e,Beijing,Munich,Unknown,3300.0,10,12,5,0,4,0,,8.6,3.0,1
+c075cd56-bd92-42cf-b8e5-7351e096c1af,San Diego,Frankfurt,Unknown,,5,19,6,3,0,1,18412.34,31.3,5.0,1
+22af6c5f-4f84-4d3e-8b77-52653dd81176,Kabul,Phoenix,Unknown,,,3,1,0,1,0,,1.5,5.0,1
+e4791581-c31b-412e-a590-dce79c29e9a5,Beijing,Salvador,24,2500.0,,2,1,0,1,0,,0.5,3.0,1
+1c854f46-9aaa-4144-8ac5-cb942c67c589,Birmingham,North Vancouver,September 18,,,13,6,3,1,1,1155.77,8.9,5.0,1
+05146b5f-d751-4708-9749-53d308a4c0e1,Buenos Aires,Porto Alegre,20,3000.0,2,11,4,3,0,1,2652.9,9.7,5.0,1
+ad2b2aa4-bab6-4d2c-8697-9569fd5e893d,Tijuana,Porto,Yesterday,3200.0,,17,10,8,1,1,2903.54,13.1,5.0,1
+d8e58e99-e05b-4e6c-8b10-9b299677b4a3,Lima,Jerusalem,Unknown,1600.0,1,17,5,2,2,1,,17.1,5.0,1
+fb585e7f-1d3b-4f38-b9d9-cd236b6ea03a,Baltimore,Rosario,20,,,37,12,10,0,1,1455.3,26.4,5.0,1
+2228da41-f43f-4e8c-9ce8-814c0d24ffe9,Belo Horizonte,Santa Cruz,Unknown,,1,13,3,1,1,1,6346.47,12.7,5.0,1
+0ca1fc9b-e396-438c-ae18-3179cad439b5,Vancouver,Punta Cana,Unknown,1300.0,1,20,7,3,4,1,1420.71,16.5,4.0,1
+a6fc9a73-0a4a-405f-abd6-f35c65a3e0bf,San Jose,Dublin,Sept 14,3500.0,1,20,13,9,2,1,1461.3,24.1,5.0,1
+2ce800f9-5679-4cd3-8c58-7fffa77d0530,Sendai,Marseille,17,4400.0,2,22,11,9,1,0,3618.78,14.6,5.0,1
+6cb4c9c6-eed3-442c-b921-1594ad4130e1,Guadalajara,Minneapolis,$Min,1300.0,1,14,7,5,0,1,1284.1,11.0,5.0,1
+735f4ab7-95c4-4010-8bb1-3c6fbb6d6ad6,San Francisco,Fort Lauderdale,24,3800.0,,2,1,0,1,0,,0.8,5.0,1
+4a9785a4-3ef2-4987-a46d-cdb84c824ddd,Detroit,Salvador,Unknown,,4,5,1,0,1,0,,2.8,5.0,0
+998aab52-07d0-4bfa-9fe9-8714e4bb4b28,Kobe,Goiania,Unknown,,4,10,4,1,1,0,,10.0,5.0,1
+8d35dbaf-ca3e-433a-af8c-ac53963a173d,Columbus,Tampa,Unknown,15900.0,5,15,4,1,2,1,,15.0,5.0,0
+499716c4-9348-4aea-9057-fe14699e13c0,Minneapolis,Punta Cana,Unknown,,,12,8,5,0,0,1910.19,9.0,5.0,1
+23addb3f-5c66-43b8-9499-2d439272c86e,Milan,Birmingham,Sept 17,,1,11,3,1,0,0,6467.39,15.7,5.0,1
+0d8baeb7-c0bf-47f5-9806-eda06c13cca2,Dallas,Marseille,September 9,1400.0,1,17,12,9,1,1,1134.6,14.2,5.0,1
+ade35d3d-a20c-4727-95e6-24874c7ac3d1,Curitiba,Guadalajara,September 17,7300.0,,25,13,10,0,1,5506.62,33.6,5.0,0
+0a1fb340-bc9d-49b2-bb2f-e81fc7c2bc11,Beijing,Madrid,6,3300.0,1,9,2,0,2,0,,6.5,5.0,1
+5a33b1a9-ec51-42eb-a7f6-995754bc770f,Atlanta,Beijing,Unknown,3100.0,12,10,7,4,4,0,,10.9,2.0,1
+d41a7e4a-9377-43c3-a0fe-63459e39c068,Sapporo,Punta Cana,17,4200.0,2,21,5,3,0,1,3424.71,22.2,5.0,1
+49e9e44f-a866-448e-8e44-7dfe54834e8b,Cordoba,Recife,7,3100.0,,19,5,4,1,1,1078.0,15.0,5.0,1
+d745bbc5-d169-42b8-a6d5-d7033a035dd4,Tofino,Recife,Unknown,,20,5,1,0,1,0,,5.1,5.0,1
+b76d43ab-5c24-4b21-8474-e2e72caf745b,Boston,Pittsburgh,September 12,2000.0,,19,11,9,0,1,1633.0,18.2,5.0,1
+33cb9b22-ed82-4d8e-824e-5c289ae6d57d,Hiroshima,Fukuoka,Unknown,,1,13,2,1,0,1,800.73,15.4,5.0,1
+13376d6e-9f11-44ef-8217-893283feaba4,Calgary,Minneapolis,Sept 8,,1,17,5,2,2,1,633.72,20.2,5.0,1
+04550bd6-5144-4864-8b02-0253bdf29d95,La Paz,Barcelona,12,2100.0,,17,9,6,0,1,1350.52,27.9,5.0,1
+e501b6f7-93c0-406e-853a-d974e72b2a0c,Long Beach,Melbourne,Unknown,,,15,6,4,1,1,2533.69,13.5,5.0,1
+f5ce914e-1ec8-4d5b-846f-577f1ee29490,Columbus,Kyoto,17,6400.0,1,28,15,12,0,0,973.74,28.0,1.0,0
+b8fc38cf-91bf-4572-a49f-256f086f9059,Ciudad Juarez,Santo Domingo,Sept 8,,1,27,9,3,2,1,8843.23,24.3,5.0,1
+9399cf68-9ca5-4bd4-9ee9-f31cb463488c,Calgary,San Diego,8,14000.0,3,15,6,3,0,1,8962.51,24.2,5.0,1
+8ba0f53a-e6af-4780-8fb7-7f2d7b2140f0,Sao Paulo,Ulsan,20,,,19,11,9,0,1,2203.76,21.8,5.0,1
+56e66c06-6663-4da6-8dc2-317fbdfbb58f,Manaus,San Jose,Unknown,,,11,4,3,0,1,,10.7,5.0,0
+d62d7d97-6feb-470f-84a4-7ed7f712b52e,Tijuana,Boston,11,4700.0,2,15,7,5,0,1,5664.38,27.5,5.0,1
+06ef7857-793a-4939-a2f7-71aafca9a843,San Juan,Toronto,September 20,1800.0,1,22,5,2,1,1,1668.81,21.3,5.0,0
+f1dad3e8-034b-45d8-9354-961a37077235,Santos,Tel Aviv,Unknown,,,3,1,0,1,0,,1.7,5.0,1
+6d0e90ed-688e-45fa-975b-e6a3b7c7549a,Tofino,Lima,Unknown,,17,3,1,0,1,0,,2.6,5.0,1
+828d2fcb-2b38-4c1c-b5ba-6a43f32ef7fb,Sydney,Washington,Unknown,2200.0,,8,2,0,3,0,,5.4,4.0,1
+0c4ae734-a116-4a18-81b6-b902b4cf3b03,Ulsan,Burlington,Sept 12,5800.0,,11,5,2,0,1,2691.0,9.2,5.0,0
+cf487eb9-6a1b-4387-8944-cb5c75eb4c94,Belo Horizonte,Barcelona,Sept 17,,1,25,6,2,2,1,3333.6,24.0,5.0,1
+c5507f36-8bad-4966-b0f9-924f3c28ec2d,Recife,Pittsburgh,Unknown,,4,8,4,1,2,0,,7.5,5.0,1
+b43a7896-0e67-49d0-ab79-3405e1a3829e,St. Petersburg,Rosario,September 18,4600.0,,16,8,4,0,1,3047.4,14.6,5.0,0
+4ca8be17-24f0-43e8-a3e1-32525fff8861,Fukuoka,Belo Horizonte,9,6000.0,,2,1,0,1,0,,1.6,4.0,1
+fa05f068-bca4-4a35-89f5-b1920baf9ce4,Houston,Milan,Unknown,,3,8,5,1,1,0,,7.2,5.0,1
+c9056be2-f2b6-49c2-8ad3-4e216f58822c,San Antonio,Kyoto,Unknown,,2,9,3,1,1,0,,6.2,5.0,1
+9e0fc51d-640e-40d5-b03b-2a54c051ace3,Ciudad Juarez,Sacramento,September 20,,,13,5,4,0,1,1924.44,20.0,5.0,1
+a40740e3-b4ee-454f-9b8c-b305e1f41e09,Jerusalem,Washington,Unknown,,19,6,1,0,1,0,,1.8,5.0,1
+00d28996-ed48-4f09-800e-677bae20547f,Baltimore,Kabul,Unknown,4100.0,1,15,7,3,3,1,,11.6,5.0,1
+4cab6b98-943e-4192-8678-1b340d88d7b4,Kochi,Atlanta,August 16,,5,17,2,1,0,1,26719.14,12.5,5.0,1
+d0f75ca4-3a7a-479e-9b20-a194bfd2bbf5,Kabul,Leon,September 6,3200.0,,9,5,3,1,1,2963.64,9.5,5.0,1
+7fc3a707-f698-4e95-9f25-253e59768e22,Osaka,Manaus,$Min,4300.0,,13,4,2,0,0,4217.11,9.5,5.0,1
+dbe9623b-304e-45be-a676-a3e57d9d4c04,Seattle,Guadalajara,Sept 23,,7,21,8,5,1,1,31138.96,33.0,5.0,1
+ed1073ce-8450-481d-b6a4-22a2d8d6f756,Stuttgart,Belem,September 8,4000.0,1,11,4,3,0,1,2553.44,21.8,5.0,1
+2e6952e6-55b4-4daa-a1cf-f06d95cdbb46,San Juan,Atlanta,September 12,21100.0,7,21,10,8,1,1,11457.68,26.6,5.0,1
+b16adfb5-5846-4213-80a8-94a977fea502,Paris,Fortaleza,Unknown,19500.0,2,9,2,1,0,1,14924.38,25.1,5.0,1
+a3cb310d-0462-4707-ae9a-2cf2db91a633,Puebla,Hamburg,August 16,,1,19,3,2,0,1,4216.92,12.3,5.0,1
+42fe4afc-fb4e-45ba-ab2a-6ff23b43ad98,Tampa,San Antonio,September 26,,1,19,7,4,0,1,4810.59,28.4,5.0,0
+ffddadf9-0da0-4bd8-81ed-599a99cdbef9,St. Petersburg,Lima,Sept 15,,2,15,7,4,0,1,3576.87,14.9,5.0,1
+fbdf7928-bb47-4c80-b613-c2706b19bd41,North Vancouver,Dublin,September 8,,,8,5,2,0,0,1181.12,9.1,4.0,1
+f4d30515-c5c7-480a-a1b7-ddd4196fc718,Cordoba,Paris,Unknown,3300.0,4,9,3,2,0,1,3130.9,6.8,5.0,1
+aba57d07-d7ae-41f9-89c1-505bc222ed6a,Frankfurt,"Rio De Janeiro, Brazil",18,,,19,5,4,1,1,1327.8,58.0,5.0,1
+dd2257a2-0bee-4a8a-a7c6-3dad2bcb2208,Naples,Washington,Unknown,5600.0,,11,6,4,1,1,2893.46,14.2,5.0,1
+ef803020-08df-41a4-b3f4-18e3c766fb08,Birmingham,Porto,Unknown,,,4,2,0,2,0,,2.5,3.0,1
+800c17a8-3323-4eb7-9f32-1319ef8e604c,Nagoya,Leon,13,,,27,14,10,0,1,3837.41,20.4,5.0,1
+548b9c9c-d387-4d54-bc5e-cab748f33991,Rosario,Vancouver,Sept 12,,,21,12,5,1,1,1377.36,32.8,5.0,1
+c9e34506-06b9-482b-8fee-014a4b149023,Jerusalem,San Jose,September 6,2500.0,7,4,2,0,2,0,,3.3,5.0,1
+f979cc0f-c975-450d-bba2-15294e4b900e,Marseille,Hamburg,Unknown,,8,15,9,6,0,0,6540.39,18.4,5.0,1
+bc336408-88ac-4cd8-81a6-360306a1c704,Valencia,Burlington,September 10,4100.0,1,15,5,3,0,1,3006.32,11.0,5.0,1
+52be0dd8-8796-49e4-beb5-805f4145895e,Rio De Janeiro,Goiania,12,3100.0,4,15,3,2,1,1,2834.9,12.5,5.0,1
+ab2be9ee-2a7e-41d6-a416-9211e9eed9a4,Atlanta,Curitiba,Sept 26,17900.0,6,17,4,2,0,1,16097.25,21.6,5.0,1
+5f596ba5-c228-4925-b87b-95f13fd0b5f0,Dallas,Osaka,September 22,,2,21,7,5,0,1,10254.2,15.9,5.0,1
+e8d4e6c3-064b-40f4-bbb0-ab013b0f711c,Dallas,Cancun,17,,1,9,4,3,0,1,1052.86,9.3,5.0,1
+779cfd02-a345-4b70-a310-d234477369af,Tijuana,Barcelona,September 18,,,36,13,10,0,1,2267.62,46.2,5.0,1
+85ccb8f8-46e0-4409-b78e-281b578291db,Valencia,North Vancouver,September 30,3800.0,1,10,2,0,1,0,,4.7,4.0,1
+7ff69ff9-ac91-49ab-aa38-8436871ea584,Toronto,Kyoto,September 17,4300.0,1,16,3,1,1,1,4199.56,19.9,5.0,1
+c6f25249-d720-4744-b88c-9dbd83365487,Boston,Washington,September 21,,1,19,5,3,1,1,2167.71,15.4,4.5,1
+c14452a5-027b-4a1f-8aed-828466dca1f2,Cordoba,Fukuoka,September 26,,1,22,9,7,0,1,3401.34,18.3,4.5,1
+6e31e48f-5e6d-47af-a52e-d22c00359032,Guadalajara,Belo Horizonte,Unknown,,10,9,2,0,2,0,,7.8,5.0,1
+d44f23d3-e993-48ac-908d-04b0bbaa79eb,Hiroshima,Kobe,Sept 23,4400.0,4,11,4,3,0,1,3565.56,9.8,5.0,1
+d04c5c41-6d37-4611-badc-5caf80610e09,Queenstown,Miami,Unknown,,9,8,1,0,1,0,,4.5,5.0,1
+190c0bfa-f1af-4640-8218-68f2acb4cc2e,Denver,Sao Paulo,$Min,,2,17,3,0,3,0,,10.5,5.0,1
+04723fdc-9d43-4bd7-8824-5a16f1f94a0a,Belo Horizonte,Boston,September 18,2800.0,1,16,4,3,0,1,2679.33,15.3,4.5,1
+1ccc83ba-f5c7-4c05-a8f0-a98adda5473d,Kabul,Monterrey,Unknown,,,6,1,0,1,0,,5.1,5.0,1
+6384e07f-e44c-45b4-b59d-28b51f63ef9e,Cleveland,Chicago,Sept 13,2700.0,1,25,8,5,0,1,2378.26,19.9,5.0,1
+39219ee1-9c8e-48c1-9af6-5faab985d04e,Seattle,Minneapolis,Sept 26,,,15,6,4,1,1,,14.3,5.0,1
+0b8900a2-ea25-4111-8b80-d85e70e6ec89,Tofino,Phoenix,Unknown,,3,11,2,0,3,0,,9.0,5.0,1
+5449007c-427b-4daa-a000-cfb1dbe6724c,Goiania,Minneapolis,Unknown,3300.0,,12,17,14,0,1,,18.6,5.0,1
+79bdc110-2758-4e39-92a7-34d0a0c590f3,Minneapolis,Hiroshima,Sept 20,4000.0,2,20,4,0,4,0,,11.0,5.0,1
+045ece29-a805-44e5-a7c7-c1ab67a1d476,Punta Cana,Brasilia,September 14,4900.0,1,16,5,2,1,1,,27.4,5.0,1
+cc8d3b62-a8d3-4838-a60c-2f08d042ca6f,Osaka,Maceio,12,6900.0,1,9,1,0,0,0,,9.0,5.0,1
+61b146bd-31ee-436b-81c8-f0062137095e,Paris,San Juan,Unknown,7600.0,1,14,5,3,0,1,8438.46,16.0,3.5,1
+7b4a50c8-d980-441b-a0f2-fcb93f3a41aa,Fortaleza,Chicago,Sept 13,2600.0,1,24,8,4,2,1,2265.38,21.2,5.0,1
+2915fb03-4795-477b-9592-e0a5655e2677,Buenos Aires,San Juan,Sept 14,,,10,4,3,0,1,3583.43,10.0,5.0,1
+bac0746a-fea4-498b-94b7-7a91d9b7fe53,Santa Cruz,Rome,Unknown,13000.0,,18,10,8,0,1,5744.51,24.1,4.0,1
+377cc409-1280-4e7d-b5f8-2db8985e4544,Miami,Brasilia,20,2100.0,1,18,3,0,3,0,,8.3,5.0,1
+ec4c8261-1b41-4f0d-b1f0-d89ca6eec8aa,St. Petersburg,Hamburg,September 14,,1,14,5,3,1,1,2740.4,11.9,5.0,1
+7c571ffd-5edc-4eba-ba66-0faaa070e335,Unknown,Cordoba,August 15,2900.0,1,14,3,2,0,1,2801.25,9.7,5.0,1
+2d6c7606-5a7b-485f-b7f3-cc5c7f984e82,Cancun,Rio De Janeiro,September 10,25500.0,3,15,9,7,0,1,22510.83,27.1,5.0,1
+e314c4c4-6ad1-400d-b5ab-2034cd60251e,Santo Domingo,Queenstown,September 16,,,26,9,5,1,1,2443.66,25.4,4.0,1
+fc28b01c-92ab-475f-aa9d-d3f108448293,Philadelphia,Rome,Sept 25,,4,19,6,4,0,1,18762.47,21.8,5.0,1
+888d3fcf-1838-4a9e-9a67-e82d22976939,Recife,Barcelona,Unknown,4500.0,1,14,5,4,0,1,4086.16,13.9,4.5,1
+3090142a-1f03-4375-b240-73e54c41d51d,Portland,Brasilia,September 30,2000.0,1,12,1,0,2,0,,8.3,5.0,1
+42ff2fb5-4523-437c-9eaf-5d5e65433eba,St. Louis,Kyoto,Unknown,5400.0,3,15,2,0,3,0,,7.4,5.0,1
+9f54fcfb-9b81-4c4c-aba5-7ceecbf6e374,Frankfurt,Fortaleza,September 21,19900.0,4,18,5,4,0,1,19308.18,12.0,5.0,1
+3392058f-1b97-433f-8566-f326bc4a5bfc,Tofino,Santa Cruz,Unknown,,13,10,1,0,1,0,,5.9,5.0,1
+044c75de-68b0-44d9-891d-65aa3f4b861f,Monterrey,Milan,September 26,2400.0,,12,4,2,1,1,957.64,11.6,4.5,1
+07292789-cbfb-4e23-8b55-9a551448df15,Santiago,Santa Cruz,Unknown,2600.0,1,17,4,0,3,0,,14.0,5.0,1
+957fd205-bb7c-4b81-8cb6-13c81c51c5c9,San Francisco,Kingston,Unknown,,,17,5,3,0,1,399.8,13.6,3.5,1
+71b21b86-2d05-4372-a0ee-6ed64b0ddc42,Guadalajara,Fortaleza,September 8,2300.0,1,15,7,5,1,1,2242.69,14.3,4.5,1
+ef2cd70e-c1f2-42be-8839-cb465af0bf41,Cleveland,Sl,Sept 12,15600.0,14,24,11,10,0,1,10656.19,21.3,5.0,1
+ffa79d2c-14eb-45e6-8573-b0817a1a1803,Tofino,Santos,Sept 16,,,20,11,6,2,1,4709.76,21.5,4.0,1
+0d364be2-9f43-4f5a-8506-1af4523515ba,Tampa,Queenstown,September 12,32800.0,5,12,2,1,0,1,31122.0,9.2,5.0,1
